@@ -1,0 +1,175 @@
+{
+  "type": "acompanhamento_da_mesma_execucao_sem_reinicio",
+  "execution": "20261203T211431Z-f9c7c141-final",
+  "observedAt": "2026-12-03T21:40:06.315Z",
+  "previousCheckpointCommit": "ed01c530abfa5410dd5175bee3b52b27b21f88f7",
+  "previousCheckpointDirectory": "execucoes-replit/20261203T211431Z-f9c7c141-final-bloqueado",
+  "approval": {
+    "commit": "a3a4d8d49ceb1b1b091322aa12f6947475655edf",
+    "pdf": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "bytes": 3049,
+    "scope": "Uma indexação, somente hash e campos aprovados no laboratório",
+    "consumedByCommittedIndexing": false
+  },
+  "runtime": {
+    "testProcessesFound": 0,
+    "exclusiveLockAvailable": true,
+    "postgresPidFilePresent": false,
+    "queuePaused": true,
+    "observation": "Nesta consulta foram lidos processos, lock, arquivos de estado e checkpoint GitHub. Não foi iniciado servidor, navegador ou PostgreSQL.",
+    "lastRealDatabaseReadAt": "2026-12-03T21:25:49.157Z",
+    "databaseNotReopenedThisConsultation": true
+  },
+  "stages": {
+    "nativeFolderBatch": {
+      "status": "executado_anteriormente",
+      "files": [
+        {
+          "name": "DOC-FICTICIO-001.pdf",
+          "folder": "LOTE-FICTICIO/PASTA-A",
+          "state": "pendencia_documental"
+        },
+        {
+          "name": "DOC-FICTICIO-002.pdf",
+          "folder": "LOTE-FICTICIO/PASTA-B",
+          "state": "pendencia_documental"
+        },
+        {
+          "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "folder": "LOTE-FICTICIO/PASTA-C",
+          "state": "bloqueado_tecnico"
+        }
+      ],
+      "originChoice": "Continuar só com o nome da pasta",
+      "driveConnected": false,
+      "genericLayoutWasNotFourthTarget": true
+    },
+    "nativeSkips": {
+      "status": "persistidos_e_relidos_anteriormente",
+      "count": 2,
+      "records": [
+        {
+          "fileId": "221677f4-9278-4cdc-ba1d-570fe4281621",
+          "name": "DOC-FICTICIO-001.pdf",
+          "folder": "LOTE-FICTICIO/PASTA-A",
+          "batchId": "lote-1796332492882-c9lh85",
+          "status": "pulado",
+          "reasonFromGED": "Pulado por você — o sistema não identificou como documento de empenho",
+          "preciseDocumentaryReasonFromReview": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico",
+          "eventId": "b8630740-d99e-4ba6-85c3-665981a7ed4c"
+        },
+        {
+          "fileId": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+          "name": "DOC-FICTICIO-002.pdf",
+          "folder": "LOTE-FICTICIO/PASTA-B",
+          "batchId": "lote-1796332492882-c9lh85",
+          "status": "pulado",
+          "reasonFromGED": "Pulado por você — o sistema não identificou como documento de empenho",
+          "preciseDocumentaryReasonFromReview": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente",
+          "eventId": "61760bc3-0429-41a4-ae90-2d64afb956eb"
+        }
+      ],
+      "repeatedThisConsultation": false
+    },
+    "approvedDOC003Save": {
+      "status": "bloqueado_na_rota_original",
+      "observedHttpStatus": 400,
+      "finalDocumentId": null,
+      "finalDocumentCount": 0,
+      "nativeSaveEventCount": 0,
+      "approvedValuesReadBackInOriginalUI": {
+        "extract-numero": "00009",
+        "extract-ano": "2099",
+        "extract-rg-empenho": "7003",
+        "input-rg-manual": "7003",
+        "extract-processo": "000009/2099",
+        "extract-data": "2099-01-12",
+        "extract-credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+        "extract-cnpj": "99.000.000/0001-59",
+        "extract-valor": "432,10",
+        "extract-descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+      },
+      "valuesProvenPersistedInDatabase": false,
+      "temporaryUpload": [
+        {
+          "bytes": 3049,
+          "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+        }
+      ],
+      "finalAttachmentLinkProven": false,
+      "repeatedThisConsultation": false
+    },
+    "nativeReports": {
+      "status": "componentes_originais_consultados_anteriormente",
+      "uploadDateFilter": [
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "conferenceIndexedCount": 0,
+      "historySkipCount": 2,
+      "historySaveCount": 0,
+      "notReopenedThisConsultation": true
+    },
+    "postCommitInterruption": {
+      "status": "NAO_COMPROVADA",
+      "reason": "Não houve commit de DOC003; nenhum SIGKILL pós-commit foi disparado."
+    },
+    "restart": {
+      "status": "comprovado_somente_reinicio_e_releitura_apos_recusa",
+      "samePostgresFilesAndQueue": true,
+      "newBusinessSaveDuringRestart": false,
+      "details": {
+        "mode": "blocked-readonly",
+        "restartAndReadVerified": true,
+        "postCommitFaultProven": false,
+        "saveClicks": 0,
+        "pauseHttpStatus": 423,
+        "nativeReportComponentsUsed": true,
+        "documentsAfterRestart": 0,
+        "skipEventsAfterRestart": 2,
+        "saveEventsAfterRestart": 0
+      }
+    },
+    "pause": {
+      "status": "testada_anteriormente_e_estado_pausado_relido_agora",
+      "httpStatus": 423,
+      "message": "Central pausada ou gravação em curso",
+      "extraWriteAttemptsThisConsultation": 0
+    }
+  },
+  "blocker": {
+    "kind": "incompatibilidade_do_adaptador_local_com_contrato_original",
+    "details": "A chave local usa gcs:/lab/, mas a validação original de armazenamento exige o contrato de prefixo gcs:/uploads/. O validador não foi alterado e não houve save avulso.",
+    "originalErrorBodyPreserved": false,
+    "diagnosisMethod": "HTTP 400 capturado, fluxo e validação originais inspecionados",
+    "externalWaitOrOAuthBlock": false,
+    "notAProductionDefectProof": true
+  },
+  "separateEarlierAttempt": {
+    "preserved": true,
+    "documents": 0,
+    "saveEvents": 0,
+    "skipEvents": 2,
+    "note": "Outro banco isolado anterior, recusado pelo firewall do próprio laboratório, não mesclado ao atual. Há dois Pular adicionais nele; não se afirma que houve somente dois em toda a história."
+  },
+  "continuation": {
+    "status": "bloqueado_sem_processo_de_ensaio_ativo",
+    "automaticRestartNotAttempted": true,
+    "requiredBeforeAnyContinuation": "Resolver contrato do adaptador e estabelecer retomada nativa sem repetir os Pular nem criar banco vazio para ignorar estado. Esta consulta não reiniciou a execução, conforme pedido.",
+    "newVisualApprovalOrCredentialsRequested": false
+  },
+  "exports": {
+    "newTestImagesCreated": false,
+    "privateCodeOrCredentialsOrEnvironmentExported": false,
+    "onlyNewSanitizedTextCheckpoint": true
+  },
+  "limits": {
+    "productionOrOtherProjectsTouched": false,
+    "appPublished": false,
+    "accessOrPreviewSettingsChanged": false,
+    "newServicesOrChargesAccepted": false,
+    "agentCreditBalanceOrConsumptionUnknown": true,
+    "recurringJobsStarted": false
+  }
+}
