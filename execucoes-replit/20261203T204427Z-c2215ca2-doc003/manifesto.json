@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "stageVersion": "ged-real-doc003-pre-save-1",
+  "runId": "20261203T204427Z-c2215ca2-doc003",
+  "createdAt": "2026-12-03T20:47:22.546Z",
+  "checkpoint": "2d7b24cecf0cb2846bf04d4a60f60fe6cb158330",
+  "mode": "HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE",
+  "paused": true,
+  "source": {
+    "commit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "originalFilesVerified": 38,
+    "originalParserAndValidatorsUnchanged": true,
+    "privateCodeExported": false
+  },
+  "browser": {
+    "version": "Chrome/155.0.8059.79",
+    "navigatorLanguage": "pt-BR"
+  },
+  "previousDocuments": {
+    "checkpoint": "2d7b24cecf0cb2846bf04d4a60f60fe6cb158330",
+    "reviewedBy": "usuário/controlador",
+    "reviewDecision": "INDEXAÇÃO REJEITADA",
+    "paused": true,
+    "finalSaveAuthorized": false,
+    "documents": [
+      {
+        "name": "DOC-FICTICIO-001.pdf",
+        "state": "pendencia_documental",
+        "indexed": false,
+        "reasons": [
+          "Emissão ausente no PDF",
+          "Credor ausente no PDF",
+          "Documento fiscal do credor ausente no PDF",
+          "Ano/data do formulário eram defaults"
+        ],
+        "additionalReason": "RG-FIC-7001 incompatível com campo numérico"
+      },
+      {
+        "name": "DOC-FICTICIO-002.pdf",
+        "state": "pendencia_documental",
+        "indexed": false,
+        "reasons": [
+          "Emissão ausente no PDF",
+          "Credor ausente no PDF",
+          "Documento fiscal do credor ausente no PDF",
+          "Ano/data do formulário eram defaults"
+        ],
+        "additionalReason": "RG ausente; não fabricar"
+      }
+    ]
+  },
+  "pdf": {
+    "name": "DOC-FICTICIO-003.pdf",
+    "bytes": 3174,
+    "sha256": "ab41d5366c8119fdf68b1fc643936e70acca7e37031ad8161ae46e8d831a14ba",
+    "pages": 2,
+    "generatedAt": "2026-12-03T20:40:57.424Z",
+    "checkpoint": "2d7b24cecf0cb2846bf04d4a60f60fe6cb158330",
+    "folder": "LOTE-FICTICIO/PASTA-C",
+    "fields": {
+      "orgao": "ÓRGÃO FICTÍCIO ALFA",
+      "exercicio": "2099",
+      "empenho": "00009",
+      "processo": "000009/2099",
+      "emissao": "2099-01-12",
+      "credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+      "cnpj": "99.000.000/0001-59",
+      "valor": "432,10",
+      "rg": "7003",
+      "historico": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+    },
+    "cnpj": {
+      "synthetic": true,
+      "checkDigitsValid": true,
+      "registryQueried": false,
+      "nonexistenceClaimed": false
+    }
+  },
+  "storage": {
+    "adapter": "SIMULADO — arquivos temporários locais, sem GCS/B2 real",
+    "bytesIdenticalToGeneratedPDF": true,
+    "sha256": "ab41d5366c8119fdf68b1fc643936e70acca7e37031ad8161ae46e8d831a14ba",
+    "upload": "Arquivo selecionado pelo input original; wrapper de ensaio pré-armazena usando signed-upload-url e signed-upload-confirm originais"
+  },
+  "extraction": {
+    "method": "Parser PDF e regras locais originais, sem IA/OCR pago",
+    "recognizedLayout": false,
+    "originalEndpointResponse": {
+      "numeroEmpenho": "000009",
+      "anoEmpenho": "2099",
+      "processo": "000009/2099",
+      "dataEmissao": "2099-01-12",
+      "credor": null,
+      "cnpjCpf": "99.000.000/0001-59",
+      "tipoCnpj": "cnpj",
+      "valor": null,
+      "descricao": "Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099 — RG: 7003 Continuação: entrega fictícia em duas parcelas, sem operação real. FIM DO HISTÓRICO — ambas as páginas compõem o documento. Credor sintético: FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL CNPJ SINTÉTICO: 99.000.000/0001-59 Emissão: 12/01/2099 — Valor: R$ 432,10 Este é exclusivamente um documento fictício para homologação. O CNPJ tem validação matemática local; nenhum cadastro foi consulta",
+      "regNumero": null,
+      "regIlegivel": true,
+      "isOrdemCompra": false,
+      "empenhoEstruturadoEncontrado": false,
+      "totalPaginas": 2,
+      "empenhosDetectados": 0
+    },
+    "visibleDialogBeforeCorrections": [
+      {
+        "id": "extract-numero",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "id": "extract-ano",
+        "type": "text",
+        "value": "2026"
+      },
+      {
+        "id": "extract-rg-empenho",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "id": "extract-processo",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "id": "extract-data",
+        "type": "date",
+        "value": "2026-12-03"
+      },
+      {
+        "id": "extract-credor",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "id": "extract-cnpj",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "id": "extract-valor",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "id": "extract-descricao",
+        "type": "textarea",
+        "value": ""
+      }
+    ],
+    "comparison": [
+      {
+        "field": "empenho",
+        "originalExtractorValue": "000009",
+        "beforeDialogValue": "",
+        "after": "00009",
+        "extractorExactlyCorrect": false,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "exercicio",
+        "originalExtractorValue": "2099",
+        "beforeDialogValue": "2026",
+        "after": "2099",
+        "extractorExactlyCorrect": true,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "rg",
+        "originalExtractorValue": null,
+        "beforeDialogValue": "",
+        "after": "7003",
+        "extractorExactlyCorrect": false,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "processo",
+        "originalExtractorValue": "000009/2099",
+        "beforeDialogValue": "",
+        "after": "000009/2099",
+        "extractorExactlyCorrect": true,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "emissao",
+        "originalExtractorValue": "2099-01-12",
+        "beforeDialogValue": "2026-12-03",
+        "after": "2099-01-12",
+        "extractorExactlyCorrect": true,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "credor",
+        "originalExtractorValue": null,
+        "beforeDialogValue": "",
+        "after": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+        "extractorExactlyCorrect": false,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "cnpj",
+        "originalExtractorValue": "99.000.000/0001-59",
+        "beforeDialogValue": "",
+        "after": "99.000.000/0001-59",
+        "extractorExactlyCorrect": true,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "valor",
+        "originalExtractorValue": null,
+        "beforeDialogValue": "",
+        "after": "432,10",
+        "extractorExactlyCorrect": false,
+        "uiMode": "cadastro manual original"
+      },
+      {
+        "field": "historico",
+        "originalExtractorValue": "Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099 — RG: 7003 Continuação: entrega fictícia em duas parcelas, sem operação real. FIM DO HISTÓRICO — ambas as páginas compõem o documento. Credor sintético: FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL CNPJ SINTÉTICO: 99.000.000/0001-59 Emissão: 12/01/2099 — Valor: R$ 432,10 Este é exclusivamente um documento fictício para homologação. O CNPJ tem validação matemática local; nenhum cadastro foi consulta",
+        "beforeDialogValue": "",
+        "after": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+        "extractorExactlyCorrect": false,
+        "uiMode": "cadastro manual original"
+      }
+    ],
+    "note": "Apesar de alguns valores corretos na resposta da API, a interface descartou o conjunto não reconhecido e mostrou campos vazios com defaults de ano/data."
+  },
+  "manualCoverage": {
+    "used": true,
+    "path": "Processos de Despesas → Adicionar Empenho → Preencher dados manualmente",
+    "fieldsAfter": [
+      {
+        "id": "input-numero-empenho",
+        "type": "text",
+        "value": "00009"
+      },
+      {
+        "id": "input-licit-ano-processo",
+        "type": "text",
+        "value": "2099"
+      },
+      {
+        "id": "input-rg-empenho",
+        "type": "text",
+        "value": "7003"
+      },
+      {
+        "id": "input-licit-numero-processo",
+        "type": "text",
+        "value": "000009/2099"
+      },
+      {
+        "id": "input-licit-date",
+        "type": "date",
+        "value": "2099-01-12"
+      },
+      {
+        "id": "input-licit-desc",
+        "type": "textarea",
+        "value": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+      },
+      {
+        "id": "input-valor-empenho",
+        "type": "text",
+        "value": "432,10"
+      },
+      {
+        "id": "input-despesa-empresa-nome",
+        "type": "text",
+        "value": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL"
+      },
+      {
+        "id": "input-despesa-empresa-cnpj",
+        "type": "text",
+        "value": "99.000.000/0001-59"
+      }
+    ],
+    "fieldsReadBackEqualToPDF": true,
+    "scope": "Formulário original de classificação manual preenchido; não avançou para Anexar Documentos nem acionou confirmação final.",
+    "noParserOrValidatorChanges": true,
+    "nativeDateCaveat": "O valor DOM é 2099-01-12, ou seja 12 de janeiro de 2099, conforme PDF. O controle date nativo capturado exibe 01/12/2099 em ordem MM/DD, mesmo com navigator.language pt-BR. Não foi alterado o controle original para mascarar essa diferença visual."
+  },
+  "safety": {
+    "finalSaveClicked": false,
+    "finalSaveAuthorized": false,
+    "finalSaveGuardHttpStatus": 423,
+    "finalIndexedDocuments": 0,
+    "independentVisualApprovalPending": true,
+    "previousMockApprovalReused": false,
+    "agentReview": "Somente segurança da exportação e conferência operacional; aguarda revisão externa dos novos pixels."
+  },
+  "isolation": {
+    "onlyExistingCloudWorkspace": true,
+    "networkNamespaceSeparated": true,
+    "activeInterfaces": [
+      "lo"
+    ],
+    "externalRoutes": 0,
+    "listen": "127.0.0.1",
+    "productionAppVariablesInherited": false,
+    "originalSeedExecuted": false,
+    "externalProductionServicesUsed": false,
+    "businessSchedulers": false,
+    "concurrentTestRuns": false,
+    "testProcessesEndedAfterCapture": true,
+    "paidServiceProvisioned": false,
+    "projectPrivacy": "Configurações oficiais anteriormente verificadas foram preservadas; sem nova mudança de acesso ou publicação nesta etapa."
+  },
+  "reconciliation": {
+    "central": {
+      "tracked": 3,
+      "previousDocumentaryPending": 2,
+      "correctedNotSaved": 1,
+      "confirmed": 0,
+      "uncertain": 0,
+      "paused": true
+    },
+    "ged": {
+      "finalIndexed": 0,
+      "currentTemporaryPDFs": 1,
+      "currentRenderedPages": 2
+    }
+  },
+  "files": [
+    {
+      "path": "DOC-FICTICIO-003.pdf",
+      "bytes": 3174,
+      "sha256": "ab41d5366c8119fdf68b1fc643936e70acca7e37031ad8161ae46e8d831a14ba",
+      "method": "PDF vetorial exclusivamente fictício criado no workspace cloud; bytes conservados após geração"
+    },
+    {
+      "path": "DOC003-pagina-1.png",
+      "bytes": 81146,
+      "sha256": "f0ef738c5f9c1ef920993064b0564d6d922e42e0a18de31b188e6b568a61aa10",
+      "width": 622,
+      "height": 879,
+      "method": "PNG dos pixels do canvas renderizado pelo visualizador original do GED"
+    },
+    {
+      "path": "DOC003-pagina-2.png",
+      "bytes": 73578,
+      "sha256": "6c1c6e9fbe8878d57cafe016f0a8301b8603eaec832ec9beb29d0fef02acfd09",
+      "width": 622,
+      "height": 879,
+      "method": "PNG dos pixels do canvas renderizado pelo visualizador original do GED"
+    },
+    {
+      "path": "DOC003-extracao-original-antes-de-corrigir.png",
+      "bytes": 214406,
+      "sha256": "b48123741485b51cd58bea63f526b9f38eb078d259ee9f706786e7106cd6dceb",
+      "width": 1800,
+      "height": 1500,
+      "method": "Captura real de tela por Chromium DevTools; sem edição ou montagem"
+    },
+    {
+      "path": "DOC003-campos-corrigidos-sem-salvar.png",
+      "bytes": 268423,
+      "sha256": "2f90cd855bb5a973a86ae11c15f6e0239773eae01924f35cc6166707538e619d",
+      "width": 1800,
+      "height": 1899,
+      "method": "Captura real de tela por Chromium DevTools; sem edição ou montagem"
+    }
+  ]
+}
