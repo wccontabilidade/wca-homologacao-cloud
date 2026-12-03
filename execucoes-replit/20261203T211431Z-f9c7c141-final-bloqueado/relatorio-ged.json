@@ -1,0 +1,178 @@
+{
+  "result": "BLOQUEADO — nenhuma indexação final",
+  "documents": [],
+  "indexed": 0,
+  "nativeSaveEvents": 0,
+  "nativeSkipEvents": 2,
+  "filesAndEvents": [
+    {
+      "nativeFileId": "221677f4-9278-4cdc-ba1d-570fe4281621",
+      "file": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "module": "processo_despesas",
+      "status": "pulado",
+      "batchId": "lote-1796332492882-c9lh85",
+      "nativeEventId": "b8630740-d99e-4ba6-85c3-665981a7ed4c",
+      "nativeAction": "lote_pular",
+      "nativeGenericReason": "Pulado por você — o sistema não identificou como documento de empenho",
+      "preciseCentralReason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico",
+      "sentAt": "2026-12-03T21:14:54.510Z",
+      "eventAt": "2026-12-03T21:14:54.460Z",
+      "finalDocumentId": null,
+      "nativeEventEntityIdIsEmpty": true,
+      "correlatedBy": "nome + pasta + loteId, não por soma de totais"
+    },
+    {
+      "nativeFileId": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+      "file": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "module": "processo_despesas",
+      "status": "pulado",
+      "batchId": "lote-1796332492882-c9lh85",
+      "nativeEventId": "61760bc3-0429-41a4-ae90-2d64afb956eb",
+      "nativeAction": "lote_pular",
+      "nativeGenericReason": "Pulado por você — o sistema não identificou como documento de empenho",
+      "preciseCentralReason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente",
+      "sentAt": "2026-12-03T21:14:55.053Z",
+      "eventAt": "2026-12-03T21:14:55.040Z",
+      "finalDocumentId": null,
+      "nativeEventEntityIdIsEmpty": true,
+      "correlatedBy": "nome + pasta + loteId, não por soma de totais"
+    }
+  ],
+  "nativeHttpEvidence": [
+    {
+      "endpoint": "/api/documents",
+      "status": 200
+    },
+    {
+      "endpoint": "/api/arquivos-lote",
+      "status": 201
+    },
+    {
+      "endpoint": "/api/arquivos-lote",
+      "status": 201
+    },
+    {
+      "endpoint": "/api/documents",
+      "status": 400
+    }
+  ],
+  "temporaryUpload": [
+    {
+      "bytes": 3049,
+      "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+      "finalDocumentId": null
+    }
+  ],
+  "finalAttachmentLinkProven": false,
+  "documentId": null,
+  "approvedFieldsProvenOnlyInUI": {
+    "extract-numero": "00009",
+    "extract-ano": "2099",
+    "extract-rg-empenho": "7003",
+    "input-rg-manual": "7003",
+    "extract-processo": "000009/2099",
+    "extract-data": "2099-01-12",
+    "extract-credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+    "extract-cnpj": "99.000.000/0001-59",
+    "extract-valor": "432,10",
+    "extract-descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+  },
+  "storageBlock": {
+    "observedHttpStatus": 400,
+    "approvedGuardPassed": true,
+    "diagnosis": "Adaptador local devolveu chave sob gcs:/lab/. O contrato validado pelo GED original admite prefixo gcs:/uploads/, não esse prefixo de ensaio.",
+    "isProductionGedDefectProven": false,
+    "isLabAdapterContractMismatch": true,
+    "originalHttpErrorBodyPreserved": false,
+    "sourceDefinedMessageForRejectedKey": "Caminho de armazenamento inválido",
+    "note": "Status 400 foi capturado. Corpo exato da resposta não foi preservado; causa foi identificada pela análise do fluxo e do contrato original. Não houve nova tentativa para recriar a resposta."
+  },
+  "nativeReports": {
+    "originalComponents": true,
+    "byUploadDate": [
+      "2026-12-01",
+      "2026-12-31"
+    ],
+    "response": {
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "totais": {
+        "total": 0,
+        "empenhos": 0,
+        "ops": 0,
+        "outros": 0,
+        "ia": 0,
+        "manual": 0,
+        "naoInformado": 0
+      },
+      "items": [],
+      "naoIndexados": [
+        {
+          "id": "221677f4-9278-4cdc-ba1d-570fe4281621",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:54.510Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-A"
+        },
+        {
+          "id": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:55.053Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-B"
+        }
+      ],
+      "sequenciaLote": [
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:54.460Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-A",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:55.040Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-B",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        }
+      ]
+    },
+    "conference": "Zero documentos indexados",
+    "batchHistory": "Um lote desta execução com dois Pular, zero salvar. Título nativo usa a primeira pasta; linhas preservam A e B."
+  },
+  "source": {
+    "commit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "originalFilesVerified": 44,
+    "originalFilesUnchanged": true,
+    "parserAndValidatorsUnchanged": true,
+    "originalDemoOcrFallbackStillBlocked": true
+  },
+  "preflightPreserved": {
+    "documents": 0,
+    "nativeSaveEvents": 0,
+    "nativeSkipEvents": 2,
+    "ownAuthorizationComparisonCorrected": true,
+    "explanation": "Tentativa isolada anterior foi recusada pelo firewall do laboratório ao comparar processo inteiro com campos número/ano. Tinha zero documentos, zero salvar e dois Pular. Banco e eventos foram preservados, não mesclados nem apagados. A execução atual tem outros dois Pular."
+  },
+  "notProven": [
+    "Indexação de DOC003",
+    "ID e campos finais no PostgreSQL",
+    "Vínculo final com anexo",
+    "Um lote com 1 salvo + 2 pulados",
+    "Falha após commit e recuperação sem duplicar"
+  ]
+}

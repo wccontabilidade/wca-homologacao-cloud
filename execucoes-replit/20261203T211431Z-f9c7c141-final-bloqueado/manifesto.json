@@ -1,0 +1,225 @@
+{
+  "stageVersion": "lote-nativo-final-bloqueado-1",
+  "createdAt": "2026-12-03T21:30:55.126Z",
+  "runId": "20261203T211431Z-f9c7c141-final-bloqueado",
+  "outcome": "BLOQUEADO, NÃO APROVADO COMO ENSAIO FINAL",
+  "paused": true,
+  "approval": "https://github.com/wccontabilidade/wca-homologacao-cloud/blob/a3a4d8d49ceb1b1b091322aa12f6947475655edf/revisoes/ETAPA3-DOC003-LAYOUT02-APROVACAO.json",
+  "pdfSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+  "pdfBytes": 3049,
+  "pdfRegenerated": false,
+  "source": {
+    "commit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "originalFilesVerified": 44,
+    "originalFilesUnchanged": true,
+    "parserAndValidatorsUnchanged": true,
+    "originalDemoOcrFallbackStillBlocked": true
+  },
+  "summary": {
+    "targets": 3,
+    "confirmed": 0,
+    "documentaryPending": 2,
+    "technicalBlocked": 1,
+    "uncertain": 0,
+    "paused": true
+  },
+  "storageBlock": {
+    "observedHttpStatus": 400,
+    "approvedGuardPassed": true,
+    "diagnosis": "Adaptador local devolveu chave sob gcs:/lab/. O contrato validado pelo GED original admite prefixo gcs:/uploads/, não esse prefixo de ensaio.",
+    "isProductionGedDefectProven": false,
+    "isLabAdapterContractMismatch": true,
+    "originalHttpErrorBodyPreserved": false,
+    "sourceDefinedMessageForRejectedKey": "Caminho de armazenamento inválido",
+    "note": "Status 400 foi capturado. Corpo exato da resposta não foi preservado; causa foi identificada pela análise do fluxo e do contrato original. Não houve nova tentativa para recriar a resposta."
+  },
+  "continuity": {
+    "mode": "blocked-readonly",
+    "restartAndReadVerified": true,
+    "postCommitFaultProven": false,
+    "saveClicks": 0,
+    "pauseHttpStatus": 423,
+    "nativeReportComponentsUsed": true,
+    "documentsAfterRestart": 0,
+    "skipEventsAfterRestart": 2,
+    "saveEventsAfterRestart": 0,
+    "pause": {
+      "status": 423,
+      "message": "Central pausada ou gravação em curso",
+      "noDocumentPayload": true
+    },
+    "processesEnded": {
+      "ended": true,
+      "postgresPidAbsent": true
+    },
+    "preservedSamePostgresDataDirectory": true,
+    "preservedSameLocalFilesAndCentralState": true,
+    "faultAfterCommitExercised": false,
+    "actualInterruption": "Encerramento normal e reinícios sequenciais de servidor, Chromium e PostgreSQL após recusa HTTP 400, não após commit. Nenhum SIGKILL pós-commit foi disparado.",
+    "noNewBusinessSaveDuringRestart": true,
+    "temporaryUploadIntegrity": [
+      {
+        "bytes": 3049,
+        "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+        "finalDocumentId": null
+      }
+    ],
+    "inference": "Reinício/releitura dos Pular e arquivo temporário comprovados; não comprovam retomada de indexação final."
+  },
+  "filesAndEvents": [
+    {
+      "nativeFileId": "221677f4-9278-4cdc-ba1d-570fe4281621",
+      "file": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "module": "processo_despesas",
+      "status": "pulado",
+      "batchId": "lote-1796332492882-c9lh85",
+      "nativeEventId": "b8630740-d99e-4ba6-85c3-665981a7ed4c",
+      "nativeAction": "lote_pular",
+      "nativeGenericReason": "Pulado por você — o sistema não identificou como documento de empenho",
+      "preciseCentralReason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico",
+      "sentAt": "2026-12-03T21:14:54.510Z",
+      "eventAt": "2026-12-03T21:14:54.460Z",
+      "finalDocumentId": null,
+      "nativeEventEntityIdIsEmpty": true,
+      "correlatedBy": "nome + pasta + loteId, não por soma de totais"
+    },
+    {
+      "nativeFileId": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+      "file": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "module": "processo_despesas",
+      "status": "pulado",
+      "batchId": "lote-1796332492882-c9lh85",
+      "nativeEventId": "61760bc3-0429-41a4-ae90-2d64afb956eb",
+      "nativeAction": "lote_pular",
+      "nativeGenericReason": "Pulado por você — o sistema não identificou como documento de empenho",
+      "preciseCentralReason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente",
+      "sentAt": "2026-12-03T21:14:55.053Z",
+      "eventAt": "2026-12-03T21:14:55.040Z",
+      "finalDocumentId": null,
+      "nativeEventEntityIdIsEmpty": true,
+      "correlatedBy": "nome + pasta + loteId, não por soma de totais"
+    }
+  ],
+  "nativeHttpEvidence": [
+    {
+      "endpoint": "/api/documents",
+      "status": 200
+    },
+    {
+      "endpoint": "/api/arquivos-lote",
+      "status": 201
+    },
+    {
+      "endpoint": "/api/arquivos-lote",
+      "status": 201
+    },
+    {
+      "endpoint": "/api/documents",
+      "status": 400
+    }
+  ],
+  "separatePreflight": {
+    "documents": 0,
+    "nativeSaveEvents": 0,
+    "nativeSkipEvents": 2,
+    "ownAuthorizationComparisonCorrected": true,
+    "explanation": "Tentativa isolada anterior foi recusada pelo firewall do laboratório ao comparar processo inteiro com campos número/ano. Tinha zero documentos, zero salvar e dois Pular. Banco e eventos foram preservados, não mesclados nem apagados. A execução atual tem outros dois Pular."
+  },
+  "notProven": [
+    "Indexação de DOC003",
+    "ID e campos finais no PostgreSQL",
+    "Vínculo final com anexo",
+    "Um lote com 1 salvo + 2 pulados",
+    "Falha após commit e recuperação sem duplicar"
+  ],
+  "privacy": {
+    "appPublished": false,
+    "accessOrPrivatePreviewChanged": false,
+    "editorControlsFreshlyReread": false,
+    "note": "Última configuração oficial anteriormente verificada foi preservada; não se apresenta padrão da plataforma como leitura atual."
+  },
+  "isolation": {
+    "sameExistingCloudWorkspace": true,
+    "networkOnlyLoopback": true,
+    "externalRoutes": 0,
+    "exclusiveLocalPostgresAndFiles": true,
+    "productionVariablesInherited": false,
+    "otherProjectsTouched": false,
+    "storageAdapter": "SIMULADO",
+    "externalProductionServicesUsed": false,
+    "newPaidServiceProvisioned": false,
+    "agentCreditBalanceOrConsumptionKnown": false,
+    "recurringJobs": false,
+    "testProcessesEnded": true
+  },
+  "exportReview": {
+    "excluded": [
+      "01-lote-seletor-origem.png",
+      "02-DOC001-antes-pular.png",
+      "03-DOC002-antes-pular.png",
+      "DIAGNOSTICO-save-nao-confirmado.png"
+    ],
+    "exclusionReasons": [
+      "Diálogo de origem contém placeholder com nome próprio preexistente na fonte; mantido privado, sem editar o componente ou a imagem.",
+      "Capturas 02/03 ocorreram em transição/animação ou com canvas ainda no PDF anterior; não foram usadas como prova estável.",
+      "Capturas 04/05 mostram o lote e os campos originais; a segunda página ainda estava em desenho. Não se afirma nova renderização integral das duas páginas nesta etapa. As quatro imagens aprovadas anteriores permanecem no commit de aprovação."
+    ],
+    "editorOrPrivateCodeExported": false,
+    "credentialsOrEnvironmentLogsExported": false,
+    "pdfFilesExportedThisStage": false
+  },
+  "files": [
+    {
+      "path": "04-DOC003-lote-extracao-original.png",
+      "bytes": 243301,
+      "sha256": "2cd30e8d0d953ffb60d9851d078135f83067f0feb7e9f9e65bc6ba0cdb4e15ed"
+    },
+    {
+      "path": "05-DOC003-lote-aprovado-antes-save.png",
+      "bytes": 203238,
+      "sha256": "3ecfa6435264df9429d0f35f0d2cb35d840d8d708826f71b9c19ef2c8c600f48"
+    },
+    {
+      "path": "07-acervo-DOC003-apos-retomada.png",
+      "bytes": 91628,
+      "sha256": "6eb3dca3a46a10c9454d1e1a8d4385c8f0996d14af9a168d703751d8758a4f46"
+    },
+    {
+      "path": "09-gestao-relatorios-original.png",
+      "bytes": 159182,
+      "sha256": "47894784c2dbbf6b0d0bbec8c45ff760218626f69e0d2e22027a5ea75d905203"
+    },
+    {
+      "path": "10-conferencia-indexacao-original-dez2026.png",
+      "bytes": 101001,
+      "sha256": "336e59d9e648b385253afd622467ce2e6546de6bcbe09bb1dad1995ac06c547b"
+    },
+    {
+      "path": "11-historico-lotes-original-dez2026.png",
+      "bytes": 121390,
+      "sha256": "716efdf4d48114fd4521eb99606bb6da659fe3100177c13de83ae2c2b1398e2c"
+    },
+    {
+      "path": "13-central-fila-pausada-e-operacoes.png",
+      "bytes": 202810,
+      "sha256": "75c0e73dae34f83ee604fd8f28cc4f7178d71b9724598c94fda28d074c5488ea"
+    },
+    {
+      "path": "relatorio-ged.json",
+      "bytes": 6915,
+      "sha256": "529aa8bd7008ec20b23ffbd0194d59045ed6b40bea822c16f6593e769aad1740"
+    },
+    {
+      "path": "relatorio-central.json",
+      "bytes": 3431,
+      "sha256": "f7bf885b728f9657e9b7f207c6a33ef5a3e3adef6589d12e73df121114336992"
+    },
+    {
+      "path": "continuidade-e-pausa.json",
+      "bytes": 1156,
+      "sha256": "a9ff4f3a34e55403b309da7d8658a0f24232103a45697c366d07977e003ef410"
+    }
+  ]
+}

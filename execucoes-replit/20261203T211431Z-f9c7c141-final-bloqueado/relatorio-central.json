@@ -1,0 +1,94 @@
+{
+  "paused": true,
+  "files": [
+    {
+      "name": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "state": "pendencia_documental",
+      "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico",
+      "nativeSkipPersisted": true,
+      "gedGenericReason": "Pulado por você — o sistema não identificou como documento de empenho",
+      "batchId": "lote-1796332492882-c9lh85"
+    },
+    {
+      "name": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "state": "pendencia_documental",
+      "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente",
+      "nativeSkipPersisted": true,
+      "gedGenericReason": "Pulado por você — o sistema não identificou como documento de empenho",
+      "batchId": "lote-1796332492882-c9lh85"
+    },
+    {
+      "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-C",
+      "state": "bloqueado_tecnico",
+      "reason": "HTTP 400 do GED original. Contrato do adaptador local gera prefixo de chave incompatível com a validação original de armazenamento. Nenhum save avulso tentado."
+    }
+  ],
+  "operations": [
+    {
+      "time": "2026-12-03T21:14:54.526Z",
+      "kind": "pular_nativo_persistiu",
+      "file": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A"
+    },
+    {
+      "time": "2026-12-03T21:14:55.080Z",
+      "kind": "pular_nativo_persistiu",
+      "file": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B"
+    },
+    {
+      "time": "2026-12-03T21:14:57.193Z",
+      "kind": "conciliacao_antes_de_gravar",
+      "existingDocuments": 0
+    },
+    {
+      "time": "2026-12-03T21:14:57.197Z",
+      "kind": "unica_tentativa_nativa_autorizada",
+      "file": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "batchId": "lote-1796332492882-c9lh85",
+      "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+    },
+    {
+      "time": "2026-12-03T21:20:24Z",
+      "kind": "pausado_apos_recusa_original_http400"
+    },
+    {
+      "time": "2026-12-03T21:20:31.377Z",
+      "kind": "pausa_ativada"
+    },
+    {
+      "time": "2026-12-03T21:21:40Z",
+      "kind": "pausado_apos_recusa_original_http400"
+    },
+    {
+      "time": "2026-12-03T21:21:46.359Z",
+      "kind": "pausa_ativada"
+    },
+    {
+      "time": "2026-12-03T21:25:38Z",
+      "kind": "pausado_apos_recusa_original_http400"
+    },
+    {
+      "time": "2026-12-03T21:25:48.964Z",
+      "kind": "pausa_ativada"
+    }
+  ],
+  "approvalRead": true,
+  "approvalResource": "https://github.com/wccontabilidade/wca-homologacao-cloud/blob/a3a4d8d49ceb1b1b091322aa12f6947475655edf/revisoes/ETAPA3-DOC003-LAYOUT02-APROVACAO.json",
+  "authorizationGranted": true,
+  "authorizationHash": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+  "authorizationConsumedByCommittedIndexing": false,
+  "totals": {
+    "targets": 3,
+    "confirmed": 0,
+    "documentaryPending": 2,
+    "technicalBlocked": 1,
+    "uncertain": 0,
+    "paused": true
+  },
+  "previousGenericLayoutIsNotAFourthTarget": true,
+  "reconciliation": "Central 3 alvos = 2 pendências documentais com Pular nativo + 1 bloqueio técnico antes de indexar. GED: 2 arquivos pulados, 2 eventos lote_pular, 0 documentos e 0 lote_salvar."
+}
