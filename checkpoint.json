@@ -3,28 +3,28 @@
   "synthetic_only": true,
   "scenario_id": "continuidade-ficticia-20261203-v1",
   "source_evidence_commit": "dded6cc30ecd6fd18fef3fff431dcca0f9fdd229",
-  "phase": "result_uncertain",
-  "previous_checkpoint": "52e957599a620d819c3becfbe021577e9ba0611c",
+  "phase": "completed_paused",
+  "previous_checkpoint": "a5b749fa066d8229481c01f1be78ada908cebf8a",
   "identity": {
     "provider": "GitHub Actions",
     "run_id": "47180040864",
     "run_attempt": "1",
-    "job": "boundary",
+    "job": "recover",
     "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
     "runner_environment": "github-hosted",
     "runner_os": "Linux",
     "runner_arch": "X64",
-    "runner_name": "GitHub Actions 1000000005",
+    "runner_name": "GitHub Actions 1000000006",
     "platform": "linux",
     "node_version": "v22.23.5",
-    "phase": "boundary",
-    "at": "2026-12-03T19:01:05.247Z",
+    "phase": "recover",
+    "at": "2026-12-03T19:01:56.940Z",
     "browser_version": "159.0.8154.6"
   },
   "state": {
     "schema_version": 1,
     "synthetic_only": true,
-    "paused": false,
+    "paused": true,
     "items": [
       {
         "id": "DOC-001",
@@ -39,7 +39,7 @@
           "valor": "1.234,56",
           "historico": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real."
         },
-        "status": "result_uncertain",
+        "status": "confirmed_mock",
         "pages": 2,
         "reason": null,
         "corrections": [
@@ -80,7 +80,8 @@
             "source": "ChatGPT: conferência das imagens do PDF fictício"
           }
         ],
-        "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"
+        "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+        "mock_record_id": "MOCK-0001"
       },
       {
         "id": "DOC-002",
@@ -102,7 +103,40 @@
         "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091"
       }
     ],
-    "mock_ged": [],
+    "mock_ged": [
+      {
+        "record_id": "MOCK-0001",
+        "source_id": "DOC-001",
+        "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+        "fields": {
+          "orgao": "ÓRGÃO FICTÍCIO ALFA",
+          "exercicio": "2099",
+          "numero": "00007",
+          "rg": "RG-FIC-7001",
+          "valor": "1.234,56",
+          "historico": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real."
+        },
+        "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+        "sandbox_id": "continuidade-ficticia-20261203-v1",
+        "checkpoint_before_save": "fe75fd09928becbf82241581542574075b6d622a",
+        "persisted_by": {
+          "provider": "GitHub Actions",
+          "run_id": "47180040864",
+          "run_attempt": "1",
+          "job": "boundary",
+          "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+          "runner_environment": "github-hosted",
+          "runner_os": "Linux",
+          "runner_arch": "X64",
+          "runner_name": "GitHub Actions 1000000005",
+          "platform": "linux",
+          "node_version": "v22.23.5",
+          "phase": "boundary",
+          "at": "2026-12-03T19:01:05.247Z",
+          "browser_version": "159.0.8154.6"
+        }
+      }
+    ],
     "events": [
       {
         "at": "2026-12-03T19:00:06.583Z",
@@ -151,16 +185,76 @@
       {
         "at": "2026-12-03T19:01:08.730Z",
         "type": "resumed"
+      },
+      {
+        "at": "2026-12-03T19:01:58.337Z",
+        "type": "reconciled_before_retry",
+        "queried_before_retry": true,
+        "record_id": "MOCK-0001",
+        "source_id": "DOC-001",
+        "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+        "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+        "checkpoint_before_save": "fe75fd09928becbf82241581542574075b6d622a",
+        "durable_ledger_commit": "a5b749fa066d8229481c01f1be78ada908cebf8a",
+        "ledger_job": {
+          "provider": "GitHub Actions",
+          "run_id": "47180040864",
+          "run_attempt": "1",
+          "job": "boundary",
+          "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+          "runner_environment": "github-hosted",
+          "runner_os": "Linux",
+          "runner_arch": "X64",
+          "runner_name": "GitHub Actions 1000000005",
+          "platform": "linux",
+          "node_version": "v22.23.5",
+          "phase": "boundary",
+          "at": "2026-12-03T19:01:05.247Z",
+          "browser_version": "159.0.8154.6"
+        },
+        "recovery_job": {
+          "provider": "GitHub Actions",
+          "run_id": "47180040864",
+          "run_attempt": "1",
+          "job": "recover",
+          "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+          "runner_environment": "github-hosted",
+          "runner_os": "Linux",
+          "runner_arch": "X64",
+          "runner_name": "GitHub Actions 1000000006",
+          "platform": "linux",
+          "node_version": "v22.23.5",
+          "phase": "recover",
+          "at": "2026-12-03T19:01:56.940Z",
+          "browser_version": "159.0.8154.6"
+        }
+      },
+      {
+        "at": "2026-12-03T19:01:58.788Z",
+        "type": "duplicate_save_prevented",
+        "id": "DOC-001"
+      },
+      {
+        "at": "2026-12-03T19:01:58.790Z",
+        "type": "premature_save_blocked",
+        "id": "DOC-002"
+      },
+      {
+        "at": "2026-12-03T19:01:58.842Z",
+        "type": "paused"
+      },
+      {
+        "at": "2026-12-03T19:01:58.866Z",
+        "type": "blocked_by_pause",
+        "path": "/api/save"
+      },
+      {
+        "at": "2026-12-03T19:01:58.869Z",
+        "type": "blocked_by_pause",
+        "path": "/api/upload"
       }
     ],
     "continuity_scenario": "continuidade-ficticia-20261203-v1",
     "sandbox_id": "continuidade-ficticia-20261203-v1"
-  },
-  "inflight": {
-    "operation": "save",
-    "id": "DOC-001",
-    "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
-    "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
-    "status_before": "awaiting_final_visual_review"
   }
 }

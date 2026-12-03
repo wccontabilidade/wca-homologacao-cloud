@@ -2,24 +2,93 @@
   "provider": "GitHub Actions",
   "run_id": "47180040864",
   "run_attempt": "1",
-  "job": "pause",
+  "job": "recover",
   "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
   "runner_environment": "github-hosted",
   "runner_os": "Linux",
   "runner_arch": "X64",
-  "runner_name": "GitHub Actions 1000000004",
+  "runner_name": "GitHub Actions 1000000006",
   "platform": "linux",
   "node_version": "v22.23.5",
-  "phase": "pause",
-  "at": "2026-12-03T19:00:02.393Z",
+  "phase": "recover",
+  "at": "2026-12-03T19:01:56.940Z",
   "browser_version": "159.0.8154.6",
   "synthetic_only": true,
+  "scenario_id": "continuidade-ficticia-20261203-v1",
   "checks": [
     {
-      "name": "paused_save_and_upload_rejected",
+      "name": "cloud_ledger_survived_process_exit",
+      "passed": true
+    },
+    {
+      "name": "central_result_uncertain_reconciled_before_retry",
+      "passed": true
+    },
+    {
+      "name": "replay_keeps_same_record_id_and_count",
+      "passed": true
+    },
+    {
+      "name": "pending_document_cannot_be_saved",
+      "passed": true
+    },
+    {
+      "name": "final_pause_blocks_all_writes",
+      "passed": true
+    },
+    {
+      "name": "two_received_equal_one_confirmed_plus_one_pending",
       "passed": true
     }
   ],
-  "next_phase": "boundary",
-  "completed_at": "2026-12-03T19:00:07.468Z"
+  "reconciliation_before_replay": {
+    "queried_before_retry": true,
+    "record_id": "MOCK-0001",
+    "source_id": "DOC-001",
+    "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+    "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+    "checkpoint_before_save": "fe75fd09928becbf82241581542574075b6d622a",
+    "durable_ledger_commit": "a5b749fa066d8229481c01f1be78ada908cebf8a",
+    "ledger_job": {
+      "provider": "GitHub Actions",
+      "run_id": "47180040864",
+      "run_attempt": "1",
+      "job": "boundary",
+      "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+      "runner_environment": "github-hosted",
+      "runner_os": "Linux",
+      "runner_arch": "X64",
+      "runner_name": "GitHub Actions 1000000005",
+      "platform": "linux",
+      "node_version": "v22.23.5",
+      "phase": "boundary",
+      "at": "2026-12-03T19:01:05.247Z",
+      "browser_version": "159.0.8154.6"
+    },
+    "recovery_job": {
+      "provider": "GitHub Actions",
+      "run_id": "47180040864",
+      "run_attempt": "1",
+      "job": "recover",
+      "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+      "runner_environment": "github-hosted",
+      "runner_os": "Linux",
+      "runner_arch": "X64",
+      "runner_name": "GitHub Actions 1000000006",
+      "platform": "linux",
+      "node_version": "v22.23.5",
+      "phase": "recover",
+      "at": "2026-12-03T19:01:56.940Z",
+      "browser_version": "159.0.8154.6"
+    }
+  },
+  "ledger_blob_unchanged": "fba69702e05e28d0fe7a9072dc573c06a3c47211",
+  "final_paused": true,
+  "totals": {
+    "received": 2,
+    "confirmed_mock": 1,
+    "pending": 1
+  },
+  "limitation": "Jobs independentes com sessões reconstruídas. Não comprova sessão contínua, PC pessoal desligado ou compatibilidade com o GED real.",
+  "completed_at": "2026-12-03T19:02:00.159Z"
 }
