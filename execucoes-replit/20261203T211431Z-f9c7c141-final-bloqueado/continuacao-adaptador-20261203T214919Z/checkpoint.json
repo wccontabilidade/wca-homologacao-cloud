@@ -1,0 +1,187 @@
+{
+  "version": "continuacao-contrato-storage-1",
+  "time": "2026-12-03T21:49:19.261Z",
+  "sameExecution": true,
+  "samePostgresDataDirectory": true,
+  "sameLocalStorageAndAudit": true,
+  "previousCheckpointsPreserved": [
+    "ed01c530abfa5410dd5175bee3b52b27b21f88f7",
+    "550201bed9460167cc0b1d0c16e3bc1f499e8292"
+  ],
+  "sourceCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "originalSourceFilesVerifiedUnchanged": 44,
+  "approvalCommit": "a3a4d8d49ceb1b1b091322aa12f6947475655edf",
+  "approvalConsumed": false,
+  "fixture": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+  "bytes": 3049,
+  "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+  "adapter": {
+    "simulated": true,
+    "objectName": "uploads/56bab294-c13f-447a-8526-73123a116626.pdf",
+    "storageKey": "gcs:/uploads/56bab294-c13f-447a-8526-73123a116626.pdf",
+    "consistent": true,
+    "realGcsUsed": false,
+    "legacyObjectsPreserved": true
+  },
+  "stages": {
+    "before": {
+      "documents": 0,
+      "nativeSkipEvents": 2,
+      "nativeSaveEvents": 0
+    },
+    "uiClick": {
+      "time": "2026-12-03T21:47:40.865Z",
+      "label": "Confirmar e Salvar",
+      "attempt": 1,
+      "scope": "Somente pasta C"
+    },
+    "uiValuesReadBack": {
+      "extract-numero": "00009",
+      "extract-ano": "2099",
+      "extract-rg-empenho": "7003",
+      "input-rg-manual": "7003",
+      "extract-processo": "000009/2099",
+      "extract-data": "2099-01-12",
+      "extract-credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+      "extract-cnpj": "99.000.000/0001-59",
+      "extract-valor": "432,10",
+      "extract-descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+    },
+    "request": {
+      "method": "POST",
+      "path": "/api/documents",
+      "payload": {
+        "companyId": "lab-orgao-alfa",
+        "nomeOriginal": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+        "tamanhoArquivo": 3049,
+        "tipoDocumento": "Empenho",
+        "descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+        "dataDocumento": "2099-01-12",
+        "storageKey": "gcs:/uploads/56bab294-c13f-447a-8526-73123a116626.pdf",
+        "moduloOrigem": "processo_despesas",
+        "numeroProcesso": "000009",
+        "anoProcesso": "2099",
+        "empresaVencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+        "valorEmpenho": "432,10",
+        "numeroEmpenho": "00009",
+        "regNumero": "7003",
+        "pastaOrigem": "LOTE-FICTICIO/PASTA-C",
+        "loteId": "lote-1796334457963-bd1p7o"
+      },
+      "attemptCount": 1
+    },
+    "response": {
+      "status": 500,
+      "body": {
+        "message": "Erro ao salvar documento"
+      }
+    },
+    "after": {
+      "documents": 0,
+      "nativeSkipEvents": 2,
+      "nativeSaveEvents": 0
+    },
+    "nativeUploadProtocol": [
+      {
+        "path": "/api/documents/extract-empenho",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "path": "/api/documents/signed-upload-url",
+        "method": "POST",
+        "status": 200
+      },
+      {
+        "path": "/__lab/storage/56bab294-c13f-447a-8526-73123a116626.pdf",
+        "method": "PUT",
+        "status": 200
+      },
+      {
+        "path": "/api/documents/signed-upload-confirm",
+        "method": "POST",
+        "status": 200,
+        "json": {
+          "ok": true,
+          "size": 3049
+        }
+      },
+      {
+        "path": "/api/documents",
+        "method": "POST",
+        "status": 500
+      }
+    ],
+    "stoppedOnFirstNewError": true,
+    "interruption": {
+      "exercised": false,
+      "reason": "Sem commit: não foi autorizado simular interrupção pós-commit nem matar banco para fabricar prova."
+    },
+    "recoveryExecuted": false,
+    "centralConfirmed": false,
+    "ended": {
+      "allChildrenEnded": true,
+      "postgresStopped": true,
+      "recoveryExecuted": false,
+      "centralConfirmed": false,
+      "paused": true
+    }
+  },
+  "nativeBatchRelation": {
+    "oldPersistedBatchId": "lote-1796332492882-c9lh85",
+    "oldSkipEventIdsUnchanged": [
+      "61760bc3-0429-41a4-ae90-2d64afb956eb",
+      "b8630740-d99e-4ba6-85c3-665981a7ed4c"
+    ],
+    "newPastaCBatchIdFromOriginalUIRequest": "lote-1796334457963-bd1p7o",
+    "newBatchHasNoSuccessfulSaveOrIndexedFile": true,
+    "centralFiles": [
+      {
+        "name": "DOC-FICTICIO-001.pdf",
+        "folder": "LOTE-FICTICIO/PASTA-A",
+        "batchId": "lote-1796332492882-c9lh85",
+        "state": "pendencia_documental",
+        "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico"
+      },
+      {
+        "name": "DOC-FICTICIO-002.pdf",
+        "folder": "LOTE-FICTICIO/PASTA-B",
+        "batchId": "lote-1796332492882-c9lh85",
+        "state": "pendencia_documental",
+        "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente"
+      },
+      {
+        "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+        "folder": "LOTE-FICTICIO/PASTA-C",
+        "batchId": "lote-1796334457963-bd1p7o",
+        "state": "bloqueado_tecnico",
+        "reason": "HTTP 500: Erro ao salvar documento"
+      }
+    ]
+  },
+  "blocker": {
+    "httpMessage": "Erro ao salvar documento",
+    "httpStatus": 500,
+    "isolatedRelevantServerMessage": "Carga ou texto demonstrativo original BLOQUEADO no laboratório",
+    "explanation": "O prefixo de armazenamento passou. A rota original avançou até o fallback generateOcrText; a proteção do harness impede texto demonstrativo/fabricado. A UI nativa não enviou textoOcr. Não foi liberado esse fallback, fabricado OCR ou alterado o parser para obter sucesso.",
+    "errorLocation": "rota original POST /api/documents, antes de criar documento",
+    "exactFullStackOrLogsExported": false
+  },
+  "isolation": {
+    "cloudOnly": true,
+    "networkNamespaceWithLoopbackOnly": true,
+    "noExternalRoute": true,
+    "minimalCleanEnvironment": true,
+    "existingResourcesOnly": true,
+    "noNewServicesOrPresentedChargesAccepted": true,
+    "billingOrAgentCreditBalanceUnknown": true,
+    "accessSettingsUnchanged": true,
+    "noNewEditorPrivacyRead": true,
+    "noAppPublication": true,
+    "noProductionOrOtherProjectsTouched": true
+  },
+  "preExecution": {
+    "initialNamespaceSetupError": "Operation not permitted ao subir loopback; antes de iniciar banco, servidor ou navegador. Corrigida manutenção de capabilities do namespace do próprio usuário; nenhuma autorização de conta foi contornada.",
+    "servicesStartedOnlyAfterIsolationVerified": true
+  }
+}

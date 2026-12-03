@@ -1,0 +1,23 @@
+{
+  "version": "continuacao-contrato-storage-1",
+  "sourceCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "approvalCommit": "a3a4d8d49ceb1b1b091322aa12f6947475655edf",
+  "result": "HTTP500, zero indexações; parar sem recuperação",
+  "files": [
+    {
+      "path": "02-aprovado-antes-save.png",
+      "bytes": 229142,
+      "sha256": "eb226ac9a2b8c51b233db6b6694080b0aa79422813e1b4265cdd2b993a5a7cbc"
+    },
+    {
+      "path": "03-resposta-da-tentativa.png",
+      "bytes": 233375,
+      "sha256": "1a235ba14c16248c2761fbad3a3f7847c64b32ee3b3a3e2a0b8a878cc21988d0"
+    },
+    {
+      "path": "checkpoint.json",
+      "bytes": 6893,
+      "sha256": "a5e08467fe91f992db8560c003dbff6fc304b263f25c9d58439b9528c95c7987"
+    }
+  ]
+}
