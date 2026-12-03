@@ -3,28 +3,28 @@
   "synthetic_only": true,
   "scenario_id": "continuidade-ficticia-20261203-v1",
   "source_evidence_commit": "dded6cc30ecd6fd18fef3fff431dcca0f9fdd229",
-  "phase": "paused",
-  "previous_checkpoint": "b3bec2361eb61ef8fbeba04fdb4a3ab105ad368d",
+  "phase": "result_uncertain",
+  "previous_checkpoint": "52e957599a620d819c3becfbe021577e9ba0611c",
   "identity": {
     "provider": "GitHub Actions",
     "run_id": "47180040864",
     "run_attempt": "1",
-    "job": "pause",
+    "job": "boundary",
     "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
     "runner_environment": "github-hosted",
     "runner_os": "Linux",
     "runner_arch": "X64",
-    "runner_name": "GitHub Actions 1000000004",
+    "runner_name": "GitHub Actions 1000000005",
     "platform": "linux",
     "node_version": "v22.23.5",
-    "phase": "pause",
-    "at": "2026-12-03T19:00:02.393Z",
+    "phase": "boundary",
+    "at": "2026-12-03T19:01:05.247Z",
     "browser_version": "159.0.8154.6"
   },
   "state": {
     "schema_version": 1,
     "synthetic_only": true,
-    "paused": true,
+    "paused": false,
     "items": [
       {
         "id": "DOC-001",
@@ -39,7 +39,7 @@
           "valor": "1.234,56",
           "historico": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real."
         },
-        "status": "awaiting_final_visual_review",
+        "status": "result_uncertain",
         "pages": 2,
         "reason": null,
         "corrections": [
@@ -117,9 +117,50 @@
         "at": "2026-12-03T19:00:06.611Z",
         "type": "blocked_by_pause",
         "path": "/api/upload"
+      },
+      {
+        "at": "2026-12-03T19:01:08.657Z",
+        "type": "blocked_by_pause",
+        "path": "/api/save"
+      },
+      {
+        "at": "2026-12-03T19:01:08.659Z",
+        "type": "blocked_by_pause",
+        "path": "/api/upload"
+      },
+      {
+        "at": "2026-12-03T19:01:08.660Z",
+        "type": "pause_restored_in_new_cloud_job",
+        "previous_job": {
+          "provider": "GitHub Actions",
+          "run_id": "47180040864",
+          "run_attempt": "1",
+          "job": "pause",
+          "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+          "runner_environment": "github-hosted",
+          "runner_os": "Linux",
+          "runner_arch": "X64",
+          "runner_name": "GitHub Actions 1000000004",
+          "platform": "linux",
+          "node_version": "v22.23.5",
+          "phase": "pause",
+          "at": "2026-12-03T19:00:02.393Z",
+          "browser_version": "159.0.8154.6"
+        }
+      },
+      {
+        "at": "2026-12-03T19:01:08.730Z",
+        "type": "resumed"
       }
     ],
     "continuity_scenario": "continuidade-ficticia-20261203-v1",
     "sandbox_id": "continuidade-ficticia-20261203-v1"
+  },
+  "inflight": {
+    "operation": "save",
+    "id": "DOC-001",
+    "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+    "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+    "status_before": "awaiting_final_visual_review"
   }
 }
