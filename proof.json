@@ -1,0 +1,25 @@
+{
+  "provider": "GitHub Actions",
+  "run_id": "47180040864",
+  "run_attempt": "1",
+  "job": "pause",
+  "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+  "runner_environment": "github-hosted",
+  "runner_os": "Linux",
+  "runner_arch": "X64",
+  "runner_name": "GitHub Actions 1000000004",
+  "platform": "linux",
+  "node_version": "v22.23.5",
+  "phase": "pause",
+  "at": "2026-12-03T19:00:02.393Z",
+  "browser_version": "159.0.8154.6",
+  "synthetic_only": true,
+  "checks": [
+    {
+      "name": "paused_save_and_upload_rejected",
+      "passed": true
+    }
+  ],
+  "next_phase": "boundary",
+  "completed_at": "2026-12-03T19:00:07.468Z"
+}

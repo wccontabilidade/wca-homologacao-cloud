@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "synthetic_only": true,
+  "scenario_id": "continuidade-ficticia-20261203-v1",
+  "source_evidence_commit": "dded6cc30ecd6fd18fef3fff431dcca0f9fdd229",
+  "phase": "paused",
+  "previous_checkpoint": "b3bec2361eb61ef8fbeba04fdb4a3ab105ad368d",
+  "identity": {
+    "provider": "GitHub Actions",
+    "run_id": "47180040864",
+    "run_attempt": "1",
+    "job": "pause",
+    "source_commit": "caa604daffd78f932388fcd169408f4d6dfc6542",
+    "runner_environment": "github-hosted",
+    "runner_os": "Linux",
+    "runner_arch": "X64",
+    "runner_name": "GitHub Actions 1000000004",
+    "platform": "linux",
+    "node_version": "v22.23.5",
+    "phase": "pause",
+    "at": "2026-12-03T19:00:02.393Z",
+    "browser_version": "159.0.8154.6"
+  },
+  "state": {
+    "schema_version": 1,
+    "synthetic_only": true,
+    "paused": true,
+    "items": [
+      {
+        "id": "DOC-001",
+        "folder": "LOTE-FICTICIO/PASTA-A",
+        "name": "DOC-FICTICIO-001.pdf",
+        "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+        "fields": {
+          "orgao": "ÓRGÃO FICTÍCIO ALFA",
+          "exercicio": "2099",
+          "numero": "00007",
+          "rg": "RG-FIC-7001",
+          "valor": "1.234,56",
+          "historico": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real."
+        },
+        "status": "awaiting_final_visual_review",
+        "pages": 2,
+        "reason": null,
+        "corrections": [
+          {
+            "field": "orgao",
+            "before": "ÓRGÃO FICTÍCIO BETA",
+            "after": "ÓRGÃO FICTÍCIO ALFA",
+            "source": "ChatGPT: conferência das imagens do PDF fictício"
+          },
+          {
+            "field": "exercicio",
+            "before": "2098",
+            "after": "2099",
+            "source": "ChatGPT: conferência das imagens do PDF fictício"
+          },
+          {
+            "field": "numero",
+            "before": "0007",
+            "after": "00007",
+            "source": "ChatGPT: conferência das imagens do PDF fictício"
+          },
+          {
+            "field": "rg",
+            "before": "RG-FIC-700",
+            "after": "RG-FIC-7001",
+            "source": "ChatGPT: conferência das imagens do PDF fictício"
+          },
+          {
+            "field": "valor",
+            "before": "123,45",
+            "after": "1.234,56",
+            "source": "ChatGPT: conferência das imagens do PDF fictício"
+          },
+          {
+            "field": "historico",
+            "before": "Aquisição fictícia.",
+            "after": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+            "source": "ChatGPT: conferência das imagens do PDF fictício"
+          }
+        ],
+        "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"
+      },
+      {
+        "id": "DOC-002",
+        "folder": "LOTE-FICTICIO/PASTA-B",
+        "name": "DOC-FICTICIO-002.pdf",
+        "pdf_sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
+        "fields": {
+          "orgao": "ÓRGÃO FICTÍCIO ALFA",
+          "exercicio": "2099",
+          "numero": "00008",
+          "rg": "",
+          "valor": "80,00",
+          "historico": "Despesa fictícia."
+        },
+        "status": "pending",
+        "pages": 2,
+        "reason": "RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador.",
+        "corrections": [],
+        "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091"
+      }
+    ],
+    "mock_ged": [],
+    "events": [
+      {
+        "at": "2026-12-03T19:00:06.583Z",
+        "type": "paused"
+      },
+      {
+        "at": "2026-12-03T19:00:06.609Z",
+        "type": "blocked_by_pause",
+        "path": "/api/save"
+      },
+      {
+        "at": "2026-12-03T19:00:06.611Z",
+        "type": "blocked_by_pause",
+        "path": "/api/upload"
+      }
+    ],
+    "continuity_scenario": "continuidade-ficticia-20261203-v1",
+    "sandbox_id": "continuidade-ficticia-20261203-v1"
+  }
+}
