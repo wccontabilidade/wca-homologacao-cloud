@@ -1,0 +1,18 @@
+{
+  "scenario_id": "continuidade-ficticia-20261203-v1",
+  "synthetic_only": true,
+  "source_evidence_commit": "dded6cc30ecd6fd18fef3fff431dcca0f9fdd229",
+  "target_branch": "evidencias-continuidade",
+  "approved_document": {
+    "id": "DOC-001",
+    "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+    "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+    "reviewed_pages": [1, 2]
+  },
+  "pending_document": {
+    "id": "DOC-002",
+    "pdf_sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
+    "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091"
+  },
+  "expected_process_exit": 73
+}

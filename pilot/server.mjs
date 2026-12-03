@@ -15,7 +15,7 @@ export const fixtures = [
  source:{orgao:'ÓRGÃO FICTÍCIO ALFA',exercicio:'2099',numero:'00008',rg:'NÃO CONSTA NA PEÇA',valor:'80,00',historico:'Despesa inteiramente fictícia sem identificação RG. Deve permanecer pendente.'},
  extracted:{orgao:'ÓRGÃO FICTÍCIO ALFA',exercicio:'2099',numero:'00008',rg:'',valor:'80,00',historico:'Despesa fictícia.'}}
 ];
-export async function startServer(state, instruction) {
+export async function startServer(state, instruction, hooks = {}) {
  const events = state.events;
  const log = (type,data={})=>events.push({at:new Date().toISOString(),type,...data});
  const files = new Map();
@@ -63,7 +63,10 @@ export async function startServer(state, instruction) {
     const existing=state.mock_ged.find(i=>i.source_id===item.id);
     if(existing){log('duplicate_save_prevented',{id:item.id});return json(res,200,{record_id:existing.record_id,duplicate:true});}
     const record={record_id:'MOCK-'+String(state.mock_ged.length+1).padStart(4,'0'),source_id:item.id,pdf_sha256:item.pdf_sha256,fields:{...item.fields},fields_sha256:fieldHash(item.fields)};
-    state.mock_ged.push(record);item.status='confirmed_mock';item.mock_record_id=record.record_id;log('mock_saved_confirmed',{id:item.id,record_id:record.record_id});return json(res,201,record);
+    await hooks.persistRecord?.(record);
+    state.mock_ged.push(record);item.status='confirmed_mock';item.mock_record_id=record.record_id;log('mock_saved_confirmed',{id:item.id,record_id:record.record_id});
+    await hooks.afterDurableSave?.(record);
+    return json(res,201,record);
    }
    return json(res,404,{error:'Rota fora do ensaio'});
   }catch(error){return json(res,500,{error:String(error.message)});}
