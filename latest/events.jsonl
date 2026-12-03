@@ -12,3 +12,6 @@
 {"at":"2026-12-03T18:47:00.610Z","type":"premature_save_blocked","id":"DOC-001"}
 {"at":"2026-12-03T18:47:00.979Z","type":"pending_document","id":"DOC-002","reason":"RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador."}
 {"at":"2026-12-03T18:47:01.163Z","type":"premature_save_blocked","id":"DOC-002"}
+{"at":"2026-12-03T18:48:40.409Z","type":"mock_saved_confirmed","id":"DOC-001","record_id":"MOCK-0001"}
+{"at":"2026-12-03T18:48:40.436Z","type":"duplicate_save_prevented","id":"DOC-001"}
+{"at":"2026-12-03T18:48:40.901Z","type":"premature_save_blocked","id":"DOC-002"}

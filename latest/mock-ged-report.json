@@ -1,4 +1,19 @@
 {
   "synthetic_only": true,
-  "records": []
+  "records": [
+    {
+      "record_id": "MOCK-0001",
+      "source_id": "DOC-001",
+      "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+      "fields": {
+        "orgao": "ÓRGÃO FICTÍCIO ALFA",
+        "exercicio": "2099",
+        "numero": "00007",
+        "rg": "RG-FIC-7001",
+        "valor": "1.234,56",
+        "historico": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real."
+      },
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"
+    }
+  ]
 }

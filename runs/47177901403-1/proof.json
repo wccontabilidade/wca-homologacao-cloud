@@ -1,0 +1,73 @@
+{
+  "synthetic_only": true,
+  "provider": "GitHub Actions",
+  "run_id": "47177901403",
+  "run_attempt": "1",
+  "source_commit": "0672116769c47d793d6c7bc03a014fb90bed7237",
+  "previous_evidence_commit": "180cef50171b25b96910c0400fc84150fc6d102e",
+  "runner_environment": "github-hosted",
+  "runner_os": "Linux",
+  "platform": "linux",
+  "browser_version": "159.0.8154.6",
+  "playwright_version": "1.65.2",
+  "phase": "finalize",
+  "started_at": "2026-12-03T18:48:39.954Z",
+  "external_browser_requests_allowed": false,
+  "mode": "Etapas com sessões reconstruídas; não é sessão contínua do GED.",
+  "screenshots": [
+    {
+      "id": "DOC-001",
+      "page": 1,
+      "path": "images/DOC-001-pagina-1.png",
+      "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+      "status": "confirmed_mock"
+    },
+    {
+      "id": "DOC-001",
+      "page": 2,
+      "path": "images/DOC-001-pagina-2.png",
+      "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+      "status": "confirmed_mock"
+    },
+    {
+      "id": "DOC-002",
+      "page": 1,
+      "path": "images/DOC-002-pagina-1.png",
+      "pdf_sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
+      "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091",
+      "status": "pending"
+    },
+    {
+      "id": "DOC-002",
+      "page": 2,
+      "path": "images/DOC-002-pagina-2.png",
+      "pdf_sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
+      "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091",
+      "status": "pending"
+    }
+  ],
+  "checks": [
+    {
+      "check": "changed_fields_invalidate_approval",
+      "id": "DOC-001",
+      "passed": true
+    },
+    {
+      "check": "idempotent_save",
+      "id": "DOC-001",
+      "passed": true
+    },
+    {
+      "check": "pending_document_cannot_be_saved",
+      "id": "DOC-002",
+      "passed": true
+    },
+    {
+      "check": "received_equals_confirmed_plus_pending_plus_awaiting_review",
+      "passed": true
+    }
+  ],
+  "completed_at": "2026-12-03T18:48:41.145Z"
+}
