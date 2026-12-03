@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT controlador",
+  "evidence_commit": "5dcde0fbc9a10df752b3ae871d873506df4efc32",
+  "fixture": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+  "pdf_sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+  "pdf_bytes": 3049,
+  "images_received_and_visually_inspected": 4,
+  "pdf_pages_visually_inspected": 2,
+  "approved_canonical_fields": {
+    "orgao": "ÓRGÃO FICTÍCIO ALFA",
+    "exercicio": "2099",
+    "empenho": "00009",
+    "processo": "000009/2099",
+    "emissao": "2099-01-12",
+    "credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+    "cnpj": "99.000.000/0001-59",
+    "valor": "432,10",
+    "rg": "7003",
+    "historico": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+  },
+  "approved_form_values": {
+    "extract-numero": "00009",
+    "extract-ano": "2099",
+    "extract-rg-empenho": "7003",
+    "input-rg-manual": "7003",
+    "extract-processo": "000009/2099",
+    "extract-data": "2099-01-12",
+    "extract-credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+    "extract-cnpj": "99.000.000/0001-59",
+    "extract-valor": "432,10",
+    "extract-descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+  },
+  "date_normalization": {
+    "source_pt_br": "12/01/2099",
+    "html_input_iso": "2099-01-12",
+    "display_mm_dd": "01/12/2099"
+  },
+  "source_extraction_errors_reviewed": [
+    "RG omitido por regra de menos de cinco dígitos",
+    "Credor ausente",
+    "Valor ausente",
+    "Histórico contaminado e continuação incompleta"
+  ],
+  "corrections_visually_verified": true,
+  "original_parser_and_validators_must_remain_unchanged": true,
+  "final_save_approved": true,
+  "authorization_scope": "Uma única indexação deste hash e destes campos, somente no GED privado isolado de homologação, pelo fluxo original de pasta em lote; não autoriza produção, outro PDF ou outro conjunto de metadados.",
+  "preconditions": [
+    "Mesmo PDF e hash",
+    "Mesmos campos corrigidos, relidos na UI antes de confirmar",
+    "Empresa inteiramente fictícia e módulo Processos de Despesas",
+    "Nenhum documento final preexistente equivalente; conciliar antes de qualquer repetição",
+    "Finalizar com fila pausada"
+  ],
+  "other_documents": {
+    "DOC001": "Rejeitado; permitir somente Pular pelo fluxo nativo e registrar motivo preciso na Central",
+    "DOC002": "Rejeitado; permitir somente Pular pelo fluxo nativo e registrar motivo preciso na Central",
+    "DOC003_layout01": "Sem aprovação final; conservar apenas como evidência preparatória"
+  },
+  "production_authorized": false,
+  "paid_services_authorized": false
+}
