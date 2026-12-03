@@ -1,0 +1,10 @@
+{
+  "scope": "Sonda sem payload documental; não tentativa de indexação",
+  "request": {
+    "labPauseProbe": true
+  },
+  "status": 423,
+  "body": {
+    "message": "Central pausada — recuperação somente leitura, nenhuma indexação permitida"
+  }
+}

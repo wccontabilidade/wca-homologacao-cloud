@@ -1,0 +1,376 @@
+{
+  "version": "recuperacao-auditoria-final-1",
+  "time": "2026-12-03T22:28:20.244Z",
+  "startingCheckpoint": "88b46af645a2cba5cc1f5957cb4a9e08ed066f22",
+  "samePostgresAndStorage": true,
+  "noSeedResetOrSchemaPush": true,
+  "firstBusinessStep": "Consulta SQL independente ao registro existente, depois GET detail/download; não upload ou tentativa de indexação",
+  "before": {
+    "documents": 1,
+    "saveEvents": 1,
+    "skipEvents": 2,
+    "financialTransactions": 0
+  },
+  "after": {
+    "documents": 1,
+    "saveEvents": 1,
+    "skipEvents": 2,
+    "financialTransactions": 0
+  },
+  "document": {
+    "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "categoria": "Empenho",
+    "tipo_documento": "Empenho",
+    "modulo_origem": "processo_despesas",
+    "numero_empenho": "00009",
+    "numero_processo": "000009",
+    "ano_processo": "2099",
+    "data_documento": "2099-01-12",
+    "reg_numero": "7003",
+    "valor_empenho": "432,10",
+    "empresa_vencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+    "descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+    "pasta_origem": "LOTE-FICTICIO/PASTA-C",
+    "numero_paginas": 1,
+    "origem_cadastro": "ia",
+    "hash_arquivo": null,
+    "nome_original": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "tamanho_arquivo": 3049,
+    "storage_key": "gcs:/uploads/846b3d4c-c7e8-4b39-8f53-6be3e73bc076.pdf"
+  },
+  "canonicalProcess": "000009/2099",
+  "approvedCanonicalFieldsVerified": true,
+  "integrity": {
+    "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "httpStatus": 200,
+    "bytes": 3049,
+    "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "textSha256": "aaa9a553a5f55deabb4257f2a429af112e6b764825b43e0c5e0077f50158322d",
+    "fullStoredTextExactlyMatches": true,
+    "isoDate": "2099-01-12",
+    "canonicalFieldsVerified": true
+  },
+  "documentTextHash": "aaa9a553a5f55deabb4257f2a429af112e6b764825b43e0c5e0077f50158322d",
+  "publishedTrueTextReference": "https://raw.githubusercontent.com/wccontabilidade/wca-homologacao-cloud/88b46af645a2cba5cc1f5957cb4a9e08ed066f22/execucoes-replit/20261203T211431Z-f9c7c141-final-bloqueado/texto-integral-interrupcao-20261203T220210Z/texto-integral-ficticio.txt",
+  "centralTransition": {
+    "from": "resultado_incerto",
+    "to": "gravado_com_divergencias",
+    "paused": true,
+    "folderComplete": false,
+    "technicalReviewPending": true,
+    "reindexed": false
+  },
+  "centralByFolder": [
+    {
+      "name": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "state": "pendencia_documental",
+      "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico",
+      "documentId": null,
+      "batchId": "lote-1796332492882-c9lh85",
+      "independentSha256": null
+    },
+    {
+      "name": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "state": "pendencia_documental",
+      "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente",
+      "documentId": null,
+      "batchId": "lote-1796332492882-c9lh85",
+      "independentSha256": null
+    },
+    {
+      "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-C",
+      "state": "gravado_com_divergencias",
+      "reason": "Existência, campos e anexo recuperados. Pendências: PDF/texto 2 páginas versus metadado 1; arquivo_lote indexado sem pasta/lote; classificação receita/sugestão NF não aceitas; hash nativo vazio.",
+      "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "batchId": "lote-1796335143409-9br6cr",
+      "independentSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+    }
+  ],
+  "openDivergences": [
+    {
+      "field": "numeroPaginas/numero_paginas",
+      "pdfAndText": 2,
+      "nativeRequestAndStored": 1,
+      "unchanged": true
+    },
+    {
+      "field": "arquivos_lote.pasta_origem/lote_id",
+      "indexedFileId": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c",
+      "nativeFolder": null,
+      "nativeBatchId": null,
+      "documentFolder": "LOTE-FICTICIO/PASTA-C",
+      "auditPreservesFolderAndBatch": true,
+      "explanation": "O INSERT original omite essas colunas no arquivo indexado; não é atualização assíncrona perdida. Não houve preenchimento artificial."
+    },
+    {
+      "field": "classificacao_auto/lancamento_sugerido",
+      "value": "receita",
+      "suggestion": {
+        "tipo": "receita",
+        "data": "12/01/2099",
+        "descricao": "NF Saída - Cliente",
+        "valor": 432.1,
+        "categoria": "Serviços",
+        "centroCusto": "Operacional",
+        "historico": "Receita ref. NF nº Empenho: 00009/2099 - Prestação de serviços"
+      },
+      "localRuntimeSourceConfirmed": true,
+      "financialAccepted": false
+    },
+    {
+      "field": "hash_arquivo",
+      "nativeValue": null,
+      "independentSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+      "preserved": true
+    }
+  ],
+  "flowLabelNotExternalAIProof": {
+    "nativeOrigin": "ia",
+    "nativeReportSaysIA": true,
+    "explanation": "Rótulo enviado pelo fluxo. No ensaio foram usadas extração textual e heurísticas locais, sem IA externa."
+  },
+  "nativeFiles": [
+    {
+      "id": "221677f4-9278-4cdc-ba1d-570fe4281621",
+      "name": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "batchId": "lote-1796332492882-c9lh85",
+      "status": "pulado",
+      "documentId": null
+    },
+    {
+      "id": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+      "name": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "batchId": "lote-1796332492882-c9lh85",
+      "status": "pulado",
+      "documentId": null
+    },
+    {
+      "id": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c",
+      "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "folder": null,
+      "batchId": null,
+      "status": "indexado",
+      "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f"
+    }
+  ],
+  "nativeEvents": [
+    {
+      "id": "b8630740-d99e-4ba6-85c3-665981a7ed4c",
+      "action": "lote_pular",
+      "entityId": "",
+      "details": {
+        "pasta": "LOTE-FICTICIO/PASTA-A",
+        "loteId": "lote-1796332492882-c9lh85",
+        "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+        "companyId": "lab-orgao-alfa",
+        "nomeArquivo": "DOC-FICTICIO-001.pdf"
+      },
+      "time": "2026-12-03T21:14:54.460Z"
+    },
+    {
+      "id": "61760bc3-0429-41a4-ae90-2d64afb956eb",
+      "action": "lote_pular",
+      "entityId": "",
+      "details": {
+        "pasta": "LOTE-FICTICIO/PASTA-B",
+        "loteId": "lote-1796332492882-c9lh85",
+        "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+        "companyId": "lab-orgao-alfa",
+        "nomeArquivo": "DOC-FICTICIO-002.pdf"
+      },
+      "time": "2026-12-03T21:14:55.040Z"
+    },
+    {
+      "id": "cd88930b-ceea-4066-ac9c-83a3e21710e2",
+      "action": "lote_salvar",
+      "entityId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "details": {
+        "pasta": "LOTE-FICTICIO/PASTA-C",
+        "loteId": "lote-1796335143409-9br6cr",
+        "companyId": "lab-orgao-alfa",
+        "nomeArquivo": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+        "tipoDocumento": "Empenho"
+      },
+      "time": "2026-12-03T21:59:06.332Z"
+    }
+  ],
+  "nativeReports": {
+    "originalComponents": true,
+    "uploadDateFilter": [
+      "2026-12-01",
+      "2026-12-31"
+    ],
+    "sameDocumentIdFromOriginalResponse": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "conferenceRow": "1\t03/12/2026, 18:59\tDOC-FICTICIO-003-LAYOUT-02.pdf\tLOTE-FICTICIO/PASTA-C\tEmpenho\t7003\tFORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\t12/01/2099\tIA",
+    "fullHistoryGroups": [
+      {
+        "binding": "hl-lote-lote-1796332492882-c9lh85",
+        "text": "Lote de 03/12/2026, 18:14 · Pasta: LOTE-FICTICIO/PASTA-A\n\n2 arquivo(s) — 0 indexado(s), 2 não indexado(s)\n\nImprimir / PDF\nArquivos não indexados (2)\n#\tArquivo\tPasta\tMotivo\n1\tDOC-FICTICIO-001.pdf\tLOTE-FICTICIO/PASTA-A\tPulado por você — o sistema não identificou como documento de empenho\n2\tDOC-FICTICIO-002.pdf\tLOTE-FICTICIO/PASTA-B\tPulado por você — o sistema não identificou como documento de empenho"
+      },
+      {
+        "binding": "hl-lote-lote-1796335143409-9br6cr",
+        "text": "Lote de 03/12/2026, 18:59 · Pasta: LOTE-FICTICIO/PASTA-C\n\n1 arquivo(s) — 1 indexado(s), 0 não indexado(s)\n\nImprimir / PDF\nArquivos indexados (1)\n#\tArquivo\tPasta\tTipo\n1\tDOC-FICTICIO-003-LAYOUT-02.pdf\tLOTE-FICTICIO/PASTA-C\tEmpenho\n\n✓ Todos os arquivos deste lote foram indexados com sucesso."
+      }
+    ],
+    "sourceOfHistoryFolders": "Auditoria nativa; não colunas vazias da tabela de arquivos.",
+    "successCheckmarkNotMetadataApproval": true,
+    "nativeIDNotAddedAsFakeColumn": true,
+    "actualIDBinding": "Resposta original + data-testid da célula de pasta da linha original; ID integral mostrado na Central."
+  },
+  "browser": {
+    "language": "pt-BR",
+    "languages": [
+      "pt-BR",
+      "pt;q=0.9"
+    ],
+    "timeZone": "America/Araguaina",
+    "locale": "pt-BR",
+    "utcOffsetMinutes": 180,
+    "isoValue": "2099-01-12",
+    "nativeDateRendering": "11/01/2099",
+    "browser": "Chrome/155.0.8059.79",
+    "nativeConferenceEmission": "12/01/2099",
+    "isoStored": "2099-01-12",
+    "dateNote": "O exemplo JS new Date(ISO).toLocaleDateString produz 11/01/2099 neste fuso. Isso não é o valor exibido pela Conferência nativa, que mostra 12/01/2099. Nenhuma data foi alterada."
+  },
+  "viewer": {
+    "originalPdfViewerSourceImportedSelectively": true,
+    "sourceCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "sourceFilesVerified": 45,
+    "originalPageOpenedByCanonicalPath": true,
+    "originalPdfPreviewPanelAlsoUsed": true,
+    "bytesFromNativeDownload": true,
+    "stabilizedPages": {
+      "pageCount": 2,
+      "threeStableSamples": true,
+      "renderHashes": [
+        {
+          "width": 861,
+          "height": 1217,
+          "sha256": "5b06f7b2bc44ea3fd4c84e93bcac6f0c3cc1cd728c21cc9fabe301ad077225d9"
+        },
+        {
+          "width": 861,
+          "height": 1217,
+          "sha256": "ff82c0e0767bf0d09de7cdcdf7efa2859f83e22da67b0b6bdccec0d3bc0af948"
+        }
+      ],
+      "component": "PdfPreviewPanel original, sem alterações; arquivo da rota nativa de download"
+    }
+  },
+  "noNewBusinessOperations": {
+    "documentsExactlyUnchanged": true,
+    "nativeFilesExactlyUnchanged": true,
+    "nativeEventIdsUnchanged": true,
+    "transactionsBefore": 0,
+    "transactionsAfter": 0,
+    "workerReturnCode": 0,
+    "networkAudit": [
+      {
+        "path": "/api/documents",
+        "method": "POST",
+        "requestId": "8061.87",
+        "status": 423
+      }
+    ],
+    "onlyBusinessPOSTWasPauseProbe": true,
+    "probe": {
+      "scope": "Sonda sem payload documental; não tentativa de indexação",
+      "request": {
+        "labPauseProbe": true
+      },
+      "status": 423,
+      "body": {
+        "message": "Central pausada — recuperação somente leitura, nenhuma indexação permitida"
+      }
+    },
+    "centralReconcileIsLocalQueueOnly": true
+  },
+  "recoveryPasses": [
+    {
+      "phase": "recovery-audit",
+      "ended": {
+        "allChildrenEnded": true,
+        "postgresStopped": true,
+        "sameDataDirectoryPreserved": true
+      },
+      "integrity": {
+        "documentsExactlyUnchanged": true,
+        "nativeFilesExactlyUnchanged": true,
+        "nativeEventIdsUnchanged": true,
+        "transactionsBefore": 0,
+        "transactionsAfter": 0,
+        "workerReturnCode": 1
+      },
+      "nonAuthBusinessPostLogged": 0,
+      "limitation": "Inspeção visual interrompida por seletor específico de UI não encontrado. Dados e eventos preservados; fase posterior usou navegação canônica, sem repetir conciliação Central ou negócio."
+    },
+    {
+      "phase": "recovery-audit-visual",
+      "ended": {
+        "allChildrenEnded": true,
+        "postgresStopped": true,
+        "sameDataDirectoryPreserved": true
+      },
+      "integrity": {
+        "documentsExactlyUnchanged": true,
+        "nativeFilesExactlyUnchanged": true,
+        "nativeEventIdsUnchanged": true,
+        "transactionsBefore": 0,
+        "transactionsAfter": 0,
+        "workerReturnCode": 1
+      },
+      "nonAuthBusinessPostLogged": 0,
+      "limitation": "Inspeção visual interrompida por seletor específico de UI não encontrado. Dados e eventos preservados; fase posterior usou navegação canônica, sem repetir conciliação Central ou negócio."
+    },
+    {
+      "phase": "recovery-audit-visual2",
+      "ended": {
+        "allChildrenEnded": true,
+        "postgresStopped": true,
+        "sameDataDirectoryPreserved": true
+      },
+      "integrity": {
+        "documentsExactlyUnchanged": true,
+        "nativeFilesExactlyUnchanged": true,
+        "nativeEventIdsUnchanged": true,
+        "transactionsBefore": 0,
+        "transactionsAfter": 0,
+        "workerReturnCode": 0
+      },
+      "nonAuthBusinessPostLogged": 0
+    }
+  ],
+  "earlierPreflightSeparate": {
+    "preserved": true,
+    "mixedIntoCurrentTotals": false,
+    "referenceCheckpoint": "ed01c530abfa5410dd5175bee3b52b27b21f88f7",
+    "previouslyVerifiedDocuments": 0,
+    "previouslyVerifiedSaveEvents": 0,
+    "previouslyVerifiedSkipEvents": 2
+  },
+  "ended": {
+    "allChildrenEnded": true,
+    "postgresStopped": true,
+    "sameDataDirectoryPreserved": true
+  },
+  "status": "RECUPERADO COM DIVERGÊNCIAS — NÃO APROVADO INTEGRALMENTE; FILA PAUSADA",
+  "limits": {
+    "storageAdapter": "SIMULADO LOCAL",
+    "noNewUploadBatchSaveSkipDeleteOrMetadataEdit": true,
+    "originalParserAndValidatorsUnchanged": true,
+    "noFinancialConfirmation": true,
+    "noRealServicesOrExternalNetwork": true,
+    "noProductionOrOtherProjectsOrPcExecutor": true,
+    "noPublishingOrAccessChanges": true,
+    "noNewEditorPrivacyRead": true,
+    "noNewServicesOrPresentedChargesAccepted": true,
+    "agentCreditConsumptionUnknown": true,
+    "noRecurringJobs": true
+  }
+}

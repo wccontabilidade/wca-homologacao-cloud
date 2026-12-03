@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "method": "Funções locais originais invocadas em memória, sem aceitar sugestões ou persistir alterações",
+    "classification": "receita",
+    "suggestion": {
+      "tipo": "receita",
+      "data": "12/01/2099",
+      "descricao": "NF Saída - Cliente",
+      "valor": 432.1,
+      "categoria": "Serviços",
+      "centroCusto": "Operacional",
+      "historico": "Receita ref. NF nº Empenho: 00009/2099 - Prestação de serviços"
+    },
+    "persistedClassification": "receita",
+    "persistedSuggestion": {
+      "data": "12/01/2099",
+      "tipo": "receita",
+      "valor": 432.1,
+      "categoria": "Serviços",
+      "descricao": "NF Saída - Cliente",
+      "historico": "Receita ref. NF nº Empenho: 00009/2099 - Prestação de serviços",
+      "centroCusto": "Operacional"
+    },
+    "originalFlowLabel": "ia",
+    "nativeHash": null,
+    "ruleInputs": {
+      "hasDespesa": false,
+      "hasPagamento": false,
+      "hasBoleto": false,
+      "hasReceita": true
+    },
+    "context": "Receita aparece no aviso fictício de CNPJ no PDF; não comprova receita financeira.",
+    "externalServiceUsed": false,
+    "financialTransactionAccepted": false
+  }
+}

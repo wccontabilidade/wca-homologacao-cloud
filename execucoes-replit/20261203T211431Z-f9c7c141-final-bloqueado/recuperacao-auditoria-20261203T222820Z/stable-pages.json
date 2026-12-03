@@ -1,0 +1,17 @@
+{
+  "pageCount": 2,
+  "threeStableSamples": true,
+  "renderHashes": [
+    {
+      "width": 861,
+      "height": 1217,
+      "sha256": "5b06f7b2bc44ea3fd4c84e93bcac6f0c3cc1cd728c21cc9fabe301ad077225d9"
+    },
+    {
+      "width": 861,
+      "height": 1217,
+      "sha256": "ff82c0e0767bf0d09de7cdcdf7efa2859f83e22da67b0b6bdccec0d3bc0af948"
+    }
+  ],
+  "component": "PdfPreviewPanel original, sem alterações; arquivo da rota nativa de download"
+}

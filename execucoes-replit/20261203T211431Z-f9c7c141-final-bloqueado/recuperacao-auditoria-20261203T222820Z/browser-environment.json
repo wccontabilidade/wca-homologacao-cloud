@@ -1,0 +1,13 @@
+{
+  "language": "pt-BR",
+  "languages": [
+    "pt-BR",
+    "pt;q=0.9"
+  ],
+  "timeZone": "America/Araguaina",
+  "locale": "pt-BR",
+  "utcOffsetMinutes": 180,
+  "isoValue": "2099-01-12",
+  "nativeDateRendering": "11/01/2099",
+  "browser": "Chrome/155.0.8059.79"
+}

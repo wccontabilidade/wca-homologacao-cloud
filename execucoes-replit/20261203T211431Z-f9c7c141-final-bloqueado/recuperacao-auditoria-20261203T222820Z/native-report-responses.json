@@ -1,0 +1,260 @@
+[
+  {
+    "path": "/api/ged/conferencia-indexacao",
+    "method": "GET",
+    "requestId": "8061.73",
+    "status": 200,
+    "body": {
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "totais": {
+        "total": 1,
+        "empenhos": 1,
+        "ops": 0,
+        "outros": 0,
+        "ia": 1,
+        "manual": 0,
+        "naoInformado": 0
+      },
+      "items": [
+        {
+          "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+          "dataUpload": "2026-12-03T21:59:06.318Z",
+          "nomeOriginal": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "tipoDocumento": "Empenho",
+          "numeroProcesso": "000009",
+          "anoProcesso": "2099",
+          "regNumero": "7003",
+          "empresaVencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+          "dataDocumento": "2099-01-12",
+          "origemCadastro": "ia",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-C"
+        }
+      ],
+      "naoIndexados": [
+        {
+          "id": "221677f4-9278-4cdc-ba1d-570fe4281621",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:54.510Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-A"
+        },
+        {
+          "id": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:55.053Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-B"
+        }
+      ],
+      "sequenciaLote": [
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:54.460Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-A",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:55.040Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-B",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_salvar",
+          "dataHora": "2026-12-03T21:59:06.332Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-C",
+          "loteId": "lote-1796335143409-9br6cr",
+          "motivo": null,
+          "tipoDocumento": "Empenho"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/api/ged/conferencia-indexacao",
+    "method": "GET",
+    "requestId": "8061.75",
+    "status": 200,
+    "body": {
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "totais": {
+        "total": 1,
+        "empenhos": 1,
+        "ops": 0,
+        "outros": 0,
+        "ia": 1,
+        "manual": 0,
+        "naoInformado": 0
+      },
+      "items": [
+        {
+          "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+          "dataUpload": "2026-12-03T21:59:06.318Z",
+          "nomeOriginal": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "tipoDocumento": "Empenho",
+          "numeroProcesso": "000009",
+          "anoProcesso": "2099",
+          "regNumero": "7003",
+          "empresaVencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+          "dataDocumento": "2099-01-12",
+          "origemCadastro": "ia",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-C"
+        }
+      ],
+      "naoIndexados": [
+        {
+          "id": "221677f4-9278-4cdc-ba1d-570fe4281621",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:54.510Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-A"
+        },
+        {
+          "id": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:55.053Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-B"
+        }
+      ],
+      "sequenciaLote": [
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:54.460Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-A",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:55.040Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-B",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_salvar",
+          "dataHora": "2026-12-03T21:59:06.332Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-C",
+          "loteId": "lote-1796335143409-9br6cr",
+          "motivo": null,
+          "tipoDocumento": "Empenho"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/api/ged/conferencia-indexacao",
+    "method": "GET",
+    "requestId": "8061.76",
+    "status": 200,
+    "body": {
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "totais": {
+        "total": 1,
+        "empenhos": 1,
+        "ops": 0,
+        "outros": 0,
+        "ia": 1,
+        "manual": 0,
+        "naoInformado": 0
+      },
+      "items": [
+        {
+          "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+          "dataUpload": "2026-12-03T21:59:06.318Z",
+          "nomeOriginal": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "tipoDocumento": "Empenho",
+          "numeroProcesso": "000009",
+          "anoProcesso": "2099",
+          "regNumero": "7003",
+          "empresaVencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+          "dataDocumento": "2099-01-12",
+          "origemCadastro": "ia",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-C"
+        }
+      ],
+      "naoIndexados": [
+        {
+          "id": "221677f4-9278-4cdc-ba1d-570fe4281621",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:54.510Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-A"
+        },
+        {
+          "id": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "status": "pulado",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "dataEnvio": "2026-12-03T21:14:55.053Z",
+          "loteId": "lote-1796332492882-c9lh85",
+          "pastaOrigem": "LOTE-FICTICIO/PASTA-B"
+        }
+      ],
+      "sequenciaLote": [
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:54.460Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-001.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-A",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_pular",
+          "dataHora": "2026-12-03T21:14:55.040Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-002.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-B",
+          "loteId": "lote-1796332492882-c9lh85",
+          "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+          "tipoDocumento": null
+        },
+        {
+          "acao": "lote_salvar",
+          "dataHora": "2026-12-03T21:59:06.332Z",
+          "userName": "OPERADOR INTEIRAMENTE FICTÍCIO",
+          "nomeArquivo": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+          "pasta": "LOTE-FICTICIO/PASTA-C",
+          "loteId": "lote-1796335143409-9br6cr",
+          "motivo": null,
+          "tipoDocumento": "Empenho"
+        }
+      ]
+    }
+  }
+]
