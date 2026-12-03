@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "stageVersion": "ged-real-pre-save-1",
+  "runId": "20261203T203108Z-09a5b719-ged-real-presave",
+  "capturedAt": "2026-12-03T20:31:30.366Z",
+  "manifestCreatedAt": "2026-12-03T20:33:40.764Z",
+  "mode": "HOMOLOGAÇÃO / DADOS INTEIRAMENTE FICTÍCIOS",
+  "sourceCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "privateSourceExported": false,
+  "browser": "Chrome/155.0.8059.79",
+  "review": {
+    "visualReviewIndependentPending": true,
+    "agentCheck": "Somente segurança da exportação; não houve autocorreção nem aprovação de conteúdo",
+    "fieldsChangedByAgent": false,
+    "saveButtonClicked": false
+  },
+  "realTested": [
+    "Componente GedModulo e visualizador PdfPreviewPanel originais do snapshot",
+    "Login e leitura de usuário/órgão nas rotas originais, com sessão nova fictícia",
+    "Schema e storage.ts originais sobre PostgreSQL 16 efêmero",
+    "Seleção dos dois PDFs pelo input de arquivo do componente original",
+    "Rotas originais extract-empenho, signed-upload-url e signed-upload-confirm",
+    "Quatro páginas renderizadas pelo pdf.js do visualizador original"
+  ],
+  "adaptations": [
+    "Inicializador de ensaio próprio; entrada normal de produção não executada",
+    "Modo DR ativo, bootstrap original/seed e texto OCR demonstrativo bloqueados",
+    "Módulos externos e registros de módulos fora do ensaio desativados; gate HTTP fail-closed",
+    "Adaptador de storage SIMULADO: arquivos temporários e URLs somente locais, mantendo o contrato das rotas",
+    "Wrapper do laboratório pré-armazena o arquivo selecionado usando as rotas originais de signed upload, sem acionar Confirmar e Salvar",
+    "Interface original e campos de extração preservados; nenhuma autocorreção"
+  ],
+  "isolation": {
+    "separateNetworkNamespace": true,
+    "activeInterfaces": [
+      "lo"
+    ],
+    "externalRoutes": 0,
+    "appAndBrowser": "somente localhost do namespace isolado no workspace cloud",
+    "inheritedProductionAppVariables": false,
+    "productionServicesUsed": false,
+    "cloudStorageUsed": false,
+    "businessSchedulers": false,
+    "processesEndedAfterCapture": true
+  },
+  "extraction": {
+    "engine": "Parser PDF e regras determinísticas locais originais, sem IA/OCR pago",
+    "result": "Os dois PDFs não foram reconhecidos como Empenho válido pela regra original",
+    "defaultsWarning": "Ano 2026 e data 2026-12-03 vieram dos valores padrão da interface, não dos PDFs; demais campos vazios",
+    "compatibility": "Parcial: upload, integridade e renderização exercitados no GED real; extração não aprovada, indexação final e demais módulos não testados"
+  },
+  "documents": [
+    {
+      "name": "DOC-FICTICIO-001.pdf",
+      "sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+      "bytes": 25638,
+      "inputRepositoryCommit": "dded6cc30ecd6fd18fef3fff431dcca0f9fdd229",
+      "pages": 2,
+      "storedBytesVerified": true,
+      "storageAdapter": "SIMULADO TEMPORÁRIO LOCAL",
+      "state": "aguardando_revisao_visual",
+      "indexed": false,
+      "fieldsAtCapture": [
+        {
+          "testid": "extract-numero",
+          "value": ""
+        },
+        {
+          "testid": "extract-ano",
+          "value": "2026"
+        },
+        {
+          "testid": "extract-rg-empenho",
+          "value": ""
+        },
+        {
+          "testid": "extract-processo",
+          "value": ""
+        },
+        {
+          "testid": "extract-data",
+          "value": "2026-12-03"
+        },
+        {
+          "testid": "extract-credor",
+          "value": ""
+        },
+        {
+          "testid": "extract-cnpj",
+          "value": ""
+        },
+        {
+          "testid": "extract-valor",
+          "value": ""
+        },
+        {
+          "testid": "extract-descricao",
+          "value": ""
+        }
+      ],
+      "originalExtractorRecognized": false
+    },
+    {
+      "name": "DOC-FICTICIO-002.pdf",
+      "sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
+      "bytes": 25537,
+      "inputRepositoryCommit": "dded6cc30ecd6fd18fef3fff431dcca0f9fdd229",
+      "pages": 2,
+      "storedBytesVerified": true,
+      "storageAdapter": "SIMULADO TEMPORÁRIO LOCAL",
+      "state": "pendente_campo_essencial",
+      "indexed": false,
+      "fieldsAtCapture": [
+        {
+          "testid": "extract-numero",
+          "value": ""
+        },
+        {
+          "testid": "extract-ano",
+          "value": "2026"
+        },
+        {
+          "testid": "extract-rg-empenho",
+          "value": ""
+        },
+        {
+          "testid": "extract-processo",
+          "value": ""
+        },
+        {
+          "testid": "extract-data",
+          "value": "2026-12-03"
+        },
+        {
+          "testid": "extract-credor",
+          "value": ""
+        },
+        {
+          "testid": "extract-cnpj",
+          "value": ""
+        },
+        {
+          "testid": "extract-valor",
+          "value": ""
+        },
+        {
+          "testid": "extract-descricao",
+          "value": ""
+        }
+      ],
+      "originalExtractorRecognized": false
+    }
+  ],
+  "reports": {
+    "central": {
+      "files": 2,
+      "awaitingVisualReview": 1,
+      "pendingEssentialField": 1,
+      "confirmed": 0,
+      "uncertain": 0,
+      "paused": true
+    },
+    "ged": {
+      "temporaryFiles": 2,
+      "finalIndexedDocuments": 0,
+      "finalSaveGuardHttpStatus": 423
+    },
+    "reconciliation": "2 selecionados = 0 indexados + 2 somente temporários; DOC002 permanece pendente, sem fabricar RG"
+  },
+  "files": [
+    {
+      "path": "DOC001-pagina-1.png",
+      "bytes": 58438,
+      "sha256": "5c6ca3cde142cb5a1154ea708d7fa7314cb3642aafea1ce9c635f909af3cd377",
+      "width": 637,
+      "height": 900,
+      "method": "PNG dos pixels do canvas renderizado pelo visualizador original do GED"
+    },
+    {
+      "path": "DOC001-pagina-2.png",
+      "bytes": 42396,
+      "sha256": "2799591969e267fceea447f64e2d7924de920ca5868f10a2c89f9d0a8e36e902",
+      "width": 637,
+      "height": 900,
+      "method": "PNG dos pixels do canvas renderizado pelo visualizador original do GED"
+    },
+    {
+      "path": "DOC001-campos-antes-de-salvar.png",
+      "bytes": 161184,
+      "sha256": "992ada499775fe11bf1ff8eff1340569d32d004e91ec0e1989d7c08e7932fbcd",
+      "width": 1600,
+      "height": 1200,
+      "method": "Captura da interface real por Chromium DevTools, sem edição de imagem"
+    },
+    {
+      "path": "DOC002-pagina-1.png",
+      "bytes": 61919,
+      "sha256": "f38f0cc7c01ccc47d89ad26eb4fb87174447fb2717f0d1a51f1e1c40f29dbd23",
+      "width": 637,
+      "height": 900,
+      "method": "PNG dos pixels do canvas renderizado pelo visualizador original do GED"
+    },
+    {
+      "path": "DOC002-pagina-2.png",
+      "bytes": 43259,
+      "sha256": "916f00e843e813f0966784be8465850973b81a7ca18d1a3d31af91effb737a36",
+      "width": 637,
+      "height": 900,
+      "method": "PNG dos pixels do canvas renderizado pelo visualizador original do GED"
+    },
+    {
+      "path": "DOC002-campos-antes-de-salvar.png",
+      "bytes": 167064,
+      "sha256": "e94f63fdd6040048e54d9dcf085290682e9135c5b9329eea1cdf2439191df0d2",
+      "width": 1600,
+      "height": 1200,
+      "method": "Captura da interface real por Chromium DevTools, sem edição de imagem"
+    }
+  ]
+}
