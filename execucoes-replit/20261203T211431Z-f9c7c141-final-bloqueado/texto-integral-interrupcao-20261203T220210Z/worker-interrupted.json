@@ -1,0 +1,1 @@
+{"pid": 6988, "signal": "SIGKILL", "returncode": -9, "afterDatabaseCommitVerified": true, "beforeCentralConfirmation": true, "postgresStillRunningAtKill": true, "centralStateAtKill": "resultado_incerto"}

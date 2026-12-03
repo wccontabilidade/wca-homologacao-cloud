@@ -1,0 +1,24 @@
+{
+  "method": "Extração textual local da camada de texto; não OCR de imagem nem IA",
+  "library": "pdf-parse 2.4.5",
+  "allPages": true,
+  "pageCount": 2,
+  "pages": [
+    {
+      "number": 1,
+      "text": "HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE\nDOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C\nPágina 1 de 2 — insumo sintético, sem operação real\nDOCUMENTO DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA\nÓrgão: ÓRGÃO FICTÍCIO ALFA\nNúmero Empenho: 00009/2099\nNúmero literal: 00009\nExercício: 2099\nProcesso: 000009/2099\nData de Emissão: 12/01/2099\nCredor: FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\nCNPJ/CPF: 99.000.000/0001-59\nValor do Empenho: R$ 432,10\nRG: 7003\nHISTÓRICO\nAquisição fictícia de materiais para ensaio isolado do GED.\nContinuação do histórico na página 2.\nCNPJ sintético com validação matemática; nenhum cadastro consultado.\nNão se afirma inexistência ou disponibilidade do CNPJ na Receita."
+    },
+    {
+      "number": 2,
+      "text": "HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE\nDOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C\nPágina 2 de 2 — insumo sintético, sem operação real\nCONTINUAÇÃO DO HISTÓRICO\nÓrgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099\nEmpenho literal: 00009 — Processo: 000009/2099 — RG: 7003\nContinuação: entrega fictícia em duas parcelas, sem operação real.\nFIM DO HISTÓRICO — as duas páginas compõem o documento.\nCredor: FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\nCNPJ/CPF: 99.000.000/0001-59\nData de Emissão: 12/01/2099 — Valor do Empenho: R$ 432,10\nDocumento integralmente fictício para teste isolado do GED.\nCNPJ validado apenas matematicamente; nenhum cadastro foi consultado."
+    }
+  ],
+  "pdfSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+  "pdfBytes": 3049,
+  "textCharacters": 1387,
+  "textSha256": "aaa9a553a5f55deabb4257f2a429af112e6b764825b43e0c5e0077f50158322d",
+  "nativeCategory": "Empenho",
+  "businessPropertiesUnchanged": true,
+  "onlyAddedField": "textoOcr",
+  "truncatedEndpointUsed": false
+}

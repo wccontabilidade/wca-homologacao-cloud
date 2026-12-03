@@ -1,0 +1,220 @@
+{
+  "version": "texto-integral-e-interrupcao-worker-1",
+  "time": "2026-12-03T22:02:10.916Z",
+  "sameExecutionAndPostgres": true,
+  "noSchemaResetOrOriginalSeed": true,
+  "approvalCommit": "a3a4d8d49ceb1b1b091322aa12f6947475655edf",
+  "approvalConsumedByExactlyOneSuccessfulIndex": true,
+  "sourceCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "originalSourceFilesVerifiedUnchanged": 44,
+  "before": {
+    "documents": 0,
+    "saveEvents": 0,
+    "skipEvents": 2
+  },
+  "after": {
+    "documents": 1,
+    "saveEvents": 1,
+    "skipEvents": 2
+  },
+  "document": {
+    "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "company_id": "lab-orgao-alfa",
+    "nome_original": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "tamanho_arquivo": 3049,
+    "categoria": "Empenho",
+    "tipo_documento": "Empenho",
+    "descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+    "data_documento": "2099-01-12",
+    "storage_key": "gcs:/uploads/846b3d4c-c7e8-4b39-8f53-6be3e73bc076.pdf",
+    "modulo_origem": "processo_despesas",
+    "numero_processo": "000009",
+    "numero_empenho": "00009",
+    "ano_processo": "2099",
+    "empresa_vencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+    "valor_empenho": "432,10",
+    "numero_paginas": 1,
+    "reg_numero": "7003",
+    "pasta_origem": "LOTE-FICTICIO/PASTA-C"
+  },
+  "canonicalProcessReconstructed": "000009/2099",
+  "allApprovedBusinessValuesVerifiedInDatabase": true,
+  "uiClick": {
+    "time": "2026-12-03T21:59:06.075Z",
+    "label": "Confirmar e Salvar",
+    "attempt": 1,
+    "scope": "Somente pasta C"
+  },
+  "responseStatus": 201,
+  "responseDocumentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+  "attachment": {
+    "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "storageKey": "gcs:/uploads/846b3d4c-c7e8-4b39-8f53-6be3e73bc076.pdf",
+    "bytes": 3049,
+    "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "readFromPersistedDocumentKey": true
+  },
+  "textExtraction": {
+    "method": "Extração textual local da camada de texto; não OCR de imagem nem IA",
+    "pages": 2,
+    "characters": 1387,
+    "textSha256": "aaa9a553a5f55deabb4257f2a429af112e6b764825b43e0c5e0077f50158322d",
+    "pdfSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "pdfBytes": 3049,
+    "databaseTextExactlyMatches": true,
+    "onlyAddedRequestField": "textoOcr",
+    "nativeBusinessPropertiesAllPreserved": true,
+    "usesPaidOcrOrAi": false,
+    "usesTruncatedEndpoint": false
+  },
+  "category": {
+    "priorActualNativeRequest": "Empenho",
+    "priorPublicSanitizerOmittedField": true,
+    "priorHarnessRemovedField": false,
+    "currentNative": "Empenho",
+    "currentEffective": "Empenho",
+    "persisted": "Empenho",
+    "silentlyAddedOrChanged": false
+  },
+  "divergence": {
+    "field": "numeroPaginas / numero_paginas",
+    "actualPdfPages": 2,
+    "extractedPages": 2,
+    "nativeRequest": 1,
+    "persisted": 1,
+    "correctedSilently": false,
+    "status": "DIVERGÊNCIA ABERTA — preservada, não declarar tudo aprovado"
+  },
+  "nativeFileRecords": [
+    {
+      "id": "221677f4-9278-4cdc-ba1d-570fe4281621",
+      "name": "DOC-FICTICIO-001.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "batchId": "lote-1796332492882-c9lh85",
+      "status": "pulado",
+      "documentId": null
+    },
+    {
+      "id": "ced37ae7-b5fc-4357-9d67-acdd72ded600",
+      "name": "DOC-FICTICIO-002.pdf",
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "batchId": "lote-1796332492882-c9lh85",
+      "status": "pulado",
+      "documentId": null
+    },
+    {
+      "id": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c",
+      "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "folder": null,
+      "batchId": null,
+      "status": "indexado",
+      "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f"
+    }
+  ],
+  "nativeEvents": [
+    {
+      "id": "b8630740-d99e-4ba6-85c3-665981a7ed4c",
+      "action": "lote_pular",
+      "entityId": "",
+      "details": {
+        "pasta": "LOTE-FICTICIO/PASTA-A",
+        "loteId": "lote-1796332492882-c9lh85",
+        "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+        "companyId": "lab-orgao-alfa",
+        "nomeArquivo": "DOC-FICTICIO-001.pdf"
+      },
+      "time": "2026-12-03T21:14:54.460Z"
+    },
+    {
+      "id": "61760bc3-0429-41a4-ae90-2d64afb956eb",
+      "action": "lote_pular",
+      "entityId": "",
+      "details": {
+        "pasta": "LOTE-FICTICIO/PASTA-B",
+        "loteId": "lote-1796332492882-c9lh85",
+        "motivo": "Pulado por você — o sistema não identificou como documento de empenho",
+        "companyId": "lab-orgao-alfa",
+        "nomeArquivo": "DOC-FICTICIO-002.pdf"
+      },
+      "time": "2026-12-03T21:14:55.040Z"
+    },
+    {
+      "id": "cd88930b-ceea-4066-ac9c-83a3e21710e2",
+      "action": "lote_salvar",
+      "entityId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "details": {
+        "pasta": "LOTE-FICTICIO/PASTA-C",
+        "loteId": "lote-1796335143409-9br6cr",
+        "companyId": "lab-orgao-alfa",
+        "nomeArquivo": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+        "tipoDocumento": "Empenho"
+      },
+      "time": "2026-12-03T21:59:06.332Z"
+    }
+  ],
+  "oldSkipEventIdsPreserved": [
+    "61760bc3-0429-41a4-ae90-2d64afb956eb",
+    "b8630740-d99e-4ba6-85c3-665981a7ed4c"
+  ],
+  "workerInterruption": {
+    "pid": 6988,
+    "signal": "SIGKILL",
+    "returncode": -9,
+    "afterDatabaseCommitVerified": true,
+    "beforeCentralConfirmation": true,
+    "postgresStillRunningAtKill": true,
+    "centralStateAtKill": "resultado_incerto",
+    "commitReadFromIndependentSqlSessionBeforeKill": true,
+    "uncertainStateSetWhenDispatchingWriteBeforeCommit": true,
+    "centralConfirmationFunctionNotCalled": true,
+    "method": "Supervisor matou o processo real do trabalhador CDP com SIGKILL após SQL independente confirmar commit; não matou o banco nesse ponto.",
+    "recoveryExecuted": false
+  },
+  "central": {
+    "paused": true,
+    "confirmed": false,
+    "files": [
+      {
+        "name": "DOC-FICTICIO-001.pdf",
+        "folder": "LOTE-FICTICIO/PASTA-A",
+        "state": "pendencia_documental",
+        "batchId": "lote-1796332492882-c9lh85"
+      },
+      {
+        "name": "DOC-FICTICIO-002.pdf",
+        "folder": "LOTE-FICTICIO/PASTA-B",
+        "state": "pendencia_documental",
+        "batchId": "lote-1796332492882-c9lh85"
+      },
+      {
+        "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+        "folder": "LOTE-FICTICIO/PASTA-C",
+        "state": "resultado_incerto",
+        "batchId": "lote-1796335143409-9br6cr"
+      }
+    ],
+    "note": "Backend confirmou o commit para o checkpoint. A confirmação da fila continua deliberadamente pendente para a etapa sequencial de recuperação."
+  },
+  "ended": {
+    "allChildrenEnded": true,
+    "postgresStopped": true,
+    "recoveryExecuted": false,
+    "centralConfirmed": false,
+    "paused": true
+  },
+  "limits": {
+    "noRecoveryOrNewReportsOpened": true,
+    "localStorageAdapter": "SIMULADO",
+    "onlyApprovedFakePdfProcessed": true,
+    "noExternalNetworkRoute": true,
+    "noProductionOrOtherProjectsOrPcExecutor": true,
+    "noAppPublicationOrAccessChanges": true,
+    "noNewEditorPrivacyRead": true,
+    "noNewServiceOrPresentedChargeAccepted": true,
+    "agentCreditBalanceUnknown": true
+  },
+  "screenshots": {
+    "02-aprovado-antes-save.png": "Interface original antes da única tentativa; rodapé ainda pode indicar desenho das páginas.",
+    "03-resposta-da-tentativa.png": "Interface ainda mostra Salvando após resposta201; não é prova de conclusão visual. Commit e interrupção são comprovados por resposta, SQL e estado real do processo."
+  }
+}

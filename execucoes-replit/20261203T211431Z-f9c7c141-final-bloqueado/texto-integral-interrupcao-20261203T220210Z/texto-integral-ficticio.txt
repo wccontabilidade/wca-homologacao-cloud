@@ -1,0 +1,33 @@
+HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE
+DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C
+Página 1 de 2 — insumo sintético, sem operação real
+DOCUMENTO DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA
+Órgão: ÓRGÃO FICTÍCIO ALFA
+Número Empenho: 00009/2099
+Número literal: 00009
+Exercício: 2099
+Processo: 000009/2099
+Data de Emissão: 12/01/2099
+Credor: FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL
+CNPJ/CPF: 99.000.000/0001-59
+Valor do Empenho: R$ 432,10
+RG: 7003
+HISTÓRICO
+Aquisição fictícia de materiais para ensaio isolado do GED.
+Continuação do histórico na página 2.
+CNPJ sintético com validação matemática; nenhum cadastro consultado.
+Não se afirma inexistência ou disponibilidade do CNPJ na Receita.
+
+HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE
+DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C
+Página 2 de 2 — insumo sintético, sem operação real
+CONTINUAÇÃO DO HISTÓRICO
+Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099
+Empenho literal: 00009 — Processo: 000009/2099 — RG: 7003
+Continuação: entrega fictícia em duas parcelas, sem operação real.
+FIM DO HISTÓRICO — as duas páginas compõem o documento.
+Credor: FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL
+CNPJ/CPF: 99.000.000/0001-59
+Data de Emissão: 12/01/2099 — Valor do Empenho: R$ 432,10
+Documento integralmente fictício para teste isolado do GED.
+CNPJ validado apenas matematicamente; nenhum cadastro foi consultado.
