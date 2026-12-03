@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "stageVersion": "ged-real-doc003-layout02-pre-save-1",
+  "createdAt": "2026-12-03T20:56:16.399Z",
+  "runId": "20261203T205350Z-258dcda7-doc003-layout02",
+  "paused": true,
+  "mode": "HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE",
+  "source": {
+    "commit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "originalFilesVerified": 38,
+    "originalParserAndValidatorsUnchanged": true,
+    "recognitionFlagsOverridden": false
+  },
+  "previousLayoutPreserved": {
+    "commit": "5c933d0973d0a28699aa54e157137477e69cd1bb",
+    "name": "DOC-FICTICIO-003.pdf",
+    "sha256": "ab41d5366c8119fdf68b1fc643936e70acca7e37031ad8161ae46e8d831a14ba",
+    "preserved": true
+  },
+  "pdf": {
+    "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "bytes": 3049,
+    "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "pages": 2,
+    "generatedAt": "2026-12-03T20:53:31.775Z",
+    "checkpoint": "5c933d0973d0a28699aa54e157137477e69cd1bb",
+    "folder": "LOTE-FICTICIO/PASTA-C",
+    "fields": {
+      "orgao": "ÓRGÃO FICTÍCIO ALFA",
+      "exercicio": "2099",
+      "empenho": "00009",
+      "processo": "000009/2099",
+      "emissao": "2099-01-12",
+      "credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+      "cnpj": "99.000.000/0001-59",
+      "valor": "432,10",
+      "rg": "7003",
+      "historico": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+    },
+    "cnpj": {
+      "synthetic": true,
+      "checkDigitsValid": true,
+      "registryQueried": false,
+      "nonexistenceClaimed": false
+    },
+    "relativePath": "LOTE-FICTICIO/PASTA-C/DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "layoutVersion": "02",
+    "previousLayout": {
+      "commit": "5c933d0973d0a28699aa54e157137477e69cd1bb",
+      "name": "DOC-FICTICIO-003.pdf",
+      "sha256": "ab41d5366c8119fdf68b1fc643936e70acca7e37031ad8161ae46e8d831a14ba",
+      "preserved": true
+    },
+    "recognitionHeader": "DOCUMENTO DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA",
+    "valuesChanged": false
+  },
+  "browser": {
+    "version": "Chrome/155.0.8059.79",
+    "navigatorLanguage": "pt-BR"
+  },
+  "originalExtraction": {
+    "numeroEmpenho": "00009",
+    "anoEmpenho": "2099",
+    "processo": "000009/2099",
+    "dataEmissao": "2099-01-12",
+    "credor": null,
+    "cnpjCpf": "99.000.000/0001-59",
+    "tipoCnpj": "cnpj",
+    "valor": null,
+    "descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação do histórico na página 2. CNPJ sintético com validação matemática; nenhum cadastro consultado. Não se afirma inexistência ou disponibilidade do CNPJ na Receita. HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C Página 2 de 2 — insumo sintético, sem operação real CONTINUAÇÃO DO HISTÓRICO Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099 ",
+    "regNumero": null,
+    "regIlegivel": true,
+    "isOrdemCompra": false,
+    "empenhoEstruturadoEncontrado": true,
+    "totalPaginas": 2,
+    "empenhosDetectados": 1
+  },
+  "originalVisibleFields": [
+    {
+      "id": "input-rg-manual",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "extract-numero",
+      "type": "text",
+      "value": "00009"
+    },
+    {
+      "id": "extract-ano",
+      "type": "text",
+      "value": "2099"
+    },
+    {
+      "id": "extract-rg-empenho",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "extract-processo",
+      "type": "text",
+      "value": "000009/2099"
+    },
+    {
+      "id": "extract-data",
+      "type": "date",
+      "value": "2099-01-12"
+    },
+    {
+      "id": "extract-credor",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "extract-cnpj",
+      "type": "text",
+      "value": "99.000.000/0001-59"
+    },
+    {
+      "id": "extract-valor",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "extract-descricao",
+      "type": "textarea",
+      "value": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação do histórico na página 2. CNPJ sintético com validação matemática; nenhum cadastro consultado. Não se afirma inexistência ou disponibilidade do CNPJ na Receita. HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C Página 2 de 2 — insumo sintético, sem operação real CONTINUAÇÃO DO HISTÓRICO Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099 "
+    }
+  ],
+  "correctedFields": [
+    {
+      "id": "input-rg-manual",
+      "type": "text",
+      "value": "7003"
+    },
+    {
+      "id": "extract-numero",
+      "type": "text",
+      "value": "00009"
+    },
+    {
+      "id": "extract-ano",
+      "type": "text",
+      "value": "2099"
+    },
+    {
+      "id": "extract-rg-empenho",
+      "type": "text",
+      "value": "7003"
+    },
+    {
+      "id": "extract-processo",
+      "type": "text",
+      "value": "000009/2099"
+    },
+    {
+      "id": "extract-data",
+      "type": "date",
+      "value": "2099-01-12"
+    },
+    {
+      "id": "extract-credor",
+      "type": "text",
+      "value": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL"
+    },
+    {
+      "id": "extract-cnpj",
+      "type": "text",
+      "value": "99.000.000/0001-59"
+    },
+    {
+      "id": "extract-valor",
+      "type": "text",
+      "value": "432,10"
+    },
+    {
+      "id": "extract-descricao",
+      "type": "textarea",
+      "value": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+    }
+  ],
+  "comparison": [
+    {
+      "field": "empenho",
+      "originalExtractorValue": "00009",
+      "beforeDialogValue": "00009",
+      "after": "00009",
+      "extractorExactlyCorrect": true,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "exercicio",
+      "originalExtractorValue": "2099",
+      "beforeDialogValue": "2099",
+      "after": "2099",
+      "extractorExactlyCorrect": true,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "rg",
+      "originalExtractorValue": null,
+      "beforeDialogValue": "",
+      "after": "7003",
+      "extractorExactlyCorrect": false,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "processo",
+      "originalExtractorValue": "000009/2099",
+      "beforeDialogValue": "000009/2099",
+      "after": "000009/2099",
+      "extractorExactlyCorrect": true,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "emissao",
+      "originalExtractorValue": "2099-01-12",
+      "beforeDialogValue": "2099-01-12",
+      "after": "2099-01-12",
+      "extractorExactlyCorrect": true,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "credor",
+      "originalExtractorValue": null,
+      "beforeDialogValue": "",
+      "after": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+      "extractorExactlyCorrect": false,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "cnpj",
+      "originalExtractorValue": "99.000.000/0001-59",
+      "beforeDialogValue": "99.000.000/0001-59",
+      "after": "99.000.000/0001-59",
+      "extractorExactlyCorrect": true,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "valor",
+      "originalExtractorValue": null,
+      "beforeDialogValue": "",
+      "after": "432,10",
+      "extractorExactlyCorrect": false,
+      "uiMode": "conferência da extração original"
+    },
+    {
+      "field": "historico",
+      "originalExtractorValue": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação do histórico na página 2. CNPJ sintético com validação matemática; nenhum cadastro consultado. Não se afirma inexistência ou disponibilidade do CNPJ na Receita. HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C Página 2 de 2 — insumo sintético, sem operação real CONTINUAÇÃO DO HISTÓRICO Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099 ",
+      "beforeDialogValue": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação do histórico na página 2. CNPJ sintético com validação matemática; nenhum cadastro consultado. Não se afirma inexistência ou disponibilidade do CNPJ na Receita. HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C Página 2 de 2 — insumo sintético, sem operação real CONTINUAÇÃO DO HISTÓRICO Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099 ",
+      "after": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+      "extractorExactlyCorrect": false,
+      "uiMode": "conferência da extração original"
+    }
+  ],
+  "coverage": {
+    "originalLayoutRecognized": true,
+    "detectedCommitments": 1,
+    "standaloneManualFormUsed": false,
+    "correctionsThroughOriginalReviewUI": true,
+    "allCorrectedValuesReadBackFromDOM": true,
+    "rg": "RG 7003 consta no PDF. A regra original rejeita leitura com menos de cinco dígitos: regNumero null e regIlegivel true. Foi preenchido como 7003 na interface, sem acrescentar dígitos ou alterar a flag.",
+    "remainingExtractionErrors": "Credor e valor não identificados. Histórico contém textos alheios e não inclui a continuação integral. Corrigidos fielmente ao PDF pela interface.",
+    "nativeDate": "Valor DOM 2099-01-12 = 12 de janeiro de 2099; campo nativo capturado mostra 01/12/2099 em ordem mês/dia, apesar de idioma JavaScript pt-BR. Sem alteração do controle para ocultar diferença visual.",
+    "cnpj": "Sintético, validação matemática local; nenhum cadastro consultado e nenhuma afirmação de inexistência cadastral."
+  },
+  "storage": {
+    "adapter": "SIMULADO: arquivos temporários locais, sem GCS/B2 real",
+    "originalSignedUploadRoutesUsed": true,
+    "preStorageByIsolatedWrapper": true,
+    "bytesIdenticalToGeneratedPDF": true,
+    "storedSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+  },
+  "centralReport": {
+    "trackedDocuments": 3,
+    "documentaryPending": 2,
+    "correctedNotSaved": 1,
+    "confirmed": 0,
+    "uncertain": 0,
+    "paused": true
+  },
+  "gedReport": {
+    "currentTemporaryFiles": 1,
+    "renderedPages": 2,
+    "finalIndexedDocuments": 0
+  },
+  "priorDocumentaryReview": {
+    "checkpoint": "2d7b24cecf0cb2846bf04d4a60f60fe6cb158330",
+    "reviewedBy": "usuário/controlador",
+    "reviewDecision": "INDEXAÇÃO REJEITADA",
+    "paused": true,
+    "finalSaveAuthorized": false,
+    "documents": [
+      {
+        "name": "DOC-FICTICIO-001.pdf",
+        "state": "pendencia_documental",
+        "indexed": false,
+        "reasons": [
+          "Emissão ausente no PDF",
+          "Credor ausente no PDF",
+          "Documento fiscal do credor ausente no PDF",
+          "Ano/data do formulário eram defaults"
+        ],
+        "additionalReason": "RG-FIC-7001 incompatível com campo numérico"
+      },
+      {
+        "name": "DOC-FICTICIO-002.pdf",
+        "state": "pendencia_documental",
+        "indexed": false,
+        "reasons": [
+          "Emissão ausente no PDF",
+          "Credor ausente no PDF",
+          "Documento fiscal do credor ausente no PDF",
+          "Ano/data do formulário eram defaults"
+        ],
+        "additionalReason": "RG ausente; não fabricar"
+      }
+    ]
+  },
+  "finalSave": {
+    "clicked": false,
+    "authorized": false,
+    "guardTestStatus": 423,
+    "newVisualApprovalPending": true,
+    "guardProbeHadNoDocumentPayload": true,
+    "originalButtonNotModified": true
+  },
+  "pendingFinalNativeFolderFlow": {
+    "requiredAfterNewVisualApproval": true,
+    "singleFileFinalSaveAuthorized": false,
+    "requiredControls": "Indexar Pasta em Lote → seletor de diretório nativo → revisão → confirmação específica após autorização",
+    "actualCloudRelativePath": "LOTE-FICTICIO/PASTA-C/DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "folderMetadataExpectedFromNativeSelection": "LOTE-FICTICIO/PASTA-C",
+    "observedControls": {
+      "folderButtonPresent": true,
+      "directoryInputPresent": true,
+      "used": false,
+      "historyOfBatchesTested": false
+    },
+    "sourceInspection": {
+      "folderDerivedFromNativeWebkitRelativePath": true,
+      "originalFolderBatchCreatesBatchIdentifier": true,
+      "originalSavePayloadCarriesFolderAndBatchIdentifier": true,
+      "originalBatchFileHistoryRoutesPresent": true,
+      "runtimeBatchOrHistoryPersistenceVerified": false
+    },
+    "note": "Não foi iniciado lote ou gravado Histórico de Lotes nesta etapa. Se o fluxo futuro for impedido, relatar limitação e manter alternativa manual suportada, sem forçar estado."
+  },
+  "isolation": {
+    "onlyExistingCloudWorkspace": true,
+    "cleanApplicationEnvironment": true,
+    "productionVariablesInherited": false,
+    "ownEphemeralPostgres": true,
+    "networkNamespaceIsolated": true,
+    "activeInterfaces": [
+      "lo"
+    ],
+    "externalRoutes": 0,
+    "originalSeedExecuted": false,
+    "externalProductionServicesUsed": false,
+    "recurringJobs": false,
+    "concurrentTests": false,
+    "testProcessesEndedAfterCaptures": true,
+    "noNewPaidServiceProvisioned": true,
+    "appPublishingOrAccessSettingsChanged": false,
+    "otherProjectsTouched": false
+  },
+  "exportSafety": {
+    "privateCode": false,
+    "credentials": false,
+    "environmentLogs": false,
+    "editorScreenshots": false,
+    "fictitiousImagesReviewedForExport": true,
+    "externalVisualApprovalNotSubstituted": true
+  },
+  "files": [
+    {
+      "path": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "bytes": 3049,
+      "sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+    },
+    {
+      "path": "DOC003-pagina-1.png",
+      "bytes": 76423,
+      "sha256": "4c76145f09fa248281d177fef6b62f3e45f3559374b0fd76cb00c9c1c9fcaff0",
+      "width": 622,
+      "height": 879,
+      "capture": "Pixels do canvas do visualizador original"
+    },
+    {
+      "path": "DOC003-pagina-2.png",
+      "bytes": 71523,
+      "sha256": "f5ae122d963cde9559692a5654a1b6ecaf638725e1b5b513dee83c4fd2d81d83",
+      "width": 622,
+      "height": 879,
+      "capture": "Pixels do canvas do visualizador original"
+    },
+    {
+      "path": "DOC003-extracao-original-antes-de-corrigir.png",
+      "bytes": 241605,
+      "sha256": "b32837e689a8d7065fd98ad8016235c4efb8d3b59acee9f10a856943badab942",
+      "width": 1800,
+      "height": 1500,
+      "capture": "Captura Chromium DevTools real, sem edição"
+    },
+    {
+      "path": "DOC003-campos-corrigidos-sem-salvar.png",
+      "bytes": 225146,
+      "sha256": "e6ed7a5216fa059b6e67e1fd378e7bd51d23f55af077e8ae0fb5eac66968a5ef",
+      "width": 1800,
+      "height": 1500,
+      "capture": "Captura Chromium DevTools real, sem edição"
+    }
+  ]
+}
