@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "run_id": "20261203T192057Z-bbc31cb4f60b",
+  "stage": "TESTE DO CANAL DE IMAGENS — não é ensaio do GED",
+  "synthetic_data_only": true,
+  "created_at_utc": "2026-12-03T19:20:57.611128+00:00",
+  "captured_at_utc": "2026-12-03T19:21:01.993075+00:00",
+  "provenance": {
+    "environment": "Replit cloud workspace",
+    "method": "Installed headless Chromium screenshot of a local static HTML document",
+    "browser": "Chromium 155.0.8059.79",
+    "viewport": {
+      "width": 1200,
+      "height": 1200
+    },
+    "html_sha256": "63a679989c78bb2ea89f7cb98c1506e2f6a54cf1320fec98cb49509c3fc254c6",
+    "network": "No external document resources; CSP default-src none; resolver disabled and loopback dead proxy; no HTTP server or tunnel",
+    "private_ged_source": "Not imported or used; no source commit applies to this independent channel test"
+  },
+  "file": {
+    "name": "canal-imagens.png",
+    "media_type": "image/png",
+    "size_bytes": 130496,
+    "sha256": "13e28831dc9005d74c91b1f0fdcd6ed81e036f893432efba78c06f93385ad046"
+  },
+  "public_destination": {
+    "repository": "wccontabilidade/wca-homologacao-cloud",
+    "branch": "evidencias-replit",
+    "directory": "execucoes-replit/20261203T192057Z-bbc31cb4f60b",
+    "allowed_files": [
+      "canal-imagens.png",
+      "manifesto.json"
+    ]
+  },
+  "review": {
+    "visual_review_before_export": "Reviewed rendered PNG: readable fictitious labels and invented fields only; no editor, real accounts, customer data, credentials or environment logs",
+    "contains_real_customer_or_account_data": false,
+    "ged_compatibility_proven": false
+  }
+}
