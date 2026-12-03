@@ -9,18 +9,55 @@
       "name": "DOC-FICTICIO-001.pdf",
       "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
       "fields": {
-        "orgao": "ÓRGÃO FICTÍCIO BETA",
-        "exercicio": "2098",
-        "numero": "0007",
-        "rg": "RG-FIC-700",
-        "valor": "123,45",
-        "historico": "Aquisição fictícia."
+        "orgao": "ÓRGÃO FICTÍCIO ALFA",
+        "exercicio": "2099",
+        "numero": "00007",
+        "rg": "RG-FIC-7001",
+        "valor": "1.234,56",
+        "historico": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real."
       },
-      "status": "awaiting_visual_review",
+      "status": "awaiting_final_visual_review",
       "pages": 2,
       "reason": null,
-      "corrections": [],
-      "fields_sha256": "43a5cc0d2bd980d2def968c52582fce319a37d24b8333632ac71412cba3f3030"
+      "corrections": [
+        {
+          "field": "orgao",
+          "before": "ÓRGÃO FICTÍCIO BETA",
+          "after": "ÓRGÃO FICTÍCIO ALFA",
+          "source": "ChatGPT: conferência das imagens do PDF fictício"
+        },
+        {
+          "field": "exercicio",
+          "before": "2098",
+          "after": "2099",
+          "source": "ChatGPT: conferência das imagens do PDF fictício"
+        },
+        {
+          "field": "numero",
+          "before": "0007",
+          "after": "00007",
+          "source": "ChatGPT: conferência das imagens do PDF fictício"
+        },
+        {
+          "field": "rg",
+          "before": "RG-FIC-700",
+          "after": "RG-FIC-7001",
+          "source": "ChatGPT: conferência das imagens do PDF fictício"
+        },
+        {
+          "field": "valor",
+          "before": "123,45",
+          "after": "1.234,56",
+          "source": "ChatGPT: conferência das imagens do PDF fictício"
+        },
+        {
+          "field": "historico",
+          "before": "Aquisição fictícia.",
+          "after": "Aquisição fictícia de materiais para ensaio em nuvem. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+          "source": "ChatGPT: conferência das imagens do PDF fictício"
+        }
+      ],
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"
     },
     {
       "id": "DOC-002",
@@ -35,9 +72,9 @@
         "valor": "80,00",
         "historico": "Despesa fictícia."
       },
-      "status": "awaiting_visual_review",
+      "status": "pending",
       "pages": 2,
-      "reason": null,
+      "reason": "RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador.",
       "corrections": [],
       "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091"
     }
@@ -94,6 +131,28 @@
     {
       "at": "2026-12-03T18:44:36.699Z",
       "type": "awaiting_chatgpt_visual_review"
+    },
+    {
+      "at": "2026-12-03T18:47:00.569Z",
+      "type": "draft_corrected",
+      "id": "DOC-001",
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"
+    },
+    {
+      "at": "2026-12-03T18:47:00.610Z",
+      "type": "premature_save_blocked",
+      "id": "DOC-001"
+    },
+    {
+      "at": "2026-12-03T18:47:00.979Z",
+      "type": "pending_document",
+      "id": "DOC-002",
+      "reason": "RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador."
+    },
+    {
+      "at": "2026-12-03T18:47:01.163Z",
+      "type": "premature_save_blocked",
+      "id": "DOC-002"
     }
   ]
 }

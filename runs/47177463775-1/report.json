@@ -1,0 +1,51 @@
+{
+  "synthetic_only": true,
+  "phase": "correct",
+  "totals": {
+    "received": 2,
+    "confirmed_mock": 0,
+    "pending": 1,
+    "awaiting_review": 1
+  },
+  "folders": [
+    {
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "received": 1,
+      "confirmed_mock": 0,
+      "pending": 0,
+      "awaiting_review": 1,
+      "files": [
+        {
+          "id": "DOC-001",
+          "name": "DOC-FICTICIO-001.pdf",
+          "status": "awaiting_final_visual_review",
+          "reason": null,
+          "record_id": null
+        }
+      ]
+    },
+    {
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "received": 1,
+      "confirmed_mock": 0,
+      "pending": 1,
+      "awaiting_review": 0,
+      "files": [
+        {
+          "id": "DOC-002",
+          "name": "DOC-FICTICIO-002.pdf",
+          "status": "pending",
+          "reason": "RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador.",
+          "record_id": null
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "mock_ged_records": 0,
+    "matched": 0,
+    "unexplained": 0
+  },
+  "production_ged_accessed": false,
+  "completed_at": "2026-12-03T18:47:01.354Z"
+}

@@ -8,3 +8,7 @@
 {"at":"2026-12-03T18:44:36.512Z","type":"duplicate_upload_prevented","id":"DOC-002"}
 {"at":"2026-12-03T18:44:36.514Z","type":"premature_save_blocked","id":"DOC-002"}
 {"at":"2026-12-03T18:44:36.699Z","type":"awaiting_chatgpt_visual_review"}
+{"at":"2026-12-03T18:47:00.569Z","type":"draft_corrected","id":"DOC-001","fields_sha256":"975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"}
+{"at":"2026-12-03T18:47:00.610Z","type":"premature_save_blocked","id":"DOC-001"}
+{"at":"2026-12-03T18:47:00.979Z","type":"pending_document","id":"DOC-002","reason":"RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador."}
+{"at":"2026-12-03T18:47:01.163Z","type":"premature_save_blocked","id":"DOC-002"}

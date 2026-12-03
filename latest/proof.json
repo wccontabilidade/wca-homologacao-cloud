@@ -1,17 +1,17 @@
 {
   "synthetic_only": true,
   "provider": "GitHub Actions",
-  "run_id": "47176995814",
+  "run_id": "47177463775",
   "run_attempt": "1",
-  "source_commit": "c9a6f6c75852347d18451949935642742163d252",
-  "previous_evidence_commit": null,
+  "source_commit": "859caa28b4e1c5e4f8484633535036a0f0a455a0",
+  "previous_evidence_commit": "e99d6eae947b36d405a1a26424cbde1fa5a69b5f",
   "runner_environment": "github-hosted",
   "runner_os": "Linux",
   "platform": "linux",
   "browser_version": "159.0.8154.6",
   "playwright_version": "1.65.2",
-  "phase": "capture",
-  "started_at": "2026-12-03T18:44:35.624Z",
+  "phase": "correct",
+  "started_at": "2026-12-03T18:47:00.213Z",
   "external_browser_requests_allowed": false,
   "mode": "Etapas com sessões reconstruídas; não é sessão contínua do GED.",
   "screenshots": [
@@ -20,16 +20,16 @@
       "page": 1,
       "path": "images/DOC-001-pagina-1.png",
       "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
-      "fields_sha256": "43a5cc0d2bd980d2def968c52582fce319a37d24b8333632ac71412cba3f3030",
-      "status": "awaiting_visual_review"
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+      "status": "awaiting_final_visual_review"
     },
     {
       "id": "DOC-001",
       "page": 2,
       "path": "images/DOC-001-pagina-2.png",
       "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
-      "fields_sha256": "43a5cc0d2bd980d2def968c52582fce319a37d24b8333632ac71412cba3f3030",
-      "status": "awaiting_visual_review"
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+      "status": "awaiting_final_visual_review"
     },
     {
       "id": "DOC-002",
@@ -37,7 +37,7 @@
       "path": "images/DOC-002-pagina-1.png",
       "pdf_sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
       "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091",
-      "status": "awaiting_visual_review"
+      "status": "pending"
     },
     {
       "id": "DOC-002",
@@ -45,30 +45,14 @@
       "path": "images/DOC-002-pagina-2.png",
       "pdf_sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
       "fields_sha256": "df6e4516b8acf3a142f93f64895ad7953faad95945f303c20158efe1a553a091",
-      "status": "awaiting_visual_review"
+      "status": "pending"
     }
   ],
   "checks": [
-    {
-      "check": "pause_blocks_upload_on_server",
-      "passed": true
-    },
-    {
-      "check": "browser_file_input_uploaded_two_pdfs",
-      "passed": true
-    },
-    {
-      "check": "duplicate_uploads_prevented",
-      "passed": true
-    },
-    {
-      "check": "premature_save_blocked_on_server",
-      "passed": true
-    },
     {
       "check": "received_equals_confirmed_plus_pending_plus_awaiting_review",
       "passed": true
     }
   ],
-  "completed_at": "2026-12-03T18:44:36.700Z"
+  "completed_at": "2026-12-03T18:47:01.355Z"
 }

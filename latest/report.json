@@ -1,11 +1,11 @@
 {
   "synthetic_only": true,
-  "phase": "capture",
+  "phase": "correct",
   "totals": {
     "received": 2,
     "confirmed_mock": 0,
-    "pending": 0,
-    "awaiting_review": 2
+    "pending": 1,
+    "awaiting_review": 1
   },
   "folders": [
     {
@@ -18,7 +18,7 @@
         {
           "id": "DOC-001",
           "name": "DOC-FICTICIO-001.pdf",
-          "status": "awaiting_visual_review",
+          "status": "awaiting_final_visual_review",
           "reason": null,
           "record_id": null
         }
@@ -28,14 +28,14 @@
       "folder": "LOTE-FICTICIO/PASTA-B",
       "received": 1,
       "confirmed_mock": 0,
-      "pending": 0,
-      "awaiting_review": 1,
+      "pending": 1,
+      "awaiting_review": 0,
       "files": [
         {
           "id": "DOC-002",
           "name": "DOC-FICTICIO-002.pdf",
-          "status": "awaiting_visual_review",
-          "reason": null,
+          "status": "pending",
+          "reason": "RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador.",
           "record_id": null
         }
       ]
@@ -47,5 +47,5 @@
     "unexplained": 0
   },
   "production_ged_accessed": false,
-  "completed_at": "2026-12-03T18:44:36.699Z"
+  "completed_at": "2026-12-03T18:47:01.354Z"
 }

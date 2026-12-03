@@ -1,0 +1,67 @@
+{
+  "synthetic_only": true,
+  "run": "runs/47177463775-1",
+  "source_commit": "859caa28b4e1c5e4f8484633535036a0f0a455a0",
+  "files": [
+    {
+      "path": "state.json",
+      "sha256": "0749db9e71e08fbe583a6260f88e61e36a5d111175f8d6e61819562a944e2dcd",
+      "bytes": 4744
+    },
+    {
+      "path": "report.json",
+      "sha256": "5d4e241300ca694af869aae1920ef28ba4161f638785b08a7aeffb21601be1da",
+      "bytes": 1169
+    },
+    {
+      "path": "proof.json",
+      "sha256": "40e549d1989ea695a79c5883a9a3cb104dfca0d7ef124e2d56b2860a5b4668b3",
+      "bytes": 2053
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "af69cbada6600e0b9cbda241711472c4202cb1d80adce729c376e28f17de221f",
+      "bytes": 1410
+    },
+    {
+      "path": "mock-ged-report.json",
+      "sha256": "e78a1d5aa7e3f28f2bc9375e0dee2f2322c1a8df3d193e13056e0bbc5228c89a",
+      "bytes": 45
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "ef9fb79ed1b344ecd1ec4fb1f14d6b26e9f270b4b43274d0d44e3868ddb4cd06",
+      "bytes": 720
+    },
+    {
+      "path": "files/DOC-FICTICIO-001.pdf",
+      "sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+      "bytes": 25638
+    },
+    {
+      "path": "files/DOC-FICTICIO-002.pdf",
+      "sha256": "19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b",
+      "bytes": 25537
+    },
+    {
+      "path": "images/DOC-001-pagina-1.png",
+      "sha256": "80d81276115e164f3236e383e8936f09fb360b95b208e3552edf5cfb2988579c",
+      "bytes": 187345
+    },
+    {
+      "path": "images/DOC-001-pagina-2.png",
+      "sha256": "4790215486c19b8c42a3487636fbb034d6ff5ab4a69ef0c26e8329c1a19e441d",
+      "bytes": 131376
+    },
+    {
+      "path": "images/DOC-002-pagina-1.png",
+      "sha256": "1deec49a61a5d628bb912c2ab59759f757e475245af7906b538c610ff3d81f08",
+      "bytes": 190960
+    },
+    {
+      "path": "images/DOC-002-pagina-2.png",
+      "sha256": "a802e72325364c42b50aa6100dbc21b3fe6798390c84d85433534d9d5f39ef3c",
+      "bytes": 131995
+    }
+  ]
+}

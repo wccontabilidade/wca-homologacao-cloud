@@ -1,0 +1,14 @@
+{"at":"2026-12-03T18:44:35.801Z","type":"paused"}
+{"at":"2026-12-03T18:44:35.840Z","type":"blocked_by_pause","path":"/api/upload"}
+{"at":"2026-12-03T18:44:35.865Z","type":"resumed"}
+{"at":"2026-12-03T18:44:35.963Z","type":"uploaded","id":"DOC-001","sha256":"3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef","bytes":25638}
+{"at":"2026-12-03T18:44:36.113Z","type":"duplicate_upload_prevented","id":"DOC-001"}
+{"at":"2026-12-03T18:44:36.116Z","type":"premature_save_blocked","id":"DOC-001"}
+{"at":"2026-12-03T18:44:36.370Z","type":"uploaded","id":"DOC-002","sha256":"19018c348e4c97d75f3d4c2d9bcea6f2340bbf70319f593141ea4fb336aa604b","bytes":25537}
+{"at":"2026-12-03T18:44:36.512Z","type":"duplicate_upload_prevented","id":"DOC-002"}
+{"at":"2026-12-03T18:44:36.514Z","type":"premature_save_blocked","id":"DOC-002"}
+{"at":"2026-12-03T18:44:36.699Z","type":"awaiting_chatgpt_visual_review"}
+{"at":"2026-12-03T18:47:00.569Z","type":"draft_corrected","id":"DOC-001","fields_sha256":"975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c"}
+{"at":"2026-12-03T18:47:00.610Z","type":"premature_save_blocked","id":"DOC-001"}
+{"at":"2026-12-03T18:47:00.979Z","type":"pending_document","id":"DOC-002","reason":"RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador."}
+{"at":"2026-12-03T18:47:01.163Z","type":"premature_save_blocked","id":"DOC-002"}
