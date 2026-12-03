@@ -48,10 +48,10 @@ try {
  service=await startServer(state,instruction);
  if(instruction.action==='capture'){
   await page.goto(service.base+'/?id=DOC-001');await page.waitForFunction(()=>window.__ready);
-  await page.click('#pause');assert.equal(state.paused,true);
+  await page.click('#pause');await page.waitForFunction(()=>document.querySelector('#pause').textContent==='Retomar central');assert.equal(state.paused,true);
   const blocked=await fetch(service.base+'/api/upload?id=DOC-001',{method:'POST',body:await fs.readFile('output/files/'+fixtures[0].name)});
   assert.equal(blocked.status,423);assert.equal(state.items.length,0);
-  await page.click('#pause');assert.equal(state.paused,false);
+  await page.click('#pause');await page.waitForFunction(()=>document.querySelector('#pause').textContent==='Pausar central');assert.equal(state.paused,false);
   proof.checks.push({check:'pause_blocks_upload_on_server',passed:true});
  }
  for(const f of fixtures){
