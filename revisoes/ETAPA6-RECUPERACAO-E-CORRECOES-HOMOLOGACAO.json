@@ -1,0 +1,81 @@
+{
+  "version": "chatgpt-homologacao-recovery-and-correction-review-1",
+  "reviewer": "ChatGPT — revisão visual independente do executor Replit",
+  "scope": "Somente projeto privado de homologação d1f8fa28-3d7b-4de4-93d6-33d6fd16671a; dados integralmente fictícios",
+  "evidence": {
+    "commit": "7da225c62bd1fffa5f95a7132d1bd869e79ae897",
+    "directory": "execucoes-replit/20261203T211431Z-f9c7c141-final-bloqueado/recuperacao-auditoria-20261203T222820Z",
+    "viewedImages": [
+      "01-acervo-original.png",
+      "03-anexo-recuperado-pagina-1.png",
+      "04-anexo-recuperado-pagina-2.png",
+      "06-conferencia-indexacao-original.png",
+      "07-historico-lotes-original.png",
+      "08-central-por-pasta-pausada.png"
+    ]
+  },
+  "recoveryChecks": {
+    "sameID": true,
+    "sameHash": true,
+    "sameTextHash": true,
+    "countsStable": true,
+    "countsExpected": true,
+    "paused": true,
+    "noReindex": true,
+    "noMutations": true,
+    "ended": true
+  },
+  "visualFindings": "Duas páginas recuperadas legíveis, mesmos dados documentais; relatórios originais mostram 1 indexado e 2 Pular; Central mantém pendências por pasta.",
+  "authorizedCorrection": {
+    "userRequest": "Então resolva as divergências e conclua o teste de recuperação em homologação, mantendo a conferência visual pelo ChatGPT, sem alterar a produção, usar meu PC como executor ou contratar serviços.",
+    "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "originalPDFSHA256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "fields": [
+      {
+        "field": "numero_paginas",
+        "before": 1,
+        "after": 2,
+        "evidence": "Duas páginas vistas integralmente no visualizador do GED"
+      },
+      {
+        "field": "hash_arquivo",
+        "before": null,
+        "after": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+        "evidence": "Integridade do anexo recuperado e aprovado"
+      },
+      {
+        "field": "arquivos_lote.pasta_origem",
+        "fileId": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c",
+        "before": null,
+        "after": "LOTE-FICTICIO/PASTA-C",
+        "evidence": "Auditoria lote_salvar original cd88930b-ceea-4066-ac9c-83a3e21710e2"
+      },
+      {
+        "field": "arquivos_lote.lote_id",
+        "fileId": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c",
+        "before": null,
+        "after": "lote-1796335143409-9br6cr",
+        "evidence": "Mesmo evento de auditoria nativa"
+      },
+      {
+        "field": "classificacao_auto e lancamento_sugerido",
+        "before": "receita / sugestão NF Saída de Serviços",
+        "after": "Sem classificação de receita e sem sugestão financeira no cadastro documental de Empenho",
+        "evidence": "Documento visualmente Empenho; termo Receita apenas no aviso sintético de CNPJ, não fato financeiro"
+      }
+    ],
+    "preserve": [
+      "ID do documento e do arquivo",
+      "PDF e storage_key",
+      "texto integral",
+      "campos documentais aprovados na ETAPA3",
+      "eventos lote_salvar e lote_pular existentes",
+      "2 pendências documentais não indexadas"
+    ],
+    "noNewIndexingAuthorized": true,
+    "noFinancialPostingAuthorized": true,
+    "requires": "Correção auditada em homologação, sem repetir salvamento de documento nem apagar/recriar. Baseline original preservada; alterações da cópia identificadas separadamente. Manter DR, rede isolada, autorização por revisão, privacidade e fila pausada. Testar retomada idempotente da correção e revisão final independente antes de declarar confirmado."
+  },
+  "productionApproved": false,
+  "continuousUnattendedOperationProven": false
+}
