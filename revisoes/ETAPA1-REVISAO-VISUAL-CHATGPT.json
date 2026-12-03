@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT controlador",
+  "mode": "HOMOLOGAÇÃO — SOMENTE DADOS FICTÍCIOS",
+  "review_type": "Inspeção dos pixels recebidos, duas páginas e formulário por documento",
+  "commit": "2d7b24cecf0cb2846bf04d4a60f60fe6cb158330",
+  "images_received": 6,
+  "images_visually_inspected": 6,
+  "verdict": "REJEITADO_PARA_INDEXACAO_FINAL",
+  "documents": [
+    {
+      "id": "DOC001",
+      "pages": 2,
+      "source": {
+        "org": "ÓRGÃO FICTÍCIO ALFA",
+        "year": "2099",
+        "number": "00007",
+        "rg": "RG-FIC-7001",
+        "value": "1234,56",
+        "date": null,
+        "creditor": null,
+        "fiscal_document": null
+      },
+      "observed_form": {
+        "year": "2026",
+        "date": "2026-12-03",
+        "number": "",
+        "rg": "",
+        "creditor": "",
+        "cnpj": "",
+        "value": "",
+        "description": ""
+      },
+      "reasons": [
+        "missing_emission_creditor_fiscal_document",
+        "alphanumeric_RG_not_supported_by_numeric_form",
+        "default_year_and_date_not_documentary"
+      ]
+    },
+    {
+      "id": "DOC002",
+      "pages": 2,
+      "source": {
+        "org": "ÓRGÃO FICTÍCIO ALFA",
+        "year": "2099",
+        "number": "00008",
+        "rg": null,
+        "value": "80,00",
+        "date": null,
+        "creditor": null,
+        "fiscal_document": null
+      },
+      "reasons": [
+        "missing_emission_creditor_fiscal_document",
+        "RG_absence_is_Central_rule_not_native_GED_requirement",
+        "default_year_and_date_not_documentary"
+      ]
+    }
+  ],
+  "final_save_approved": false,
+  "scope": "Only uploaded fictitious documents, real frontend/routes with isolated local storage adapter; production storage/AI/production compatibility not validated",
+  "files": [
+    {
+      "path": "DOC001-pagina-1.png",
+      "declared_sha256": "5c6ca3cde142cb5a1154ea708d7fa7314cb3642aafea1ce9c635f909af3cd377",
+      "bytes": 58438
+    },
+    {
+      "path": "DOC001-pagina-2.png",
+      "declared_sha256": "2799591969e267fceea447f64e2d7924de920ca5868f10a2c89f9d0a8e36e902",
+      "bytes": 42396
+    },
+    {
+      "path": "DOC001-campos-antes-de-salvar.png",
+      "declared_sha256": "992ada499775fe11bf1ff8eff1340569d32d004e91ec0e1989d7c08e7932fbcd",
+      "bytes": 161184
+    },
+    {
+      "path": "DOC002-pagina-1.png",
+      "declared_sha256": "f38f0cc7c01ccc47d89ad26eb4fb87174447fb2717f0d1a51f1e1c40f29dbd23",
+      "bytes": 61919
+    },
+    {
+      "path": "DOC002-pagina-2.png",
+      "declared_sha256": "916f00e843e813f0966784be8465850973b81a7ca18d1a3d31af91effb737a36",
+      "bytes": 43259
+    },
+    {
+      "path": "DOC002-campos-antes-de-salvar.png",
+      "declared_sha256": "e94f63fdd6040048e54d9dcf085290682e9135c5b9329eea1cdf2439191df0d2",
+      "bytes": 167064
+    }
+  ],
+  "decision_after_review": {
+    "DOC001": "PENDENTE_DOCUMENTAL_SEM_APROVACAO_FINAL",
+    "DOC002": "PENDENTE_DOCUMENTAL_SEM_APROVACAO_FINAL"
+  },
+  "counts_after_review": {
+    "reviewed": 2,
+    "approved_for_final_save": 0,
+    "pending": 2
+  },
+  "original_manifest_note": "O manifesto anterior aguardava revisão. Este recibo registra a decisão posterior do controlador.",
+  "limits": [
+    "Armazenamento local de homologação substitui o fornecedor de produção.",
+    "Upload e renderização exercitados; indexação final e continuidade com backend real ainda não comprovadas.",
+    "Extração local determinística não reconheceu os PDFs; não houve IA/OCR pago."
+  ]
+}
