@@ -1,0 +1,12 @@
+{
+  "name": "wca-homologacao-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cloud:test": "node pilot/browser.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.2",
+    "pdfjs-dist": "6.5.438"
+  }
+}

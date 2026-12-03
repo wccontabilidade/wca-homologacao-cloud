@@ -1,0 +1,50 @@
+name: Homologação fictícia em nuvem
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/homologacao.yml'
+      - 'pilot/**'
+      - 'package.json'
+permissions:
+  contents: write
+concurrency:
+  group: wca-homologacao-cloud
+  cancel-in-progress: false
+jobs:
+  fictitious-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Obter somente fonte pública desta homologação
+        env:
+          EXPECTED_REPOSITORY: wccontabilidade/wca-homologacao-cloud
+        run: |
+          test "$GITHUB_REPOSITORY" = "$EXPECTED_REPOSITORY"
+          test "$RUNNER_ENVIRONMENT" = "github-hosted"
+          git init .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          mkdir previous
+          if git fetch --depth=1 origin refs/heads/evidencias-homologacao; then
+            git rev-parse FETCH_HEAD > previous-evidence-sha.txt
+            git archive FETCH_HEAD | tar -x -C previous
+            printf 'EVIDENCE_COMMIT=%s\n' "$(cat previous-evidence-sha.txt)" >> "$GITHUB_ENV"
+          else
+            printf 'EVIDENCE_COMMIT=\n' >> "$GITHUB_ENV"
+          fi
+      - name: Instalar dependências apenas no executor cloud
+        run: |
+          node --version
+          node --check pilot/server.mjs
+          node --check pilot/browser.mjs
+          node --check pilot/publish.mjs
+          npm install --ignore-scripts --omit=optional --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Executar etapa fictícia e conferir bloqueios
+        run: npm run cloud:test
+      - name: Publicar evidências fictícias neste repositório
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node pilot/publish.mjs

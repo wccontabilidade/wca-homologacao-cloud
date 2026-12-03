@@ -1,0 +1,58 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>WCA · Homologação fictícia</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f5;color:#142438;font:16px Arial,sans-serif}
+header{background:#132b45;color:white;padding:18px 26px;display:flex;justify-content:space-between;align-items:center}
+aside{background:#fff0be;padding:12px 26px;font-weight:bold;border-bottom:1px solid #ddbd54}
+main{display:grid;grid-template-columns:650px 1fr;gap:18px;padding:18px;align-items:start}
+section{background:white;padding:20px;border-radius:9px;border:1px solid #d8dfe7}
+main>section:last-child{position:sticky;top:12px}h1{font-size:22px;margin:0 0 8px}h2{font-size:19px;margin:0 0 14px}
+label{display:block;margin:13px 0 5px;font-weight:bold}
+input,textarea,select{width:100%;padding:10px;border:1px solid #8193a6;border-radius:5px;font:16px Arial}
+textarea{min-height:150px}button{padding:11px 15px;font-size:16px;border:0;border-radius:5px;background:#184f82;color:white;margin:9px 5px 0 0}
+button:disabled{background:#c1cad4;color:#354354}#pdfpages{background:#dce3eb;padding:10px}canvas{display:block;width:590px;margin:0 auto 20px;background:white;box-shadow:0 1px 5px #687a8b}
+.tag{color:#754b00;background:#fff2d2;border-radius:4px;padding:8px;margin:9px 0}
+.small{font-size:14px;color:#52667b;line-height:1.5}#status{white-space:pre-wrap;line-height:1.4}
+</style>
+<header><div><h1>WCA · Laboratório de homologação</h1>Ensaio em nuvem por etapas</div><button id="pause">Pausar central</button></header>
+<aside>DADOS INTEIRAMENTE FICTÍCIOS · SEM CONEXÃO AO GED · NÃO É PRODUÇÃO</aside>
+<main><section><h2>PDF efetivamente enviado</h2><div id="fileinfo" class="small"></div><div id="pdfpages"></div></section>
+<section><h2>Revisão antes da gravação</h2><label for="item">Documento da fila</label><select id="item"></select>
+<label for="upload">Enviar PDF fictício</label><input type="file" id="upload" accept="application/pdf">
+<div class="tag">Extração simulada: os campos podem conter erros intencionais.</div>
+<div id="fields"></div><button id="draft" disabled>Guardar correções para conferência</button><button id="save" disabled>Salvar no GED fictício</button>
+<h2 style="margin-top:22px">Controle</h2><div id="status"></div></section></main>
+<script type="module">
+import * as pdfjs from '/vendor/pdf.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc='/vendor/pdf.worker.mjs';
+const keys=['orgao','exercicio','numero','rg','valor','historico'];
+const labels={orgao:'Órgão',exercicio:'Exercício',numero:'Número literal',rg:'RG documental',valor:'Valor',historico:'Histórico completo'};
+let state;const query=new URLSearchParams(location.search);const selected=query.get('id')||'DOC-001';
+for(const key of keys){const label=document.createElement('label');label.htmlFor=key;label.textContent=labels[key];const input=document.createElement(key==='historico'?'textarea':'input');input.id=key;document.querySelector('#fields').append(label,input);}
+const fields=()=>Object.fromEntries(keys.map(k=>[k,document.getElementById(k).value]));
+const api=async(url,data)=>{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const value=await r.json();if(!r.ok)throw Error(value.error);return value;};
+async function refresh(){
+ state=await(await fetch('/api/state')).json();const item=state.items.find(i=>i.id===selected);
+ const selector=document.querySelector('#item');selector.replaceChildren();
+ for(const id of ['DOC-001','DOC-002']){const option=document.createElement('option');option.value=id;option.textContent=id;option.selected=id===selected;selector.append(option);}
+ if(item)for(const key of keys)document.getElementById(key).value=item.fields[key]||'';
+ document.querySelector('#draft').disabled=state.paused||state.phase!=='correct'||!item||item.status==='pending';
+ document.querySelector('#save').disabled=state.paused||state.phase!=='finalize'||!item||!['awaiting_final_visual_review','confirmed_mock'].includes(item.status);
+ document.querySelector('#pause').textContent=state.paused?'Retomar central':'Pausar central';
+ document.querySelector('#status').textContent='Fase: '+state.phase+'\nSituação: '+(item?.status||'aguardando upload')+'\nPasta: '+(item?.folder||'—')+'\nRecebidos: '+state.items.length+'\nRegistros no GED fictício: '+state.mock_ged.length+(item?.reason?'\nPendência: '+item.reason:'');
+ window.__ready=true;
+}
+async function render(){
+ const item=state.items.find(i=>i.id===selected);const root=document.querySelector('#pdfpages');root.replaceChildren();window.__renderedPages=0;if(!item)return;
+ const data=new Uint8Array(await(await fetch('/api/pdf?id='+encodeURIComponent(selected))).arrayBuffer());
+ const doc=await pdfjs.getDocument({data,isEvalSupported:false}).promise;
+ document.querySelector('#fileinfo').textContent=item.name+' · '+doc.numPages+' páginas · SHA-256 '+item.pdf_sha256;
+ for(let n=1;n<=doc.numPages;n++){const page=await doc.getPage(n);const viewport=page.getViewport({scale:1.25});const canvas=document.createElement('canvas');canvas.dataset.page=n;canvas.width=viewport.width;canvas.height=viewport.height;root.append(canvas);await page.render({canvasContext:canvas.getContext('2d'),viewport}).promise;window.__renderedPages=n;}
+ window.__pdfDone=true;
+}
+document.querySelector('#item').onchange=e=>location.href='/?id='+e.target.value;
+document.querySelector('#upload').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;const r=await fetch('/api/upload?id='+encodeURIComponent(selected),{method:'POST',headers:{'Content-Type':'application/pdf'},body:file});const out=await r.json();if(!r.ok)throw Error(out.error);await refresh();await render();}catch(error){document.querySelector('#status').textContent=error.message;window.__error=error.message;}};
+document.querySelector('#draft').onclick=async()=>{try{await api('/api/draft',{id:selected,fields:fields()});await refresh();window.__draftDone=true;}catch(e){window.__error=e.message;}};
+document.querySelector('#save').onclick=async()=>{try{await api('/api/save',{id:selected,fields:fields()});await refresh();window.__saved=true;}catch(e){window.__error=e.message;}};
+document.querySelector('#pause').onclick=async()=>{await api('/api/pause',{paused:!state.paused});await refresh();};
+await refresh();await render();
+</script></html>
