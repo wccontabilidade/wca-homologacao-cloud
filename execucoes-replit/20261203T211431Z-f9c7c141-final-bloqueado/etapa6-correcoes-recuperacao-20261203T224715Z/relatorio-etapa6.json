@@ -1,0 +1,259 @@
+{
+  "version": "etapa6-correcoes-e-recuperacao-1",
+  "time": "2026-12-03T22:47:15.757Z",
+  "status": "CORRIGIDO E RECUPERADO — AGUARDANDO CONFERÊNCIA VISUAL FINAL DO CHATGPT (PRODUÇÃO NÃO LIBERADA)",
+  "previousCheckpoint": "7da225c62bd1fffa5f95a7132d1bd869e79ae897",
+  "etapa6ReceiptCommit": "80f948f12b868c01b267798dbe942637fe7eaa8b",
+  "baseline": {
+    "privateSourceCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "initialBaselineFiles": 44,
+    "addedViewerFiles": 1,
+    "totalBaselineFiles": 45,
+    "unchangedFilesCount": 43,
+    "modifiedFilesCount": 2,
+    "areasModifiedInPrivateCopy": [
+      "server/routes.ts: prevenção em processo_despesas/Empenho (validação de páginas e SHA-256 contra anexo confirmado; ausência de classificação/sugestão financeira por palavras isoladas; preservação de lote_id e pasta_origem no INSERT de arquivos_lote)",
+      "client/src/pages/GedModulo.tsx: correção visual do chip Módulo Despesas na área processo_despesas, exibição do literal numeroEmpenho (00009) na coluna Nº Empenho sem alterar agrupamento ou trocar por RG 7003, e exibição de páginas/classificação/conferência no modal de detalhe"
+    ],
+    "classification": "Correções restritas à cópia privada de homologação; nunca apresentadas como comportamento original."
+  },
+  "scope": {
+    "companyId": "lab-orgao-alfa",
+    "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "linkedFileId": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c",
+    "fileName": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+    "pdfBytes": 3049,
+    "pdfSha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+    "fullTextSha256": "aaa9a553a5f55deabb4257f2a429af112e6b764825b43e0c5e0077f50158322d",
+    "baseSaveEventId": "cd88930b-ceea-4066-ac9c-83a3e21710e2",
+    "correctionAuditId": "15f9001a-5271-4e68-a412-e4c6e74c8bc0",
+    "correctionAuditTable": "lab_correction_audit (separada de audit_log)"
+  },
+  "beforeAfter": {
+    "numero_paginas": {
+      "before": 1,
+      "after": 2
+    },
+    "hash_arquivo": {
+      "before": null,
+      "after": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+    },
+    "classificacao_auto": {
+      "before": "receita",
+      "after": null
+    },
+    "lancamento_sugerido": {
+      "before": {
+        "data": "12/01/2099",
+        "tipo": "receita",
+        "valor": 432.1,
+        "categoria": "Serviços",
+        "descricao": "NF Saída - Cliente",
+        "historico": "Receita ref. NF nº Empenho: 00009/2099 - Prestação de serviços",
+        "centroCusto": "Operacional"
+      },
+      "after": null
+    },
+    "status_conferencia": {
+      "before": "aguardando_conferencia",
+      "after": "nao_aplicavel"
+    },
+    "arquivo_lote_pasta_origem": {
+      "before": null,
+      "after": "LOTE-FICTICIO/PASTA-C"
+    },
+    "arquivo_lote_lote_id": {
+      "before": null,
+      "after": "lote-1796335143409-9br6cr"
+    }
+  },
+  "preservedFields": {
+    "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "storage_key": "gcs:/uploads/846b3d4c-c7e8-4b39-8f53-6be3e73bc076.pdf",
+    "categoria": "Empenho",
+    "tipo_documento": "Empenho",
+    "modulo_origem": "processo_despesas",
+    "numero_empenho": "00009",
+    "numero_processo": "000009",
+    "ano_processo": "2099",
+    "data_documento_iso": "2099-01-12",
+    "reg_numero": "7003",
+    "valor_empenho": "432,10",
+    "empresa_vencedora": "[{\"nome\":\"FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\",\"cnpj\":\"99.000.000/0001-59\",\"tipo\":\"cnpj\"}]",
+    "descricao": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real.",
+    "origem_cadastro": "ia",
+    "origemLabelNote": "Rótulo origemCadastro=ia é marcador do fluxo e não comprova uso de IA externa."
+  },
+  "tests": {
+    "faultBeforeCommit": {
+      "workerPid": 9250,
+      "signal": "SIGKILL",
+      "returncode": -9,
+      "visibleBeforeKill": {
+        "numero_paginas": 1,
+        "hash_arquivo": null,
+        "auditRows": 0
+      },
+      "afterKillRollbackVerified": true,
+      "zeroPartialMutation": true,
+      "postgresStillRunning": true
+    },
+    "faultAfterCommit": {
+      "workerPid": 9275,
+      "signal": "SIGKILL",
+      "returncode": -9,
+      "commitVerifiedIndependentlyBeforeKill": true,
+      "centralStateAtKill": "resultado_incerto_correcao",
+      "postgresRunningAtKill": true
+    },
+    "reconcileCentralByRead": {
+      "reconciledByReadOnly": true,
+      "centralBefore": "resultado_incerto_correcao",
+      "centralAfter": "corrigido_recuperado_aguardando_revisao",
+      "correctionAuditCount": 1,
+      "correctionAuditId": "15f9001a-5271-4e68-a412-e4c6e74c8bc0",
+      "counts": {
+        "documents": 1,
+        "saveEvents": 1,
+        "skipEvents": 2,
+        "transactions": 0
+      }
+    },
+    "idempotentRepeat": {
+      "status": "noop_already_corrected",
+      "applied": false,
+      "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "fileId": "f96ce951-dffa-4779-a3ea-e7a3dbb4668c"
+    },
+    "rejectDivergent": {
+      "rejected": true,
+      "reason": "Anexo físico diverge do SHA-256 esperado (d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7 != ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff)"
+    },
+    "preventionWithoutPersistence": {
+      "sourceGuardsPresentInRoutes": {
+        "pagesAndHashValidation": true,
+        "empenhoDespesasNoFinancialInference": true,
+        "arquivoLotePreservesFolderAndBatch": true
+      },
+      "testsWithoutDbPersistence": {
+        "rejectWrongPageCount": {
+          "allowed": false,
+          "httpStatus": 400,
+          "code": "PAGINAS_DIVERGENTES",
+          "expectedPages": 2
+        },
+        "rejectWrongHash": {
+          "allowed": false,
+          "httpStatus": 400,
+          "code": "HASH_DIVERGENTE"
+        },
+        "acceptValidDespesasEmpenhoWithoutFinancialSuggestion": {
+          "allowed": true,
+          "verifiedPages": 2,
+          "verifiedHash": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+          "classificacaoAuto": null,
+          "lancamentoSugerido": null,
+          "statusConferencia": "nao_aplicavel",
+          "arquivoLotePasta": "LOTE-FICTICIO/PASTA-C",
+          "arquivoLoteBatchId": "lote-1796335143409-9br6cr",
+          "textContainsReceitaWord": true
+        },
+        "otherModulesUntouched": {
+          "allowed": true,
+          "scopedOut": true
+        }
+      },
+      "newDocumentsInserted": 0
+    },
+    "pauseProbe423": {
+      "scope": "Sonda sem payload documental",
+      "status": 423,
+      "body": {
+        "message": "Central pausada — recuperação somente leitura, nenhuma indexação permitida"
+      }
+    },
+    "visualFixes": {
+      "moduleBadge": "MÓDULO DESPESAS",
+      "empenhoLiteral": "00009",
+      "rgBadge": "RG 7003",
+      "rowText": "1\t\n00009\nRG 7003\n\t2099\t000009/2099\t12/01/2099\t\nFORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL\n\t99.000.000/0001-59\tR$ 432,10\t1\t"
+    },
+    "stabilizedPages": {
+      "pageCount": 2,
+      "threeStableSamples": true,
+      "renderHashes": [
+        {
+          "width": 861,
+          "height": 1217,
+          "sha256": "5b06f7b2bc44ea3fd4c84e93bcac6f0c3cc1cd728c21cc9fabe301ad077225d9"
+        },
+        {
+          "width": 861,
+          "height": 1217,
+          "sha256": "ff82c0e0767bf0d09de7cdcdf7efa2859f83e22da67b0b6bdccec0d3bc0af948"
+        }
+      ]
+    },
+    "browserEnvironment": {
+      "language": "pt-BR",
+      "languages": [
+        "pt-BR",
+        "pt;q=0.9"
+      ],
+      "timeZone": "America/Araguaina",
+      "locale": "pt-BR",
+      "utcOffsetMinutes": 180,
+      "browser": "Chrome/155.0.8059.79"
+    }
+  },
+  "finalInvariants": {
+    "documents": 1,
+    "saveEvents": 1,
+    "skipEvents": 2,
+    "transactions": 0,
+    "correctionAuditRows": 1,
+    "oldEventIdsIntact": true,
+    "allCriteriaMet": true
+  },
+  "centralByFolder": [
+    {
+      "folder": "LOTE-FICTICIO/PASTA-A",
+      "name": "DOC-FICTICIO-001.pdf",
+      "state": "pendencia_documental",
+      "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico",
+      "documentId": null,
+      "batchId": "lote-1796332492882-c9lh85"
+    },
+    {
+      "folder": "LOTE-FICTICIO/PASTA-B",
+      "name": "DOC-FICTICIO-002.pdf",
+      "state": "pendencia_documental",
+      "reason": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente",
+      "documentId": null,
+      "batchId": "lote-1796332492882-c9lh85"
+    },
+    {
+      "folder": "LOTE-FICTICIO/PASTA-C",
+      "name": "DOC-FICTICIO-003-LAYOUT-02.pdf",
+      "state": "corrigido_recuperado_aguardando_revisao",
+      "reason": "Correções ETAPA6 aplicadas e conciliadas por leitura (2 páginas, SHA-256, pasta/lote no arquivo vinculado, ausência de sugestão financeira). Aguardando conferência visual final do ChatGPT.",
+      "documentId": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "batchId": "lote-1796335143409-9br6cr"
+    }
+  ],
+  "centralPaused": true,
+  "processesEnded": {
+    "allChildrenEnded": true,
+    "postgresStopped": true,
+    "sameDataDirectoryPreserved": true
+  },
+  "limits": {
+    "productionApproved": false,
+    "localStorageAdapter": "SIMULADO",
+    "drProtectionsKept": true,
+    "noNewIndexingOrUploadOrSkip": true,
+    "noExternalNetworkOrRealServices": true,
+    "noPrivateCodeOrCredentialsOrPdfExported": true,
+    "noNewServicesOrChargesAccepted": true
+  }
+}

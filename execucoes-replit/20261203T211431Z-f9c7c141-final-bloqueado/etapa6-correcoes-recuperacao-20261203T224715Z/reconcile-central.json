@@ -1,0 +1,13 @@
+{
+  "reconciledByReadOnly": true,
+  "centralBefore": "resultado_incerto_correcao",
+  "centralAfter": "corrigido_recuperado_aguardando_revisao",
+  "correctionAuditCount": 1,
+  "correctionAuditId": "15f9001a-5271-4e68-a412-e4c6e74c8bc0",
+  "counts": {
+    "documents": 1,
+    "saveEvents": 1,
+    "skipEvents": 2,
+    "transactions": 0
+  }
+}

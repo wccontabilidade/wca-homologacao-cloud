@@ -1,0 +1,13 @@
+{
+  "workerPid": 9250,
+  "signal": "SIGKILL",
+  "returncode": -9,
+  "visibleBeforeKill": {
+    "numero_paginas": 1,
+    "hash_arquivo": null,
+    "auditRows": 0
+  },
+  "afterKillRollbackVerified": true,
+  "zeroPartialMutation": true,
+  "postgresStillRunning": true
+}

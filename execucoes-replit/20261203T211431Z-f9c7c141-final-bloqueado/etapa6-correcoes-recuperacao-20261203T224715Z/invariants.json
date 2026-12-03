@@ -1,0 +1,9 @@
+{
+  "documents": 1,
+  "saveEvents": 1,
+  "skipEvents": 2,
+  "transactions": 0,
+  "correctionAuditRows": 1,
+  "oldEventIdsIntact": true,
+  "allCriteriaMet": true
+}

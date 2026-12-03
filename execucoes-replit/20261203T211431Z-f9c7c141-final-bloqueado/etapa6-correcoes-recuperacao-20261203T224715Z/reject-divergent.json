@@ -1,0 +1,4 @@
+{
+  "rejected": true,
+  "reason": "Anexo físico diverge do SHA-256 esperado (d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7 != ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff)"
+}

@@ -1,0 +1,99 @@
+{
+  "version": "etapa6-correcoes-e-recuperacao-1",
+  "status": "CORRIGIDO E RECUPERADO — AGUARDANDO CONFERÊNCIA VISUAL FINAL DO CHATGPT (PRODUÇÃO NÃO LIBERADA)",
+  "previousCheckpoint": "7da225c62bd1fffa5f95a7132d1bd869e79ae897",
+  "etapa6ReceiptCommit": "80f948f12b868c01b267798dbe942637fe7eaa8b",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-acervo-corrigido.png",
+      "bytes": 113966,
+      "sha256": "3a8b403e96b5fe49f228ebc7424a90b9197ae6e6ce50f6768e74bf1e181002b5"
+    },
+    {
+      "path": "02-detalhe-campos-corrigidos.png",
+      "bytes": 259881,
+      "sha256": "efcdaf9a4a3f7015212ae195ffe0c8bef0091b63b38586f9ecf70d0673466a6c"
+    },
+    {
+      "path": "03-anexo-recuperado-pagina-1.png",
+      "bytes": 115782,
+      "sha256": "11a51bb68471a027b86ce9d5f04f784b8457714c1a42bf1deeb2d7a4a0eb6833"
+    },
+    {
+      "path": "04-anexo-recuperado-pagina-2.png",
+      "bytes": 110730,
+      "sha256": "28be60cf1ad31f3e066828b3114c5a29336cb3b2cde76afeb9d0923f5f675916"
+    },
+    {
+      "path": "05-conferencia-indexacao-dez2026.png",
+      "bytes": 137604,
+      "sha256": "9e63f3635724f8468af3a7c6b3aff23332d5059b6cc52b68e820fab2c1c5f17c"
+    },
+    {
+      "path": "06-historico-lotes-dez2026.png",
+      "bytes": 151156,
+      "sha256": "baf7f60e948b262a730deac9f27c46e22bec0c2435706aa0a6dd7966691fb6f9"
+    },
+    {
+      "path": "07-central-por-pasta-pausada.png",
+      "bytes": 300263,
+      "sha256": "a8c4390de0fcb48a0203a8fbee2701b8431c6734fbb6dc8303ef8c43ae6dbe44"
+    },
+    {
+      "path": "fault-before-commit-proof.json",
+      "bytes": 266,
+      "sha256": "9b8cfd5d3dc2efba62e5bbb12b5e5047e54218b24ab10b3a5dafba43582bb632"
+    },
+    {
+      "path": "fault-after-commit-proof.json",
+      "bytes": 202,
+      "sha256": "7244601cca11c4a27c9bb166d8af41928c591f299aee37114318d8574fff2aae"
+    },
+    {
+      "path": "reconcile-central.json",
+      "bytes": 339,
+      "sha256": "1068a5d48c74e683f6be3f6a11ab1dc8ac11943b74800f787fb2ffd4ff022235"
+    },
+    {
+      "path": "idempotent-repeat.json",
+      "bytes": 168,
+      "sha256": "fbc507e3249c5e8a0f7bc464263a147a228bac8b8b2ec8cee1b44ede608a2cb8"
+    },
+    {
+      "path": "reject-divergent.json",
+      "bytes": 214,
+      "sha256": "9fd70071e1c34f892acf52604680821034f38b9887a96c31e899d40b53a6a154"
+    },
+    {
+      "path": "prevention-verification.json",
+      "bytes": 1051,
+      "sha256": "0e908e29389f7ef508b9d529eed30adf3956d205a9d36c595d148d9b8c28b9a8"
+    },
+    {
+      "path": "pause-probe.json",
+      "bytes": 177,
+      "sha256": "7893a48406bbe965511e47b4ff0a2bdce4e2c9d3b69528271726eb87bf847784"
+    },
+    {
+      "path": "invariants.json",
+      "bytes": 162,
+      "sha256": "6a6d2575836874ef9a25130742aadf4f88447cb4f80d8336259960a9b4fa01a4"
+    },
+    {
+      "path": "stable-pages.json",
+      "bytes": 350,
+      "sha256": "f80c248c0476263e44acc520eca7dd7a00345a836c2effa086cd8d471136b53f"
+    },
+    {
+      "path": "acervo-visual-checks.json",
+      "bytes": 259,
+      "sha256": "59d3e068b3991c56eb2a2a0cd82414bfea14861f932be3feed016cc7463b839e"
+    },
+    {
+      "path": "relatorio-etapa6.json",
+      "bytes": 9657,
+      "sha256": "4ee6411bb2fe5e44e42692611cc7714054403286952035447713ae9a12bd6fa3"
+    }
+  ]
+}

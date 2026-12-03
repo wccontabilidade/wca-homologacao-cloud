@@ -1,0 +1,8 @@
+{
+  "workerPid": 9275,
+  "signal": "SIGKILL",
+  "returncode": -9,
+  "commitVerifiedIndependentlyBeforeKill": true,
+  "centralStateAtKill": "resultado_incerto_correcao",
+  "postgresRunningAtKill": true
+}
