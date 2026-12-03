@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT controlador",
+  "evidence_commit": "5c933d0973d0a28699aa54e157137477e69cd1bb",
+  "fixture_version": "DOC003-v1-layout-generico",
+  "pdf_sha256": "ab41d5366c8119fdf68b1fc643936e70acca7e37031ad8161ae46e8d831a14ba",
+  "images_received_and_visually_inspected": 4,
+  "pdf_pages_visually_inspected": 2,
+  "canonical_fields": {
+    "orgao": "ÓRGÃO FICTÍCIO ALFA",
+    "exercicio": "2099",
+    "empenho": "00009",
+    "processo": "000009/2099",
+    "emissao": "2099-01-12",
+    "credor": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL",
+    "cnpj": "99.000.000/0001-59",
+    "valor": "432,10",
+    "rg": "7003",
+    "historico": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+  },
+  "observed_manual_fields": [
+    {
+      "id": "input-numero-empenho",
+      "type": "text",
+      "value": "00009"
+    },
+    {
+      "id": "input-licit-ano-processo",
+      "type": "text",
+      "value": "2099"
+    },
+    {
+      "id": "input-rg-empenho",
+      "type": "text",
+      "value": "7003"
+    },
+    {
+      "id": "input-licit-numero-processo",
+      "type": "text",
+      "value": "000009/2099"
+    },
+    {
+      "id": "input-licit-date",
+      "type": "date",
+      "value": "2099-01-12"
+    },
+    {
+      "id": "input-licit-desc",
+      "type": "textarea",
+      "value": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação: entrega fictícia em duas parcelas, sem operação real."
+    },
+    {
+      "id": "input-valor-empenho",
+      "type": "text",
+      "value": "432,10"
+    },
+    {
+      "id": "input-despesa-empresa-nome",
+      "type": "text",
+      "value": "FORNECEDOR FICTÍCIO ALFA — ENSAIO SEM OPERAÇÃO REAL"
+    },
+    {
+      "id": "input-despesa-empresa-cnpj",
+      "type": "text",
+      "value": "99.000.000/0001-59"
+    }
+  ],
+  "date_interpretation": {
+    "pdf_pt_br": "12/01/2099",
+    "html_input_iso": "2099-01-12",
+    "native_display_mm_dd": "01/12/2099",
+    "same_date": true
+  },
+  "verdict": "CAMPOS_CORRIGIDOS_CONFEREM_COM_PDF_FICTICIO",
+  "approval_scope": "Somente correspondência visual dos metadados; não autoriza gravação final",
+  "final_save_approved": false,
+  "remaining": [
+    "Vínculo do PDF ao cadastro ainda não exercitado",
+    "Layout não reconhecido pelo parser original; cadastro manual foi usado",
+    "Nova versão de layout suportado em preparação para testar lote nativo e relatórios"
+  ]
+}
