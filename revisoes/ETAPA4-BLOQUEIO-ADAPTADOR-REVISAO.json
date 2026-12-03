@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT controlador",
+  "evidence_commit": "ed01c530abfa5410dd5175bee3b52b27b21f88f7",
+  "pngs_visually_inspected": 7,
+  "outcome": "ENSAIO_FINAL_AINDA_NAO_APROVADO",
+  "final_documents": 0,
+  "current_batch": {
+    "id": "lote-1796332492882-c9lh85",
+    "native_skips": 2,
+    "native_saves": 0
+  },
+  "separate_preflight_preserved": true,
+  "storage_contract_review": {
+    "original_validator_independently_inspected": true,
+    "local_prefix_rejected": "gcs:/lab/",
+    "compatible_upload_prefix": "gcs:/uploads/",
+    "prior_response_status": 400,
+    "prior_response_body_preserved": false,
+    "sole_cause_of_prior_response_proven": false,
+    "production_defect_proven": false
+  },
+  "continuity_review": {
+    "skip_records_and_temporary_pdf_survived_normal_restarts": true,
+    "post_commit_recovery_proven": false,
+    "save_click_counter_ambiguous": true
+  },
+  "authorized_repair_scope": "Somente adaptador/harness local; preservar validações e parser originais, rede sem saída, históricos e dados privados. Fazer novo upload nativo compatível e repetir apenas DOC003 aprovado após conciliar novamente zero registros. Nenhuma repetição de Pular. Nenhuma produção ou serviço novo.",
+  "approval_for_exact_doc003_pdf_still_valid": "a3a4d8d49ceb1b1b091322aa12f6947475655edf",
+  "target_pdf_sha256": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7"
+}
