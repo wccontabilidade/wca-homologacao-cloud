@@ -1,0 +1,24 @@
+{
+  "synthetic_only": true,
+  "verified_date": "2026-12-03",
+  "timezone": "America/Araguaina",
+  "verifier": "ChatGPT",
+  "replit_project_id": "d1f8fa28-3d7b-4de4-93d6-33d6fd16671a",
+  "evidence_commit": "dae32bd3ffe6075a522c08462c79d8ef52479ea1",
+  "png_path": "execucoes-replit/20261203T192057Z-bbc31cb4f60b/canal-imagens.png",
+  "png_blob_sha": "9f18062f6700a8ae91607de03cc2c25105eb59bd",
+  "received_as_pixels": true,
+  "visual_findings": {
+    "heading": "TESTE DO CANAL DE IMAGENS",
+    "marker": "DADOS FICTÍCIOS / REPLIT CLOUD",
+    "run_id": "20261203T192057Z-bbc31cb4f60b",
+    "entity": "Instituto Fictício Aurora de Papel",
+    "document": "FIC-ALFA-009",
+    "exercise": "2097",
+    "value": "R$ 123,45",
+    "state": "SEM SALVAMENTO NO GED · SEM DADOS REAIS"
+  },
+  "real_ged_compatibility_proven": false,
+  "private_source_imported": false,
+  "privacy_confirmed": false
+}
