@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "prepared_at_local_date": "2026-12-03",
+  "timezone": "America/Araguaina",
+  "prepared_by": "controlador ChatGPT",
+  "purpose": "Receber somente evidências fictícias do novo projeto Replit",
+  "replit_project_id": "d1f8fa28-3d7b-4de4-93d6-33d6fd16671a",
+  "repository": "wccontabilidade/wca-homologacao-cloud",
+  "branch": "evidencias-replit",
+  "status": "RECEPCAO_AINDA_NAO_TESTADA",
+  "pngs_received": 0,
+  "replit_connection_proven": false,
+  "chatgpt_image_receipt_proven": false,
+  "allowed_paths": [
+    "runs/<id-unico>/images/<documento-ficticio>-pagina-<n>.png",
+    "runs/<id-unico>/manifest.json",
+    "runs/<id-unico>/REPORT.md"
+  ],
+  "synthetic_data_only": true,
+  "prohibited": [
+    "codigo_privado",
+    "credenciais",
+    "cookies",
+    "tokens",
+    "ambiente",
+    "dados_reais",
+    "pdfs_do_acervo",
+    "dumps",
+    "bancos",
+    "backups",
+    "workflows",
+    "agendamentos"
+  ],
+  "notes": [
+    "Destino preparado pelo controlador; não prova acesso do Replit.",
+    "Nenhum PNG foi recebido ou conferido deste projeto.",
+    "Nenhum teste ou execução foi iniciado."
+  ]
+}

@@ -1,34 +1,25 @@
-# wca-homologacao-cloud
+# Recepção de evidências fictícias do Replit
 
-Laboratório público e independente. Somente dados gerados e inteiramente fictícios.
+**Status: RECEPÇÃO AINDA NÃO TESTADA. Nenhum PNG recebido.**
 
-## Limites
+Esta área foi preparada pelo controlador ChatGPT em 03/12/2026 para o projeto Replit separado `d1f8fa28-3d7b-4de4-93d6-33d6fd16671a`. Sua existência não prova que o Replit esteja conectado ao GitHub ou que consiga publicar imagens.
 
-- Nenhuma conexão ao GED, Drive real, Replit ou API de IA externa.
-- Nenhuma credencial pessoal ou documento municipal.
-- Browser e programa de teste executam em GitHub Actions Linux padrão, não no PC.
-- Sem agendamento recorrente, publicação de aplicação, cache, artifacts ou runner pago.
-- Dependências são instaladas somente no executor efêmero cloud.
-- Não é uma automação pronta para produção, nem teste de compatibilidade do GED.
-- As etapas usam sessões reconstruídas; não comprovam navegador contínuo ou PC desligado.
+## Escopo permitido
 
-## Etapas
+Somente capturas PNG da aplicação de ensaio com documentos, órgãos e usuários inteiramente fictícios, acompanhadas de hashes, manifesto e relatório. A captura deve mostrar a aplicação testada, não o editor do Replit, dados de conta ou telas de autenticação.
 
-1. capture: gera dois PDFs fictícios de duas páginas, envia pelo input de arquivo, renderiza os próprios bytes com PDF.js, captura PNG e bloqueia salvamento no servidor.
-2. correct: depende de decisão do ChatGPT baseada nos PNGs. Registra correções ou pendência, produz novas imagens e continua sem salvar.
-3. finalize: depende de aprovação vinculada ao commit de evidências, ao hash do PDF e ao hash dos campos. Salva apenas no GED fictício e concilia registros, fila e pastas.
+É proibido colocar aqui código privado, credenciais, cookies, tokens, variáveis de ambiente, dumps, bancos, backups, PDFs do acervo ou dados reais de qualquer município ou pessoa.
 
-A instrução está em pilot/instruction.json. Não autorizar etapa sem conferir as evidências correspondentes.
+## Caminhos esperados por execução
 
-As evidências ficam na branch evidencias-homologacao, em latest/ e runs/<run-id>-<attempt>/.
-Os relatórios identificam cada arquivo, pasta, pendência, correção e resultado. O relatório do GED é explicitamente simulado.
+- `runs/<id-unico>/images/<documento-ficticio>-pagina-<n>.png`
+- `runs/<id-unico>/manifest.json`: origem do ensaio, instante UTC, etapa, páginas, hashes SHA-256 e nomes das imagens; nunca segredos.
+- `runs/<id-unico>/REPORT.md`: resultado observado, pendências e limites reais da conferência.
 
-## Verificações
+Usar uma pasta nova e identificada a cada execução; preservar as evidências anteriores. Não escrever em main nem nas outras branches. Não adicionar workflows, scripts executáveis ou agendamentos nesta área.
 
-- Pausa bloqueia upload no servidor.
-- Reenvio idêntico não duplica a fila.
-- Salvar prematuramente é recusado.
-- Aprovação perde validade se PDF, campos ou versão das evidências mudarem.
-- Nova tentativa de salvar confirmado não duplica registro fictício.
-- Recebidos = confirmados fictícios + pendentes + aguardando revisão.
-- Browser permite requisições apenas ao servidor 127.0.0.1 do job.
+## Critério de validação do canal
+
+O canal só poderá ser declarado validado depois de um PNG fictício real ser publicado pelo projeto Replit, relido pelo conector GitHub e entregue como imagem ao ChatGPT. Até isso ocorrer, o acesso de escrita pelo Replit e a recepção de imagens continuam pendentes.
+
+Este commit preparou apenas o destino; não alterou o projeto Replit, o painel ou o GED, nem executou qualquer teste.
