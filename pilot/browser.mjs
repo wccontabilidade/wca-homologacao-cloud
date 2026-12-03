@@ -85,6 +85,8 @@ try {
    const duplicate=await fetch(service.base+'/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:item.id,fields:item.fields})});
    assert.equal((await duplicate.json()).duplicate,true);assert.equal(state.mock_ged.length,before+1);
    proof.checks.push({check:'changed_fields_invalidate_approval',id:item.id,passed:true},{check:'idempotent_save',id:item.id,passed:true});
+  }else if(instruction.action==='finalize' && item.status==='pending'){
+   const refused=await fetch(service.base+'/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:item.id,fields:item.fields})});assert.equal(refused.status,403);assert.equal(state.mock_ged.filter(r=>r.source_id===item.id).length,0);proof.checks.push({check:'pending_document_cannot_be_saved',id:item.id,passed:true});
   }else if(instruction.action!=='finalize'){
    const premature=await fetch(service.base+'/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:item.id,fields:item.fields})});
    assert.equal(premature.status,403);assert.equal(state.mock_ged.length,0);

@@ -1,7 +1,7 @@
 {
-  "action": "correct",
+  "action": "finalize",
   "synthetic_only": true,
-  "expected_evidence_commit": "e99d6eae947b36d405a1a26424cbde1fa5a69b5f",
+  "expected_evidence_commit": "180cef50171b25b96910c0400fc84150fc6d102e",
   "reviews": [
     {
       "id": "DOC-001",
@@ -31,5 +31,16 @@
       "reason": "RG documental ausente nas duas páginas do PDF fictício; manter pendente, sem inventar identificador."
     }
   ],
-  "approvals": []
+  "approvals": [
+    {
+      "id": "DOC-001",
+      "pdf_sha256": "3bc0915c584eda8ecf4b2107484de69dd84ed1094231ed0d4b5847eb8b9e39ef",
+      "fields_sha256": "975db47561879fa646f2e36f4988f4241f80744109099550ed7608358b13326c",
+      "reviewed_pages": [
+        1,
+        2
+      ],
+      "reviewer": "ChatGPT — imagens recebidas e conferidas nesta conversa"
+    }
+  ]
 }
