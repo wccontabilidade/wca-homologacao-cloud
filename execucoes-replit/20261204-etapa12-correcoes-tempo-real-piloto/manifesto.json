@@ -1,0 +1,67 @@
+{
+  "version": "etapa12-correcoes-auditadas-tempo-real-sse-e-piloto-privado",
+  "status": "ETAPA 12 CONCLUÍDA — 5 ACHADOS CORRIGIDOS AUDITADAMENTE (8 MESMOS IDs, 0 DUPLICATAS, 0 TRANSAÇÕES) + ACOMPANHAMENTO EM TEMPO REAL (SSE) COM RECONEXÃO APÓS REINÍCIO + MATRIZ HONESTA DO PILOTO PRIVADO — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "0f09ce9aba2bd1e7eed436f92eff1693029613c3",
+  "files": [
+    {
+      "path": "01-central-tempo-real-sse-conectado.png",
+      "bytes": 622256,
+      "sha256": "196f3dbbad62bfb4f3d72f2bedd9fd1b84c6d284630e1a1e3a11e2c43001a2f8"
+    },
+    {
+      "path": "02-central-sse-atualizacao-automatica-sem-reload.png",
+      "bytes": 269528,
+      "sha256": "2b377c4feabf7b16f994913dbfdc451b3aff65b451290a584a08f97b72bd33a4"
+    },
+    {
+      "path": "03-central-apos-reinicio-reconexao-pausada.png",
+      "bytes": 615548,
+      "sha256": "13eb5d2eb8a508f6047914aef0a4f1a6efc73c43b0e66f4c01068b60470d7ddd"
+    },
+    {
+      "path": "04-op-listagem-corrigida-00018-vinculo-liquido.png",
+      "bytes": 207039,
+      "sha256": "37773a79991f7821a746c153c8203853b20cb4e967e4fe7633faf103adb8af4f"
+    },
+    {
+      "path": "05-extra-listagem-corrigida-literal-00015.png",
+      "bytes": 123018,
+      "sha256": "f3aba90f19c3bbc3de91bc3f563013469aab9c0573da56960d73ba4a8d735cac"
+    },
+    {
+      "path": "sql-before-etapa12.json",
+      "bytes": 18517,
+      "sha256": "5234cc782c4b2bb37585b79ea49831921dc9350e8d5948899e0d21833bf6b14f"
+    },
+    {
+      "path": "sql-after-etapa12.json",
+      "bytes": 19876,
+      "sha256": "859ceae23517e38b0e1fa0b79fbea46c7491e5a6113303318cb2059eaa9653ff"
+    },
+    {
+      "path": "sse-phase1-proof.json",
+      "bytes": 498,
+      "sha256": "49f39a813cb4971e0522219ab606adf3d50241da7d10e022c140abc4ff3288b6"
+    },
+    {
+      "path": "sse-phase2-ui-proof.json",
+      "bytes": 962,
+      "sha256": "10f19459f8936410a204c9b76a394d6feba1a28542f5eca33a35ce3916167b73"
+    },
+    {
+      "path": "barriers-and-central-proof.json",
+      "bytes": 3809,
+      "sha256": "187f33456fbf81389f2d0d2ad8c792befe60eeea31068ed736ccecca93b65af8"
+    },
+    {
+      "path": "ended.json",
+      "bytes": 134,
+      "sha256": "c3c2b642b7efc513f1ecda0d50e1037c4c2f0b49109b65f12500abdd55edcadf"
+    },
+    {
+      "path": "relatorio-etapa12-antes-depois-piloto.json",
+      "bytes": 12809,
+      "sha256": "7686a043cc54a4a6317c04b7a2bf7b60f05e36f5b19df627c3f0b08ce2aff2ac"
+    }
+  ]
+}

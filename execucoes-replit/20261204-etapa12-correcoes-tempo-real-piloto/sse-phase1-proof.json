@@ -1,0 +1,14 @@
+{
+  "initialSnap": {
+    "sseText": "● Tempo real ativo (SSE) · Eventos SSE: 1",
+    "pauseState": "Fila: PAUSADA",
+    "overallStatus": "· Situação: Pausado — há pendências abertas (não concluído)",
+    "rows": 8,
+    "pendingRows": 2
+  },
+  "afterResumeSnap": {
+    "sseText": "● Tempo real ativo (SSE) · Eventos SSE: 2",
+    "pauseState": "Fila: ATIVA EM ENSAIO AUTORIZADO",
+    "overallStatus": "· Situação: Ativo em ensaio — há pendências abertas (não concluído)"
+  }
+}

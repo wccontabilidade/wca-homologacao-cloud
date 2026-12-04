@@ -1,0 +1,280 @@
+{
+  "version": "etapa12-correcoes-auditadas-tempo-real-sse-e-piloto-privado",
+  "status": "ETAPA 12 CONCLUÍDA — 5 ACHADOS CORRIGIDOS AUDITADAMENTE (8 MESMOS IDs, 0 DUPLICATAS, 0 TRANSAÇÕES) + ACOMPANHAMENTO EM TEMPO REAL (SSE) COM RECONEXÃO APÓS REINÍCIO + MATRIZ HONESTA DO PILOTO PRIVADO — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitPreserved": "0f09ce9aba2bd1e7eed436f92eff1693029613c3",
+  "privateAccessObserved": {
+    "localIsolatedCentralUrl": "http://127.0.0.1:5187/central (somente namespace privado de laboratório; sem publicação pública)",
+    "sseStreamEndpoint": "GET /__lab/central/stream (text/event-stream)",
+    "pauseEndpoint": "POST /__lab/pause",
+    "safeResumeEndpoint": "POST /__lab/resume (consulta prévia ao PostgreSQL antes de retomar)",
+    "previewLimitation": "O ambiente de prévia/laboratório não sustenta serviço contínuo 24h; em desconexão a Central exibe indisponibilidade e o último estado persistido no PostgreSQL."
+  },
+  "beforeAfterFindings": [
+    {
+      "achado": 1,
+      "titulo": "NE 00044 e NE 00045 (PDF DOC-008-V2 compartilhado) não são versões uma da outra",
+      "idsPreservados": [
+        "232caeaa-539d-44f3-8494-04c0833f559b",
+        "79d0ab92-069b-4cd1-8356-5cc877d0fa74"
+      ],
+      "antes": {
+        "ne00045_versao_atual": 2,
+        "ne00045_parent_document_id": "232caeaa-539d-44f3-8494-04c0833f559b"
+      },
+      "depois": {
+        "ne00045_versao_atual": 1,
+        "ne00045_parent_document_id": null,
+        "ne00044_mapa": {
+          "sourcePage": 1,
+          "totalPages": 2,
+          "correcoesEtapa12": "Achado 1: mapa pág 1/2 persistido; Achado 5: pasta completa",
+          "sharedMultiDocumentPdf": true
+        },
+        "ne00045_mapa": {
+          "sourcePage": 2,
+          "totalPages": 2,
+          "correcoesEtapa12": "Achado 1: v2/pai 232caeaa -> v1 independente (pág 2/2); Achado 5: pasta completa",
+          "sharedMultiDocumentPdf": true
+        }
+      },
+      "comportamentoFuturoCorrigido": "server/routes.ts só versiona quando company_id + nome_original + tipo_documento + numero_empenho + numero_processo + ano_processo + reg_numero coincidem."
+    },
+    {
+      "achado": 2,
+      "titulo": "OP 00018/2099 com número próprio, vínculo real a DOC-004, valor líquido e pasta de origem",
+      "idPreservado": "88a070bc-56ae-4bc1-aa95-adfa403cd23c",
+      "antes": {
+        "pasta_origem": null,
+        "etiqueta": null,
+        "uiListagem": "OP — Empenho 00042/2099"
+      },
+      "depois": {
+        "pasta_origem": "LOTE-ETAPA8/PASTA-E-OP",
+        "etiqueta": "op_numero:00018/2099|empenho_ref:00042/2099|parent_empenho_id:6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+        "valor_liquido": "1.079,82",
+        "conferido": {
+          "rg": "8417",
+          "opNumero": "00018/2099",
+          "processo": "000042/2099",
+          "empenhoRef": "00042/2099",
+          "sourcePages": [
+            1,
+            2
+          ],
+          "retencoesRef": "205,68",
+          "valorLiquido": "1.079,82",
+          "valorBrutoRef": "1.285,50",
+          "parentEmpenhoId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+          "correcoesEtapa12": "Achado 2: OP 00018/2099 + vínculo NE + pasta LOTE-ETAPA8/PASTA-E-OP; Achado 4: sugestão NF Entrada/bruto 1285,50 removida"
+        },
+        "uiListagemVerificada": "OP 00018/2099 — Empenho 00042/2099\nProc. 000042/2099\nRG 8417\nLíquido: R$ 1.079,82\n25/03/2099\n\nSERVICOS FICTICIOS BETA LTDA - ENSAIO SEM OPERACAO REAL — Pagamento ficticio referente ao empenho 00042/2099 de manutencao preventiva. Liquidacao integral ficticia com retencao de ISS e INSS e pagamento liquido.\n\nOrdem de Pagamento\nVínculo NE: 6ae3c34e-5fea-41f3-b336-ad698ddcd705\nRef. Bruto: R$ 1.285,50 · Retenções: R$ 205,68\nOrigem: LOTE-ETAPA8/PASTA-E-OP",
+        "doc004PaiInalterado": true
+      }
+    },
+    {
+      "achado": 3,
+      "titulo": "Extra literal 00015 distinto de processo 000015/2099 e RG 9102",
+      "idPreservado": "f554a626-229e-4ca1-bb23-537c6dab3a59",
+      "antes": {
+        "etiqueta": null,
+        "colunaNoDocUi": "000015 (mostrava o número do processo)"
+      },
+      "depois": {
+        "etiqueta": "doc_extra_literal:00015|natureza:despesa",
+        "numero_empenho": null,
+        "numero_processo": "000015",
+        "reg_numero": "9102",
+        "colunaNoDocUiVerificada": "00015"
+      }
+    },
+    {
+      "achado": 4,
+      "titulo": "Remoção e bloqueio de sugestões financeiras indevidas (NF Entrada - Fornecedor / Serviços / bruto 1285,50) em OP e Extra",
+      "antes": {
+        "op_lancamento_sugerido": {
+          "data": "25/03/2099",
+          "tipo": "despesa",
+          "valor": 1285.5,
+          "categoria": "Serviços",
+          "descricao": "NF Entrada - Fornecedor",
+          "historico": "Despesa ref. NF nº da OP: 00018/2099 - Fornecedor",
+          "centroCusto": "Administrativo"
+        },
+        "extra_lancamento_sugerido": {
+          "data": "26/03/2099",
+          "tipo": "despesa",
+          "valor": 64.28,
+          "categoria": "Serviços",
+          "descricao": "NF Entrada - Fornecedor",
+          "historico": "Despesa ref. NF nº Extraorcamentario: 00015/2099 - Fornecedor",
+          "centroCusto": "Administrativo"
+        }
+      },
+      "depois": {
+        "op_lancamento_sugerido": null,
+        "op_status_conferencia": "nao_aplicavel",
+        "extra_lancamento_sugerido": null,
+        "extra_status_conferencia": "nao_aplicavel",
+        "transactionsCount": 0
+      },
+      "comportamentoFuturoCorrigido": "server/routes.ts estendeu isHomologacaoSemInferenciaFinanceira para Empenho, Pagamento (OP) e extra_orcamentaria."
+    },
+    {
+      "achado": 5,
+      "titulo": "Rastreabilidade completa de pasta_origem nos documentos V2 e OP (DOC-003 e DOC-004 íntegros)",
+      "pastasFinais": [
+        {
+          "id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+          "tipo": "Empenho",
+          "pasta_origem": "LOTE-FICTICIO/PASTA-C"
+        },
+        {
+          "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+          "tipo": "Empenho",
+          "pasta_origem": "LOTE-FICTICIO-ETAPA7/PASTA-D"
+        },
+        {
+          "id": "70c2b0c6-a8d3-48b0-9a7c-dd54606bb315",
+          "tipo": "Empenho",
+          "pasta_origem": "LOTE-ETAPA10-V2/PASTA-G-MISTO-V2"
+        },
+        {
+          "id": "232caeaa-539d-44f3-8494-04c0833f559b",
+          "tipo": "Empenho",
+          "pasta_origem": "LOTE-ETAPA10-V2/PASTA-H-DOIS-EMPENHOS-V2"
+        },
+        {
+          "id": "79d0ab92-069b-4cd1-8356-5cc877d0fa74",
+          "tipo": "Empenho",
+          "pasta_origem": "LOTE-ETAPA10-V2/PASTA-H-DOIS-EMPENHOS-V2"
+        },
+        {
+          "id": "5142a378-3f11-4fd9-8aa0-0f981c75a4cf",
+          "tipo": "Empenho",
+          "pasta_origem": "LOTE-ETAPA10-V2/PASTA-I-ORGAO-BETA-V2"
+        },
+        {
+          "id": "f554a626-229e-4ca1-bb23-537c6dab3a59",
+          "tipo": "Repasse de Consignação",
+          "pasta_origem": "LOTE-ETAPA10-V2/PASTA-F-EXTRA-V2"
+        },
+        {
+          "id": "88a070bc-56ae-4bc1-aa95-adfa403cd23c",
+          "tipo": "Pagamento",
+          "pasta_origem": "LOTE-ETAPA8/PASTA-E-OP"
+        }
+      ],
+      "doc003Inalterado": true,
+      "doc004Inalterado": true
+    }
+  ],
+  "realtimeSseAndRestartProof": {
+    "sse1": {
+      "initialSnap": {
+        "sseText": "● Tempo real ativo (SSE) · Eventos SSE: 1",
+        "pauseState": "Fila: PAUSADA",
+        "overallStatus": "· Situação: Pausado — há pendências abertas (não concluído)",
+        "rows": 8,
+        "pendingRows": 2
+      },
+      "afterResumeSnap": {
+        "sseText": "● Tempo real ativo (SSE) · Eventos SSE: 2",
+        "pauseState": "Fila: ATIVA EM ENSAIO AUTORIZADO",
+        "overallStatus": "· Situação: Ativo em ensaio — há pendências abertas (não concluído)"
+      }
+    },
+    "sse2": {
+      "afterRestartSnap": {
+        "sseText": "● Tempo real ativo (SSE) · Eventos SSE: 4",
+        "pauseState": "Fila: PAUSADA",
+        "overallStatus": "· Situação: Pausado — há pendências abertas (não concluído)",
+        "rows": 8,
+        "pendingRows": 2
+      },
+      "opCardText": "OP 00018/2099 — Empenho 00042/2099\nProc. 000042/2099\nRG 8417\nLíquido: R$ 1.079,82\n25/03/2099\n\nSERVICOS FICTICIOS BETA LTDA - ENSAIO SEM OPERACAO REAL — Pagamento ficticio referente ao empenho 00042/2099 de manutencao preventiva. Liquidacao integral ficticia com retencao de ISS e INSS e pagamento liquido.\n\nOrdem de Pagamento\nVínculo NE: 6ae3c34e-5fea-41f3-b336-ad698ddcd705\nRef. Bruto: R$ 1.285,50 · Retenções: R$ 205,68\nOrigem: LOTE-ETAPA8/PASTA-E-OP",
+      "extraLiteralCell": "00015",
+      "extraRowText": "1\t\n00015\nRG 9102\n↓ Despesa\n\t2099\t000015/2099\t26/03/2099\t\nTESOURO FICTICIO MUNICIPAL - ENSAIO SEM OPERACAO REAL\n\t22.333.444/0001-81\tR$ 64,28\t1\t"
+    }
+  },
+  "barriersAndPilotReadiness": {
+    "doc003Unchanged": true,
+    "doc004Unchanged": true,
+    "simulatedReviewTest": {
+      "status": 200,
+      "canAuthorizeNativeSave": false,
+      "code": "ESCOPO_ORGAO_CORRETO_TESTE_SIMULADO_NAO_AUTORIZA_GRAVACAO_NATIVA"
+    },
+    "pausedSaveBlockedTest": {
+      "status": 423,
+      "code": "FILA_PAUSADA"
+    },
+    "centralFinalPaused": true,
+    "centralOverallStatus": "Pausado — há pendências abertas (não concluído)",
+    "centralTotals": {
+      "pdfsNoEscopo": 10,
+      "registrosSalvos": 8,
+      "anexosConfirmados": 8,
+      "arquivosArmazenados": 10,
+      "pendentes": 2,
+      "lancamentosFinanceiros": 0
+    },
+    "pilotReadiness": {
+      "mode": "MODO_SUPERVISIONADO_CHATGPT_MCP",
+      "pilotRealReady": false,
+      "productionApproved": false,
+      "previewLimitation": "Ambiente de prévia/laboratório não sustenta serviço contínuo 24h; em desconexão exibe indisponibilidade e o último estado persistido no PostgreSQL.",
+      "checkedSecretsPresent": {
+        "CLERK_PUBLISHABLE_KEY": true,
+        "CLERK_SECRET_KEY": true,
+        "SESSION_SECRET": true,
+        "OPENAI_API_KEY": false,
+        "GOOGLE_DRIVE_CREDENTIALS": false,
+        "REAL_OBJECT_STORAGE": false
+      },
+      "matrix": [
+        {
+          "item": "Indexação via UI WCA + PostgreSQL + visualizador PdfPreviewPanel + correções auditadas",
+          "status": "IMPLEMENTADO_E_TESTADO",
+          "detail": "8 documentos fictícios preservados (7 ALFA + 1 BETA), 0 transações, 0 duplicatas, versionamento por identidade e sem inferência financeira indevida."
+        },
+        {
+          "item": "Acompanhamento em tempo real via SSE + pausa/retomada segura com consulta prévia",
+          "status": "IMPLEMENTADO_E_TESTADO",
+          "detail": "Stream /__lab/central/stream com eventos reais persistidos, reconexão automática após reinício e estado nunca marcado como concluído com pendências abertas."
+        },
+        {
+          "item": "Barreira de revisão real de uso único + modo supervisionado ChatGPT MCP",
+          "status": "IMPLEMENTADO_E_TESTADO",
+          "detail": "Rejeita revisão simulada, órgão/documento divergente e reuso (HTTP 409)."
+        },
+        {
+          "item": "Autenticação real (Clerk/RBAC por órgão) no GED do piloto",
+          "status": "AINDA_DESATIVADO",
+          "detail": "Chaves Clerk existem no workspace, mas o laboratório usa sessão sintética e contexto de órgão simulado; falta ligar middleware Clerk + tabela de permissões por órgão."
+        },
+        {
+          "item": "Armazenamento privado durável real (App Storage / GCS / B2)",
+          "status": "AINDA_DESATIVADO",
+          "detail": "Adaptador local em disco simulado; provedor real desativado para evitar custo/gravação externa sem autorização."
+        },
+        {
+          "item": "Entrada controlada real (Google Drive ou upload privado do órgão) e revisão automática por API paga",
+          "status": "AINDA_DESATIVADO",
+          "detail": "Google Drive real e API paga externa desativados; revisão real opera em modo supervisionado nesta conversa."
+        }
+      ],
+      "nextUserActionsForFirstRealLot": [
+        "Definir qual órgão real, pasta/lote pequeno inicial e se o piloto usará upload privado controlado ou conector Google Drive autorizado.",
+        "Autorizar ativação de autenticação real (Clerk + permissão explícita por órgão) e armazenamento privado durável (App Storage / bucket privado).",
+        "Decidir entre manter revisão real em modo supervisionado (ChatGPT nesta conversa, sem custo de API) ou autorizar chave/custo de API dedicada."
+      ]
+    }
+  },
+  "ended": {
+    "postgresStopped": true,
+    "serverStopped": true,
+    "browserStopped": true,
+    "queuePaused": true,
+    "productionApproved": false
+  }
+}

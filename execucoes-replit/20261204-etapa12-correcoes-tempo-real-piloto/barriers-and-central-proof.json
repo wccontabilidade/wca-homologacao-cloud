@@ -1,0 +1,74 @@
+{
+  "doc003Unchanged": true,
+  "doc004Unchanged": true,
+  "simulatedReviewTest": {
+    "status": 200,
+    "canAuthorizeNativeSave": false,
+    "code": "ESCOPO_ORGAO_CORRETO_TESTE_SIMULADO_NAO_AUTORIZA_GRAVACAO_NATIVA"
+  },
+  "pausedSaveBlockedTest": {
+    "status": 423,
+    "code": "FILA_PAUSADA"
+  },
+  "centralFinalPaused": true,
+  "centralOverallStatus": "Pausado \u2014 h\u00e1 pend\u00eancias abertas (n\u00e3o conclu\u00eddo)",
+  "centralTotals": {
+    "pdfsNoEscopo": 10,
+    "registrosSalvos": 8,
+    "anexosConfirmados": 8,
+    "arquivosArmazenados": 10,
+    "pendentes": 2,
+    "lancamentosFinanceiros": 0
+  },
+  "pilotReadiness": {
+    "mode": "MODO_SUPERVISIONADO_CHATGPT_MCP",
+    "pilotRealReady": false,
+    "productionApproved": false,
+    "previewLimitation": "Ambiente de pr\u00e9via/laborat\u00f3rio n\u00e3o sustenta servi\u00e7o cont\u00ednuo 24h; em desconex\u00e3o exibe indisponibilidade e o \u00faltimo estado persistido no PostgreSQL.",
+    "checkedSecretsPresent": {
+      "CLERK_PUBLISHABLE_KEY": true,
+      "CLERK_SECRET_KEY": true,
+      "SESSION_SECRET": true,
+      "OPENAI_API_KEY": false,
+      "GOOGLE_DRIVE_CREDENTIALS": false,
+      "REAL_OBJECT_STORAGE": false
+    },
+    "matrix": [
+      {
+        "item": "Indexa\u00e7\u00e3o via UI WCA + PostgreSQL + visualizador PdfPreviewPanel + corre\u00e7\u00f5es auditadas",
+        "status": "IMPLEMENTADO_E_TESTADO",
+        "detail": "8 documentos fict\u00edcios preservados (7 ALFA + 1 BETA), 0 transa\u00e7\u00f5es, 0 duplicatas, versionamento por identidade e sem infer\u00eancia financeira indevida."
+      },
+      {
+        "item": "Acompanhamento em tempo real via SSE + pausa/retomada segura com consulta pr\u00e9via",
+        "status": "IMPLEMENTADO_E_TESTADO",
+        "detail": "Stream /__lab/central/stream com eventos reais persistidos, reconex\u00e3o autom\u00e1tica ap\u00f3s rein\u00edcio e estado nunca marcado como conclu\u00eddo com pend\u00eancias abertas."
+      },
+      {
+        "item": "Barreira de revis\u00e3o real de uso \u00fanico + modo supervisionado ChatGPT MCP",
+        "status": "IMPLEMENTADO_E_TESTADO",
+        "detail": "Rejeita revis\u00e3o simulada, \u00f3rg\u00e3o/documento divergente e reuso (HTTP 409)."
+      },
+      {
+        "item": "Autentica\u00e7\u00e3o real (Clerk/RBAC por \u00f3rg\u00e3o) no GED do piloto",
+        "status": "AINDA_DESATIVADO",
+        "detail": "Chaves Clerk existem no workspace, mas o laborat\u00f3rio usa sess\u00e3o sint\u00e9tica e contexto de \u00f3rg\u00e3o simulado; falta ligar middleware Clerk + tabela de permiss\u00f5es por \u00f3rg\u00e3o."
+      },
+      {
+        "item": "Armazenamento privado dur\u00e1vel real (App Storage / GCS / B2)",
+        "status": "AINDA_DESATIVADO",
+        "detail": "Adaptador local em disco simulado; provedor real desativado para evitar custo/grava\u00e7\u00e3o externa sem autoriza\u00e7\u00e3o."
+      },
+      {
+        "item": "Entrada controlada real (Google Drive ou upload privado do \u00f3rg\u00e3o) e revis\u00e3o autom\u00e1tica por API paga",
+        "status": "AINDA_DESATIVADO",
+        "detail": "Google Drive real e API paga externa desativados; revis\u00e3o real opera em modo supervisionado nesta conversa."
+      }
+    ],
+    "nextUserActionsForFirstRealLot": [
+      "Definir qual \u00f3rg\u00e3o real, pasta/lote pequeno inicial e se o piloto usar\u00e1 upload privado controlado ou conector Google Drive autorizado.",
+      "Autorizar ativa\u00e7\u00e3o de autentica\u00e7\u00e3o real (Clerk + permiss\u00e3o expl\u00edcita por \u00f3rg\u00e3o) e armazenamento privado dur\u00e1vel (App Storage / bucket privado).",
+      "Decidir entre manter revis\u00e3o real em modo supervisionado (ChatGPT nesta conversa, sem custo de API) ou autorizar chave/custo de API dedicada."
+    ]
+  }
+}

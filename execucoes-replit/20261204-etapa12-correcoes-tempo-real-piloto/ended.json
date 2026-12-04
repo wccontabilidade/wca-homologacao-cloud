@@ -1,0 +1,7 @@
+{
+  "postgresStopped": true,
+  "serverStopped": true,
+  "browserStopped": true,
+  "queuePaused": true,
+  "productionApproved": false
+}

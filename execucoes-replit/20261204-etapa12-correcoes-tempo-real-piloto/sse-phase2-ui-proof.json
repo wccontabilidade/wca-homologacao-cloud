@@ -1,0 +1,12 @@
+{
+  "afterRestartSnap": {
+    "sseText": "● Tempo real ativo (SSE) · Eventos SSE: 4",
+    "pauseState": "Fila: PAUSADA",
+    "overallStatus": "· Situação: Pausado — há pendências abertas (não concluído)",
+    "rows": 8,
+    "pendingRows": 2
+  },
+  "opCardText": "OP 00018/2099 — Empenho 00042/2099\nProc. 000042/2099\nRG 8417\nLíquido: R$ 1.079,82\n25/03/2099\n\nSERVICOS FICTICIOS BETA LTDA - ENSAIO SEM OPERACAO REAL — Pagamento ficticio referente ao empenho 00042/2099 de manutencao preventiva. Liquidacao integral ficticia com retencao de ISS e INSS e pagamento liquido.\n\nOrdem de Pagamento\nVínculo NE: 6ae3c34e-5fea-41f3-b336-ad698ddcd705\nRef. Bruto: R$ 1.285,50 · Retenções: R$ 205,68\nOrigem: LOTE-ETAPA8/PASTA-E-OP",
+  "extraLiteralCell": "00015",
+  "extraRowText": "1\t\n00015\nRG 9102\n↓ Despesa\n\t2099\t000015/2099\t26/03/2099\t\nTESOURO FICTICIO MUNICIPAL - ENSAIO SEM OPERACAO REAL\n\t22.333.444/0001-81\tR$ 64,28\t1\t"
+}
