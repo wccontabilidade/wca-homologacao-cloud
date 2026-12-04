@@ -1,0 +1,63 @@
+{
+  "document": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+  "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+  "pdfBytes": 3095,
+  "pages": 2,
+  "extractorRoute": "/api/documents/extract-empenho",
+  "externalAiUsed": false,
+  "rawExtractorResponse": {
+    "numeroEmpenho": "00042",
+    "anoEmpenho": "2099",
+    "processo": "000042/2099",
+    "dataEmissao": "2099-03-18",
+    "credor": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL",
+    "cnpjCpf": "11.222.333/0001-81",
+    "tipoCnpj": "cnpj",
+    "valor": null,
+    "descricao": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao do historico na pagina 2. CNPJ sintetico matematicamente valido; nenhum cadastro consultado. Nao se afirma inexistencia ou disponibilidade do CNPJ na Receita. HOMOLOGACAO / DADOS FICTICIOS / SEM VALIDADE DOC-FICTICIO-004 — ETAPA 7 — LOTE-FICTICIO-ETAPA7/PASTA-D Pagina 2 de 2 — insumo sintetico inedito, sem operacao real CONTINUACAO DO HISTORICO Orgao: ORGAO FICTICIO ALFA — Exercicio: 2099 Empenho liter",
+    "regNumero": null,
+    "regIlegivel": true,
+    "isOrdemCompra": false,
+    "empenhoEstruturadoEncontrado": true,
+    "totalPaginas": 2,
+    "empenhosDetectados": 1
+  },
+  "formAfterRealExtraction": [
+    {
+      "id": "extract-numero",
+      "value": "00042"
+    },
+    {
+      "id": "extract-ano",
+      "value": "2099"
+    },
+    {
+      "id": "extract-rg-empenho",
+      "value": ""
+    },
+    {
+      "id": "extract-processo",
+      "value": "000042/2099"
+    },
+    {
+      "id": "extract-data",
+      "value": "2099-03-18"
+    },
+    {
+      "id": "extract-credor",
+      "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+    },
+    {
+      "id": "extract-cnpj",
+      "value": "11.222.333/0001-81"
+    },
+    {
+      "id": "extract-valor",
+      "value": ""
+    },
+    {
+      "id": "extract-descricao",
+      "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao do historico na pagina 2. CNPJ sintetico matematicamente valido; nenhum cadastro consultado. Nao se afirma inexistencia ou disponibilidade do CNPJ na Receita. HOMOLOGACAO / DADOS FICTICIOS / SEM VALIDADE DOC-FICTICIO-004 — ETAPA 7 — LOTE-FICTICIO-ETAPA7/PASTA-D Pagina 2 de 2 — insumo sintetico inedito, sem operacao real CONTINUACAO DO HISTORICO Orgao: ORGAO FICTICIO ALFA — Exercicio: 2099 Empenho liter"
+    }
+  ]
+}

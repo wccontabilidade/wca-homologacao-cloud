@@ -1,0 +1,83 @@
+{
+  "version": "etapa7-fase1-aguardando-revisao-real-chatgpt",
+  "status": "AGUARDANDO REVISÃO REAL DO CHATGPT — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCheckpoint": "f18ebf3ec3b3b63e33f05f0d316ff3c4ca136b5d",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-conferencia-empenho-rg-distintos.png",
+      "bytes": 138663,
+      "sha256": "b0c4bf8007901720d4bf4ef58f14cbb75bf2cee269b3b5a8a62c686bb6b99a2d"
+    },
+    {
+      "path": "02-historico-lotes-pular-detalhado.png",
+      "bytes": 171720,
+      "sha256": "57ad10ad4c4f327ab048b23bff5a0fd3af38462dfd30e4e1bcdb70bd2ad21eb1"
+    },
+    {
+      "path": "03-detalhe-doc003-sha256-completo.png",
+      "bytes": 254364,
+      "sha256": "871a12fec61c204d934462086588fa0351eb7d965744121319502b6e32204c4c"
+    },
+    {
+      "path": "04-doc004-viewer-pagina-1.png",
+      "bytes": 76702,
+      "sha256": "dce2bfffc9a10815f26633ed7b9e82ac6acdb8a60ac35d8b2a20f935787703d0"
+    },
+    {
+      "path": "05-doc004-viewer-pagina-2.png",
+      "bytes": 72141,
+      "sha256": "fb4b217dd2b4cc1f2f6ed704c8a5638eb3c4b9cd325790aa9625e1d18288db90"
+    },
+    {
+      "path": "06-doc004-formulario-antes-correcao.png",
+      "bytes": 229333,
+      "sha256": "e85886daca4ae2e59ee5ea0ec523d8eed6efc66d3c05f358c7e58a2e0efe5a85"
+    },
+    {
+      "path": "07-central-aguardando-revisao-chatgpt.png",
+      "bytes": 210522,
+      "sha256": "38c7397dcde460e1ff5cf78d110dee5fa9051b266787b85f72e03fc6332720f8"
+    },
+    {
+      "path": "conferencia-empenho-rg-check.json",
+      "bytes": 260,
+      "sha256": "d214f7942f84b0e6f10344c00b7072f15428e2099141238a393c8cff377724c8"
+    },
+    {
+      "path": "historico-lotes-skip-detail-check.json",
+      "bytes": 1235,
+      "sha256": "5f3be087adecc6176ed339e7c728f0f969d5d8fca8532a954094f728752afccd"
+    },
+    {
+      "path": "detail-sha256-full-check.json",
+      "bytes": 205,
+      "sha256": "4166816ae85bbb26100fa4fd84b43cb9e2aecbb09cd67aadf2a9e7484b812461"
+    },
+    {
+      "path": "extraction-real-wca.json",
+      "bytes": 2455,
+      "sha256": "5e08b8d2ac651ff5c3d3b9d2c66b78c4402b1e7c65a8552be1ff529a27688b4c"
+    },
+    {
+      "path": "controlled-divergences.json",
+      "bytes": 2769,
+      "sha256": "a089516fcc89b2116b936b8b42c84805ebd1069c18d4a83d5ee9926f38aab268"
+    },
+    {
+      "path": "save-without-review-blocked.json",
+      "bytes": 353,
+      "sha256": "cc3322dfd9ab6f0a6a12ba1775bb505475afbe10505673e7f0fe772b72022549"
+    },
+    {
+      "path": "fase1-invariants.json",
+      "bytes": 314,
+      "sha256": "2aefeeddfa309a619e3079024936b75a159ebb3fcc6a8b308d5b0fd747377c9d"
+    },
+    {
+      "path": "relatorio-etapa7-fase1.json",
+      "bytes": 13216,
+      "sha256": "995ead8bbebffda4747d20cecbce0dcef58edabd3d8834ce69f8ddfeafa8b235"
+    }
+  ]
+}

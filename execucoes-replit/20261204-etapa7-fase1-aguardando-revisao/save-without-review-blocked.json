@@ -1,0 +1,10 @@
+{
+  "attemptedEndpoint": "POST /api/documents",
+  "document": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+  "httpStatus": 412,
+  "response": {
+    "code": "REVISAO_CHATGPT_OBRIGATORIA",
+    "message": "Salvamento bloqueado: é obrigatória a segunda leitura independente e autorização explícita do ChatGPT antes de salvar."
+  },
+  "savedToDatabase": false
+}

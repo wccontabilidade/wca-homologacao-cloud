@@ -1,0 +1,17 @@
+{
+  "empenho": "00009",
+  "rg": "7003",
+  "dataDoc": "12/01/2099",
+  "headers": [
+    "#",
+    "Data de Entrada (Upload)",
+    "Arquivo",
+    "Pasta",
+    "Tipo",
+    "Nº Empenho",
+    "RG",
+    "Credor",
+    "Data do Documento (Emissão)",
+    "Origem"
+  ]
+}

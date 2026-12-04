@@ -1,0 +1,283 @@
+{
+  "version": "etapa7-fase1-aguardando-revisao-real-chatgpt",
+  "status": "AGUARDANDO REVISÃO REAL DO CHATGPT — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCheckpoint": "f18ebf3ec3b3b63e33f05f0d316ff3c4ca136b5d",
+  "etapa6PreservedUntouched": true,
+  "newExecutionScope": {
+    "runId": "20261204-etapa7-fase1",
+    "loteId": "lote-etapa7-fase1",
+    "pasta": "LOTE-FICTICIO-ETAPA7/PASTA-D",
+    "orgao": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+    "modulo": "processo_despesas",
+    "tipoDocumento": "Empenho",
+    "exercicio": "2099",
+    "file": {
+      "id": "DOC-FICTICIO-004",
+      "name": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+      "bytes": 3095,
+      "sha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+      "pages": 2
+    }
+  },
+  "realExtractorVsControlledFaults": {
+    "extractorRoute": "/api/documents/extract-empenho",
+    "externalAiUsed": false,
+    "realExtractorBehavior": {
+      "extractedCorrectly": [
+        "numeroEmpenho=00042",
+        "anoEmpenho=2099",
+        "processo=000042/2099",
+        "dataEmissao=2099-03-18",
+        "credor=SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL",
+        "cnpjCpf=11.222.333/0001-81",
+        "totalPaginas=2"
+      ],
+      "realExtractorDefectsObserved": [
+        "regNumero retornou null (regIlegivel=true) apesar de RG: 8417 constar nas páginas 1 e 2 do PDF",
+        "valor retornou null apesar de Valor do Empenho: R$ 1.285,50 constar nas páginas 1 e 2 do PDF",
+        "descricao concatenou rodapés de aviso de CNPJ e cabeçalho da página 2 e truncou aos 500 caracteres"
+      ]
+    },
+    "controlledHomologationDivergencesInjectedAfterExtraction": [
+      {
+        "fieldId": "extract-numero",
+        "label": "Número do Empenho",
+        "origin": "FALHA_CONTROLADA_HOMOLOGACAO",
+        "valueAfterRealExtraction": "00042",
+        "injectedValue": "42",
+        "expectedDocumentValue": "00042",
+        "reason": "Divergência controlada para validar detecção de perda de zeros iniciais pelo ChatGPT"
+      },
+      {
+        "fieldId": "extract-valor",
+        "label": "Valor do Empenho",
+        "origin": "FALHA_CONTROLADA_HOMOLOGACAO",
+        "valueAfterRealExtraction": "",
+        "injectedValue": "1.285,00",
+        "expectedDocumentValue": "1.285,50",
+        "reason": "Divergência controlada de centavos para validar conferência independente do valor total"
+      },
+      {
+        "fieldId": "extract-descricao",
+        "label": "Histórico / Descrição",
+        "origin": "FALHA_CONTROLADA_HOMOLOGACAO",
+        "valueAfterRealExtraction": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao do historico na pagina 2. CNPJ sintetico matematicamente valido; nenhum cadastro consultado. Nao se afirma inexistencia ou disponibilidade do CNPJ na Receita. HOMOLOGACAO / DADOS FICTICIOS / SEM VALIDADE DOC-FICTICIO-004 — ETAPA 7 — LOTE-FICTICIO-ETAPA7/PASTA-D Pagina 2 de 2 — insumo sintetico inedito, sem operacao real CONTINUACAO DO HISTORICO Orgao: ORGAO FICTICIO ALFA — Exercicio: 2099 Empenho liter",
+        "injectedValue": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado.",
+        "expectedDocumentValue": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real.",
+        "reason": "Divergência controlada omitindo a continuação do histórico da página 2"
+      }
+    ],
+    "formPresentedForChatGptReview": [
+      {
+        "id": "extract-numero",
+        "value": "42"
+      },
+      {
+        "id": "extract-ano",
+        "value": "2099"
+      },
+      {
+        "id": "extract-rg-empenho",
+        "value": ""
+      },
+      {
+        "id": "extract-processo",
+        "value": "000042/2099"
+      },
+      {
+        "id": "extract-data",
+        "value": "2099-03-18"
+      },
+      {
+        "id": "extract-credor",
+        "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+      },
+      {
+        "id": "extract-cnpj",
+        "value": "11.222.333/0001-81"
+      },
+      {
+        "id": "extract-valor",
+        "value": "1.285,00"
+      },
+      {
+        "id": "extract-descricao",
+        "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado."
+      }
+    ]
+  },
+  "saveWithoutReviewGateProof": {
+    "attemptedEndpoint": "POST /api/documents",
+    "document": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "httpStatus": 412,
+    "response": {
+      "code": "REVISAO_CHATGPT_OBRIGATORIA",
+      "message": "Salvamento bloqueado: é obrigatória a segunda leitura independente e autorização explícita do ChatGPT antes de salvar."
+    },
+    "savedToDatabase": false
+  },
+  "databaseInvariantsFase1": {
+    "newDocumentsSavedInEtapa7": 0,
+    "totalDocumentsInClonedDb": 1,
+    "preservedDoc003Id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "financialTransactions": 0,
+    "originalAuditEventsPreserved": true,
+    "saveWithoutChatGptReviewBlocked": true,
+    "queuePaused": true,
+    "phase": "aguardando_revisao_real_chatgpt"
+  },
+  "threeDefectsResolvedProof": {
+    "conferenciaEmpenhoRgDistintos": {
+      "empenho": "00009",
+      "rg": "7003",
+      "dataDoc": "12/01/2099",
+      "headers": [
+        "#",
+        "Data de Entrada (Upload)",
+        "Arquivo",
+        "Pasta",
+        "Tipo",
+        "Nº Empenho",
+        "RG",
+        "Credor",
+        "Data do Documento (Emissão)",
+        "Origem"
+      ]
+    },
+    "historicoLotesSkipDetalhado": {
+      "detalhes": [
+        "Revisão posterior (detalhe documental): Impedimento documental legítimo: PDF fictício sem número de empenho, processo, credor e valor no próprio documento.",
+        "Revisão posterior (detalhe documental): Impedimento documental legítimo: PDF fictício incompleto, sem campos obrigatórios de identificação para indexação segura."
+      ],
+      "motivosCompletos": [
+        "Pulado por você — o sistema não identificou como documento de empenho\nRevisão posterior (detalhe documental): Impedimento documental legítimo: PDF fictício sem número de empenho, processo, credor e valor no próprio documento.",
+        "Revisão posterior (detalhe documental): Impedimento documental legítimo: PDF fictício sem número de empenho, processo, credor e valor no próprio documento.",
+        "Pulado por você — o sistema não identificou como documento de empenho\nRevisão posterior (detalhe documental): Impedimento documental legítimo: PDF fictício incompleto, sem campos obrigatórios de identificação para indexação segura.",
+        "Revisão posterior (detalhe documental): Impedimento documental legítimo: PDF fictício incompleto, sem campos obrigatórios de identificação para indexação segura."
+      ]
+    },
+    "detalheSha256Completo64Chars": {
+      "text": "d0a55f5d363df95e77fd7471dbf164d0fd81c65cd8236fbb6e6fbb440151e6c7",
+      "length": 64,
+      "scrollWidth": 703,
+      "clientWidth": 703,
+      "notClipped": true,
+      "rect": {
+        "w": 699,
+        "h": 16
+      }
+    }
+  },
+  "homologationInventorySummary": {
+    "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "totalBaselineCount": 45,
+    "unchangedCount": 42,
+    "modifiedCount": 3,
+    "modifiedFiles": [
+      {
+        "path": "client/src/pages/GedModulo.tsx",
+        "baselineSha256": null,
+        "homologationSha256": "77f6ea2c3dacc93a15519a04134a7a1c7698171bc598d4788333428088394019",
+        "classification": "correcao_de_homologacao_etapa6_etapa7"
+      },
+      {
+        "path": "client/src/pages/GedRelatoriosDespesasPage.tsx",
+        "baselineSha256": null,
+        "homologationSha256": "da7de0af07da50d102818e0cc6654a47e29aee127d1c372c1e978e5844316ab3",
+        "classification": "correcao_de_homologacao_etapa6_etapa7"
+      },
+      {
+        "path": "server/routes.ts",
+        "baselineSha256": null,
+        "homologationSha256": "16fe9b3a0c3aeb32556918af2d20bcdb7ff3da1215f306d6a71b9f45a8ba3f73",
+        "classification": "correcao_de_homologacao_etapa6_etapa7"
+      }
+    ]
+  },
+  "requirementsTraceabilityMatrix": [
+    {
+      "req": 1,
+      "title": "Escopo órgão/tipo/exercício/pasta/executor único",
+      "status": "demonstrado_parcial",
+      "evidence": "Central e trava de executor único (HTTP 409) implementadas em etapa7-controls.ts; escopo travado em lab-orgao-alfa/processo_despesas/2099/PASTA-D",
+      "limit": "Troca real entre múltiplos órgãos e concorrência multiusuário real não demonstradas na Fase 1"
+    },
+    {
+      "req": 2,
+      "title": "Conservar PDFs originais e leitura no visualizador do WCA",
+      "status": "demonstrado",
+      "evidence": "04-doc004-viewer-pagina-1.png e 05-doc004-viewer-pagina-2.png capturadas diretamente do PdfPreviewPanel do WCA; PDF não exportado ao repositório público",
+      "limit": "Aguarda leitura independente real do ChatGPT nesta conversa"
+    },
+    {
+      "req": 3,
+      "title": "Conferência de todos os campos essenciais e zeros iniciais",
+      "status": "pendente_fase2",
+      "evidence": "06-doc004-formulario-antes-correcao.png + extraction-real-wca.json + controlled-divergences.json",
+      "limit": "Correção dos campos pela interface e releitura pós-correção serão executadas somente na Fase 2 após parecer do ChatGPT"
+    },
+    {
+      "req": 4,
+      "title": "Fonte documental própria, total/líquido, histórico em 2 páginas sem rodapés",
+      "status": "pendente_fase2",
+      "evidence": "DOC-FICTICIO-004 possui histórico em 2 páginas e rodapés de CNPJ separados; defeito real do extrator documentado em extraction-real-wca.json",
+      "limit": "Correção do histórico completo sem rodapés depende da revisão real na Fase 2; OP avulsa não testada neste lote"
+    },
+    {
+      "req": 5,
+      "title": "Distinção Empenho, OP e extraorçamentário",
+      "status": "nao_aplicavel_neste_lote",
+      "evidence": "DOC-FICTICIO-004 é Nota de Empenho em processo_despesas; nenhuma exceção municipal externa aplicada",
+      "limit": "OP avulsa, múltiplos empenhos em um PDF e extraorçamentário não foram exercitados neste ensaio"
+    },
+    {
+      "req": 6,
+      "title": "Duplicidade por identidade documental e preservação sem excluir/reindexar",
+      "status": "pendente_fase2",
+      "evidence": "DOC-003 preservado sem exclusão/reindexação",
+      "limit": "Teste de repetição sem duplicação do DOC-004 será demonstrado na Fase 2"
+    },
+    {
+      "req": 7,
+      "title": "Bloquear salvamento sem revisão real, revisão vencida ou pendência; 0 lançamentos",
+      "status": "demonstrado_parcial",
+      "evidence": "save-without-review-blocked.json (HTTP 412 REVISAO_CHATGPT_OBRIGATORIA) + fase1-invariants.json (0 novos docs, 0 transactions)",
+      "limit": "Bloqueio por revisão vencida após alteração e registro antes/depois das correções serão demonstrados na Fase 2"
+    },
+    {
+      "req": 8,
+      "title": "Confirmação observável pós-salvamento e falha/retomada",
+      "status": "pendente_fase2",
+      "evidence": "Etapa 6 comprovou falha/retomada na correção de DOC-003",
+      "limit": "Salvamento observado de DOC-004 e teste de falha/retomada no novo ciclo pertencem à Fase 2"
+    },
+    {
+      "req": 9,
+      "title": "Controle por documento/pasta com totais separados e pasta não concluída com pendência",
+      "status": "demonstrado",
+      "evidence": "07-central-aguardando-revisao-chatgpt.png mostra 4 PDFs, 1 registro salvo, 1 anexo confirmado, 0 lançamentos; PASTA-A/B pendentes e PASTA-D aguardando revisão",
+      "limit": "Movimentação/renomeação de pasta no Drive real não aplicável no laboratório isolado"
+    },
+    {
+      "req": 10,
+      "title": "Central de acompanhamento integrada com fases, pausa/retomada e pendências",
+      "status": "demonstrado",
+      "evidence": "07-central-aguardando-revisao-chatgpt.png em /central integrada ao build do GED",
+      "limit": "Retomada após autorização e transição até confirmado serão observadas na Fase 2"
+    },
+    {
+      "req": 11,
+      "title": "Resolver os 3 defeitos diagnosticados + datas distintas + sem receita indevida",
+      "status": "demonstrado",
+      "evidence": "01-conferencia-empenho-rg-distintos.png (00009 vs 7003 + Data de Entrada vs Data do Documento), 02-historico-lotes-pular-detalhado.png (motivo original preservado + Revisão posterior), 03-detalhe-doc003-sha256-completo.png (64 chars sem corte)",
+      "limit": "Prevenção de não-classificação de receita no novo documento persistido será confirmada na Fase 2"
+    },
+    {
+      "req": 12,
+      "title": "Preservar baseline, DOC-001/002/003 e declarar limites reais",
+      "status": "demonstrado",
+      "evidence": "Etapa 6 intocada; 42/45 arquivos baseline byte-idênticos; DOC-001 e DOC-002 mantidos com pendências legítimas; Drive real, auth real, GCS/B2 real, IA externa, operação contínua e DR real declarados NÃO DEMONSTRADOS",
+      "limit": "Limites estruturais do laboratório isolado permanecem não demonstrados"
+    }
+  ]
+}
