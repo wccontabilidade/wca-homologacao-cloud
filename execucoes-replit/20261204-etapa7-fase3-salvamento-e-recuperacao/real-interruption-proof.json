@@ -1,0 +1,20 @@
+{
+  "type": "REAL_POST_COMMIT_PRE_CONFIRMATION_INTERRUPTION",
+  "notAStatusSimulation": true,
+  "interruptedWorkerPid": 9716,
+  "documentIdCommittedBeforeInterruption": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+  "commitObservedAt": "2026-12-04T18:39:21.634Z",
+  "cause": "O supervisor interrompeu o trabalhador logo ap\u00f3s o commit HTTP 201 no PostgreSQL e antes da confirma\u00e7\u00e3o na Central (falha real em consulta auxiliar ORDER BY created_at + encerramento do processo no bloco finally), preservando a Central em resultado_incerto.",
+  "centralStateObservedOnRecoveryStart": "resultado_incerto",
+  "sqlObservedOnRecoveryStart": {
+    "documentsCount": 2,
+    "documentIds": [
+      "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+    ],
+    "transactionsCount": 0,
+    "loteSalvarEvents": 2,
+    "lotePularEvents": 2
+  },
+  "noRepeatSavePerformed": true
+}

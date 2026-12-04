@@ -1,0 +1,20 @@
+{
+  "totalDocumentsInDb": 2,
+  "documentIds": [
+    "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+  ],
+  "newDocumentsSavedInEtapa7": 1,
+  "newDoc004Id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+  "nativeSaveEventsTotal": 2,
+  "nativeSkipEventsPreserved": 2,
+  "confirmedAttachmentsTotal": 2,
+  "financialTransactions": 0,
+  "newAuthorizationConsumed": true,
+  "previousReviewStillInvalidatedInHistory": true,
+  "realPostCommitInterruptionOccurred": true,
+  "recoveredByQueryWithoutRepeatSave": true,
+  "replayBlockedWithoutDuplication": true,
+  "queuePaused": true,
+  "productionApproved": false
+}

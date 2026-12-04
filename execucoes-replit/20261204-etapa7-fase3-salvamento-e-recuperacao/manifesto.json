@@ -1,0 +1,93 @@
+{
+  "version": "etapa7-fase3-salvamento-unico-e-recuperacao",
+  "status": "ETAPA 7 FASE 3 CONCLUÍDA — DOC-FICTICIO-004 SALVO E CONFIRMADO — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "5bd5c11318fa6de01fe64530a119588ef01d5339",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-antes-do-clique-confirmar-salvar.png",
+      "bytes": 232606,
+      "sha256": "744e9eb00efddd2a47611b0eb966e16fe931e6609004e6f552863490453bafa5"
+    },
+    {
+      "path": "02-central-estado-incerto-pos-interrupcao.png",
+      "bytes": 219927,
+      "sha256": "cbac8af1f58fa4661980a00e2e70837133ca19d1afc207ad01f98b07085ee22a"
+    },
+    {
+      "path": "03-acervo-doc004-confirmado.png",
+      "bytes": 128593,
+      "sha256": "ed2d050ba84a08ef15dda3a9c8293e8971f24edf5a3af5b1cf64de1ad4ba6b41"
+    },
+    {
+      "path": "04-detalhe-doc004-persistido.png",
+      "bytes": 258172,
+      "sha256": "f77f6a9459ec54d2cff47480d44b79a0c59433bd78e131a1e11e8da3af612eb4"
+    },
+    {
+      "path": "05-conferencia-indexacao-doc003-doc004.png",
+      "bytes": 150358,
+      "sha256": "e056060851506b49a7dc552eb9e8bcbc712b7093adc9df774f54df2d550cf376"
+    },
+    {
+      "path": "06-historico-lotes-final.png",
+      "bytes": 202970,
+      "sha256": "e3a3594e114b49fed652a86f74b326eaeea59df5699a74beaf9d244567223989"
+    },
+    {
+      "path": "07-viewer-nativo-anexo-recuperado-2pags.png",
+      "bytes": 120247,
+      "sha256": "bb0930121cf89839ebff1508956f663c9841e6874f50596d13a5532b7117f129"
+    },
+    {
+      "path": "08-central-salvo-e-confirmado-pausada.png",
+      "bytes": 233193,
+      "sha256": "556263a14b69309f905f0b197b0884d2fd892e037e20fce86822fba7f2ae7ef3"
+    },
+    {
+      "path": "pre-click-fields.json",
+      "bytes": 914,
+      "sha256": "5d25c5b6c4719dd1704e4d90c2e124ebd9b007d7df94386840f50e786d8a5413"
+    },
+    {
+      "path": "real-interruption-proof.json",
+      "bytes": 904,
+      "sha256": "fbef9f27cbfd83f60482ee87cddca7a0cc156ce9b2682baf5835da663dae06f5"
+    },
+    {
+      "path": "reconciliation-proof.json",
+      "bytes": 4144,
+      "sha256": "72ce379ef055ddfa18fcd38e27d829fddd39ecec11c495fbfaca652a248cc1ad"
+    },
+    {
+      "path": "replay-blocked-proof.json",
+      "bytes": 320,
+      "sha256": "5d1375b312c364cc0bda548f07ad7e6165288d360376dc280eb288d34eb45467"
+    },
+    {
+      "path": "consumed-authorization-receipt.json",
+      "bytes": 770,
+      "sha256": "1bdd9c030e31e62a488b86d10f75317a745e95269b7c86f9f1c3f51227a2b6cb"
+    },
+    {
+      "path": "review-history-etapa7.json",
+      "bytes": 1112,
+      "sha256": "05ab02b85734694a31eb5a472511752511ae615519ce59fbb5194774736cc797"
+    },
+    {
+      "path": "text-extraction-proof.json",
+      "bytes": 352,
+      "sha256": "c20804f830d7d5fc09535ee5225740a83abea777ab6cbec62e3d9fafd45ce410"
+    },
+    {
+      "path": "fase3-invariants.json",
+      "bytes": 634,
+      "sha256": "e32c8cbc649dd18d46e5f1760cfbaa119989df322e8d03ba4819695ddce0b1f6"
+    },
+    {
+      "path": "relatorio-etapa7-fase3.json",
+      "bytes": 15310,
+      "sha256": "6c08adc2f4382417067a472a5bc375ebe9c26330d77bea8e2ea4ce86eac15dbf"
+    }
+  ]
+}

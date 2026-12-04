@@ -1,0 +1,42 @@
+{
+  "fields": [
+    {
+      "id": "extract-numero",
+      "value": "00042"
+    },
+    {
+      "id": "extract-ano",
+      "value": "2099"
+    },
+    {
+      "id": "extract-rg-empenho",
+      "value": "8417"
+    },
+    {
+      "id": "extract-processo",
+      "value": "000042/2099"
+    },
+    {
+      "id": "extract-data",
+      "value": "2099-03-18"
+    },
+    {
+      "id": "extract-credor",
+      "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+    },
+    {
+      "id": "extract-cnpj",
+      "value": "11.222.333/0001-81"
+    },
+    {
+      "id": "extract-valor",
+      "value": "1.285,50"
+    },
+    {
+      "id": "extract-descricao",
+      "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+    }
+  ],
+  "bannerRgInputValue": "8417",
+  "renderedPdfPages": 2
+}

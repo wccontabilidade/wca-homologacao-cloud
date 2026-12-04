@@ -1,0 +1,20 @@
+{
+  "reviewId": "etapa7-rev2-5bd5c113",
+  "approvedBy": "ChatGPT",
+  "reviewedCommit": "5bd5c11318fa6de01fe64530a119588ef01d5339",
+  "supersedesInvalidatedReviewCommit": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385",
+  "documentalReviewApproved": true,
+  "insertAuthorized": true,
+  "maxUses": 1,
+  "consumed": true,
+  "hasEssentialPending": false,
+  "invalidated": false,
+  "approvedScope": {
+    "companyId": "lab-orgao-alfa",
+    "fileName": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9"
+  },
+  "approvedFieldsDigest": "9aedd023ba05da46c25d875761091fc573b9d1bec53a6b3bc8fd91cbe13878d5",
+  "consumedAt": "2026-12-04T18:39:21.089Z",
+  "consumedDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+}

@@ -1,0 +1,9 @@
+{
+  "status": 409,
+  "body": {
+    "code": "AUTORIZACAO_JA_CONSUMIDA",
+    "message": "Autorização única já consumida para este documento; consulte o registro existente e nunca repita a gravação.",
+    "consumedAt": "2026-12-04T18:39:21.089Z",
+    "consumedDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+  }
+}

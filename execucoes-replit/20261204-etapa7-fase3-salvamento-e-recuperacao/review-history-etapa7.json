@@ -1,0 +1,20 @@
+{
+  "previousInvalidatedReviewPreserved": {
+    "approvedBy": "ChatGPT",
+    "reviewedCommit": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385",
+    "documentalReviewApproved": true,
+    "insertAuthorized": false,
+    "hasEssentialPending": false,
+    "invalidated": true,
+    "approvedScope": {
+      "companyId": "lab-orgao-alfa",
+      "fileName": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+      "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9"
+    },
+    "approvedFieldsDigest": "ee73296da76296210385632cfc5d02609ed53c4e22c61c245a9909d7bcbebbef",
+    "invalidatedAt": "2026-12-04T17:37:31.395Z",
+    "invalidatedReason": "Campo alterado ap\u00f3s a revis\u00e3o documental do ChatGPT; aprova\u00e7\u00e3o anterior permanentemente invalidada.",
+    "divergentIncomingDigest": "7bfc39547ab70c2bf5fd6da0b1814a9673eb2be21462e57bcdcf347474eb3305"
+  },
+  "note": "Revis\u00e3o anterior permanece permanentemente invalidada no hist\u00f3rico; nova revis\u00e3o abaixo foi registrada separadamente ap\u00f3s nova leitura visual do ChatGPT sobre commit 5bd5c11318fa6de01fe64530a119588ef01d5339."
+}

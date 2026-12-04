@@ -1,0 +1,9 @@
+{
+  "method": "Extração textual local da camada de texto; sem OCR de imagem nem IA externa",
+  "library": "pdf-parse",
+  "pageCount": 2,
+  "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+  "pdfBytes": 3095,
+  "textCharacters": 1492,
+  "textSha256": "e9e5e05a8fb6c2760815b273834b82de7233f8d2d77434944b30b35fb159ab5d"
+}
