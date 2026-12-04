@@ -1,0 +1,93 @@
+{
+  "version": "etapa9-correcao-previas-fluxos-proprios-e-isolamento-real",
+  "status": "ETAPA 9 CONCLUÍDA — 6 PRÉVIAS NOS FLUXOS PRÓPRIOS + ISOLAMENTO REAL MULTI-ÓRGÃO — 2 DOCS PRESERVADOS — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "b71115dcd301b618828fe7c3347ff3baf8ab1842",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "00-doc004-pag1-zoom-completo.png",
+      "bytes": 112238,
+      "sha256": "8d5b947a6a5de440cbdde3f57133a5cae2010b0df7d8820efa98a32e9418b1d4"
+    },
+    {
+      "path": "00-doc004-pag2-zoom-completo.png",
+      "bytes": 106294,
+      "sha256": "0fee5228d3ab643851cd61bec97b23ee1e3d59c27690cb1991da40efe62f76e8"
+    },
+    {
+      "path": "01-central-demo-controlada-incerto-coerente.png",
+      "bytes": 299963,
+      "sha256": "9aa60d916ec8a0c508581e25e99838bd0ae5929442562e11f75b431bd6da1497"
+    },
+    {
+      "path": "02-central-real-confirmada-preservada.png",
+      "bytes": 313117,
+      "sha256": "113bd2902802fec22e4c035067741f2e5b4dc19e0252ea2d9039547f7e1ff5b6"
+    },
+    {
+      "path": "03-previa-A-doc005-op-avulsa-pag1.png",
+      "bytes": 222271,
+      "sha256": "d750767fe658cab508d2a1b3240cd482e2cf62ff431dd80c3d0d81df88d4bc09"
+    },
+    {
+      "path": "03-previa-A-doc005-op-avulsa-pag2.png",
+      "bytes": 200996,
+      "sha256": "997fb32058af2cae49f61c3d605f3fd029b0b34b18839a71b1878effa02f0665"
+    },
+    {
+      "path": "04-previa-B-doc006-extraorcamentario.png",
+      "bytes": 204162,
+      "sha256": "1877c52af017ba4552b71b1a3ce4ec316a83685f44578a05b2d8e9cc1b45a64a"
+    },
+    {
+      "path": "05-previa-C-doc007-misto-ne-unica-pag1.png",
+      "bytes": 201711,
+      "sha256": "18db98860d6dd6880bcd01e642ac05ba5ec56acb409cab1aed993d35818ffa00"
+    },
+    {
+      "path": "05-previa-C-doc007-misto-ne-unica-pag2.png",
+      "bytes": 191967,
+      "sha256": "ab9e38085b55dfcee51f0b6edbe6fa5fc764ff84b2fc6d168132d466999ae183"
+    },
+    {
+      "path": "06-previa-D1-doc008-primeira-ne-pag1.png",
+      "bytes": 198180,
+      "sha256": "8666288ee9fee11a1e0b5624eae6042de309cd880f57cd5c6458a37c8c7b3d64"
+    },
+    {
+      "path": "07-previa-D2-doc008-segunda-ne-pag2.png",
+      "bytes": 188404,
+      "sha256": "1c6f9eb923b8fdab5dcb9b3a21e83df61c6c95a204c50c0e2d9b3d8521e75509"
+    },
+    {
+      "path": "08-previa-E-doc009-orgao-beta.png",
+      "bytes": 178114,
+      "sha256": "c34328231eaeea7ae55b3cb00274788efc9e82a89e7ef4ceacc9ef15c0962fa6"
+    },
+    {
+      "path": "six-previews-before-after.json",
+      "bytes": 23031,
+      "sha256": "9061cea64a0b08f7d0b071ee3fd75ebe72203b78ce223434a8094b3c22ab2b3c"
+    },
+    {
+      "path": "multi-org-isolation-proof.json",
+      "bytes": 2375,
+      "sha256": "22d0ecc3f9a9aa54437440bfa057783a0b8bc1bbd7334d9d01f6f6e3b832d1f6"
+    },
+    {
+      "path": "sql-final-etapa9.json",
+      "bytes": 234,
+      "sha256": "b333b4668bdba9cb1f41ed4678926339f4d9e50e33c5b8d37f2ccec36b050d7f"
+    },
+    {
+      "path": "ended.json",
+      "bytes": 141,
+      "sha256": "45f00e69e19888b0083986d4eb45b4b91ad7bbcd022e9a2d3a9007e802cbd36e"
+    },
+    {
+      "path": "relatorio-etapa9-correcao-previas-e-isolamento.json",
+      "bytes": 31875,
+      "sha256": "9b4b5c5309fdd939d313b5e067630106078f212e02a0e10c908a6c24186773ed"
+    }
+  ]
+}

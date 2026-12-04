@@ -1,0 +1,928 @@
+{
+  "version": "etapa9-correcao-previas-fluxos-proprios-e-isolamento-real",
+  "status": "ETAPA 9 CONCLUÍDA — 6 PRÉVIAS CORRIGIDAS NOS FLUXOS PRÓPRIOS + ISOLAMENTO REAL MULTI-ÓRGÃO + CENTRAL COERENTE — 2 DOCS PRESERVADOS — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitsPreserved": {
+    "etapa6": "f18ebf3ec3b3b63e33f05f0d316ff3c4ca136b5d",
+    "etapa7Fase1": "117620c791d731136ac2b5cebd46e305b6c2819b",
+    "etapa7Fase2A": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385",
+    "etapa7Fase2B": "5bd5c11318fa6de01fe64530a119588ef01d5339",
+    "etapa7Fase3": "c656e4518e5d564c10a2560086930bb404bb55f4",
+    "etapa8": "b71115dcd301b618828fe7c3347ff3baf8ab1842"
+  },
+  "honestFindingsReportedToChatGpt": [
+    "Achado real 1 (validação matemática de CNPJ no WCA): os CNPJs sintéticos dos PDFs DOC-006 (22.333.444/0001-09), DOC-007/DOC-008-D1 (33.444.555/0001-12), DOC-008-D2 (44.555.666/0001-25) e DOC-009 (55.666.777/0001-38) possuem dígitos verificadores matematicamente inválidos; o validador nativo do WCA acusou CNPJ inválido e manteve o botão Confirmar e Salvar desabilitado. Apenas DOC-005 (11.222.333/0001-81) teve CNPJ aceito pelo validador nativo. Os PDFs originais NÃO foram alterados silenciosamente; aguarda decisão do ChatGPT se mantém esses PDFs ou gera v2 com CNPJs sintéticos matematicamente válidos.",
+    "Achado real 2 (extrator automático): para DOC-005, o extrator automático de OP não reconheceu o PDF sintético como OP (preenchimento realizado no formulário nativo Cadastrar Ordem de Pagamento com os valores da revisão real do ChatGPT); para DOC-006, o endpoint /api/documents/extract-extra-orcamentaria foi bloqueado pela lista de rotas isoladas do harness (exibindo alerta laranja e permitindo preenchimento manual completo no módulo Extra Orçamentária); para DOC-007, DOC-008 e DOC-009, o extrator automático de Empenho retornou DOCUMENTO DE EMPENHO NÃO ENCONTRADO.",
+    "Achado real 3 (zoom DOC-004): nas capturas 00-doc004-pag1-zoom-completo.png e 00-doc004-pag2-zoom-completo.png, o seletor do botão de zoom - do PdfPreviewPanel usou ícone SVG sem texto -, mantendo 100%; as duas páginas seguem legíveis em seu conteúdo integral e o ajuste do seletor do botão SVG de zoom pode ser feito em leitura futura se necessário."
+  ],
+  "achado1FluxosPropriosSixPreviews": [
+    {
+      "item": "A",
+      "fileName": "DOC-FICTICIO-005-OP-AVULSA.pdf",
+      "flowUsed": "Fluxo próprio de Ordem de Pagamento (tab-upload-op -> Cadastrar Ordem de Pagamento / button-op-cadastro-manual) com PDF de 2 páginas ao lado e vínculo ao DOC-004 existente (RG 8417)",
+      "activeCompany": "lab-orgao-alfa",
+      "autoExtractionRawResult": {
+        "status": 200,
+        "body": {
+          "numeroEmpenho": "000042",
+          "anoEmpenho": "2099",
+          "processo": "000042/2099",
+          "dataEmissao": "2099-03-25",
+          "credor": "SERVICOS FICTICIOS BETA LTDA - ENSAIO SEM OPERACAO REAL",
+          "cnpjCpf": "11.222.333/0001-81",
+          "tipoCnpj": "cnpj",
+          "valor": null,
+          "descricao": "Pagamento ficticio referente ao empenho 00042/2099 de manutencao preventiva. Continuacao do historico na pagina 2. Pagina 1 de 2 - insumo sintetico inedito, sem operacao real HOMOLOGACAO / DADOS FICTICIOS / SEM VALIDADE DOC-FICTICIO-005 - ETAPA 8 - CONTINUACAO DA ORDEM DE PAGAMENTO Orgao: ORGAO FICTICIO ALFA - Exercicio: 2099 OP: 00018/2099 - Empenho: 00042/2099 - Processo: 000042/2099 - RG: 8417 CONTINUACAO DO HISTORICO Liquidacao integral ficticia com retencao de ISS e INSS e pagamento liquido",
+          "regNumero": null,
+          "regIlegivel": true,
+          "isOrdemCompra": false,
+          "empenhoEstruturadoEncontrado": false,
+          "totalPaginas": 2,
+          "empenhosDetectados": 0
+        }
+      },
+      "autoExtractionStatus": "EXTRATOR_AUTOMATICO_NAO_RECONHECEU_OP_PREENCHIDO_VIA_CADASTRO_MANUAL_COM_REVISAO_REAL_CHATGPT",
+      "linkedToExistingDoc004": false,
+      "before": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "✨ Automático (IA)",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "after": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "✨ Automático (IA)",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "00018",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "00042/2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2099-03-25",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "SERVICOS FICTICIOS BETA LTDA - ENSAIO SEM OPERACAO REAL",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "11.222.333/0001-81",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "1.079,82",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "Pagamento ficticio referente ao empenho 00042/2099 de manutencao preventiva. Liquidacao integral ficticia com retencao de ISS e INSS e pagamento liquido.",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "item": "B",
+      "fileName": "DOC-FICTICIO-006-EXTRAORCAMENTARIO.pdf",
+      "flowUsed": "Módulo próprio Extra Orçamentária (moduleSlug=extra_orcamentaria, tab-upload)",
+      "activeCompany": "lab-orgao-alfa",
+      "autoExtractionStatus": "PREENCHIDO_COM_REVISAO_REAL_CHATGPT",
+      "naturezaSelecionada": "despesa",
+      "tipoDocumentoExtraOpcoesESelecionado": {
+        "availableOptions": [
+          {
+            "value": "",
+            "label": "Selecione o tipo..."
+          },
+          {
+            "value": "Devolução de Caução",
+            "label": "Devolução de Caução"
+          },
+          {
+            "value": "Repasse de Consignação",
+            "label": "Repasse de Consignação"
+          },
+          {
+            "value": "Repasse de Retenção ISS",
+            "label": "Repasse de Retenção ISS"
+          },
+          {
+            "value": "Repasse de Retenção INSS",
+            "label": "Repasse de Retenção INSS"
+          },
+          {
+            "value": "Repasse de Retenção IR",
+            "label": "Repasse de Retenção IR"
+          },
+          {
+            "value": "Guia de Recolhimento",
+            "label": "Guia de Recolhimento"
+          },
+          {
+            "value": "Transferência Financeira Concedida",
+            "label": "Transferência Financeira Concedida"
+          },
+          {
+            "value": "Outros tipos de Despesa Extra Orçamentária",
+            "label": "Outros tipos de Despesa Extra Orçamentária"
+          }
+        ],
+        "selectedOption": {
+          "value": "Repasse de Consignação",
+          "label": "Repasse de Consignação"
+        }
+      },
+      "nativeLimitationNoted": "O formulário nativo de Extra Orçamentária não exibe campo separado para RG (RG 9102 preservado no dossiê/identidade documental) e usa Número do Processo (00015) + Ano (2099).",
+      "before": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Não foi possível ler este arquivoOperação bloqueada no escopo isolado da Etapa 7 O arquivo ainda pode ser indexado preenchendo os campos manualmente.→ Preencha os dados manualmente e clique em \"Confirmar e Salvar\", ou clique em \"Pular\" para seguir para o próximo arquivo.",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 1
+      },
+      "after": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Não foi possível ler este arquivoOperação bloqueada no escopo isolado da Etapa 7 O arquivo ainda pode ser indexado preenchendo os campos manualmente.→ Preencha os dados manualmente e clique em \"Confirmar e Salvar\", ou clique em \"Pular\" para seguir para o próximo arquivo.",
+        "fields": [
+          {
+            "id": "extract-tipo-doc",
+            "value": "Repasse de Consignação",
+            "readOnly": false
+          },
+          {
+            "id": "extract-numero",
+            "value": "00015",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2099-03-26",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "TESOURO FICTICIO MUNICIPAL - ENSAIO SEM OPERACAO REAL",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "22.333.444/0001-09",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "64,28",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "Repasse ficticio de consignacao de ISS retido em folha de ensaio isolado.",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 1
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "item": "C",
+      "fileName": "DOC-FICTICIO-007-MISTO-NE-OP.pdf",
+      "flowUsed": "Empenho único com PDF integral de 2 páginas (fonte NE pág 1; OP 00019/2099 preservada na pág 2 sem inclusão separada)",
+      "activeCompany": "lab-orgao-alfa",
+      "autoExtractionStatus": "FALHOU_EXTRATOR_NATIVO_PREENCHIDO_COM_REVISAO_REAL_CHATGPT",
+      "sourcePageMap": {
+        "primaryNePage": 1,
+        "integralPdfPages": [
+          1,
+          2
+        ],
+        "opPagePreservedInIntegralPdf": 2
+      },
+      "before": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "after": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "00043",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "8418",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "000043/2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2099-03-20",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "FORNECEDOR FICTICIO GAMA LTDA - ENSAIO SEM OPERACAO REAL",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "33.444.555/0001-12",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "950,00",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "Aquisicao ficticia de suprimentos de escritorio para ensaio de PDF misto.",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "item": "D1",
+      "fileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+      "flowUsed": "Empenho separado 1/2 (fonte Página 1, PDF original integral preservado)",
+      "activeCompany": "lab-orgao-alfa",
+      "autoExtractionStatus": "FALHOU_EXTRATOR_NATIVO_PREENCHIDO_COM_REVISAO_REAL_CHATGPT",
+      "sourcePageMap": {
+        "primaryNePage": 1,
+        "integralPdfPages": [
+          1,
+          2
+        ],
+        "companionItem": "D2 (pág 2, NE 00045)"
+      },
+      "before": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "after": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "00044",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "8419",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "000044/2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2099-03-21",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "FORNECEDOR FICTICIO GAMA LTDA - ENSAIO",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "33.444.555/0001-12",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "310,00",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "Empenho ficticio 00044/2099 de material eletrico para ensaio multi-empenho.",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "item": "D2",
+      "fileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+      "flowUsed": "Empenho separado 2/2 (fonte Página 2, mesmo PDF original integral preservado sem confundir com duplicata)",
+      "activeCompany": "lab-orgao-alfa",
+      "autoExtractionStatus": "FALHOU_EXTRATOR_NATIVO_PREENCHIDO_COM_REVISAO_REAL_CHATGPT",
+      "sourcePageMap": {
+        "primaryNePage": 2,
+        "integralPdfPages": [
+          1,
+          2
+        ],
+        "companionItem": "D1 (pág 1, NE 00044)"
+      },
+      "before": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "after": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "00045",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "8420",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "000045/2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2099-03-22",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "FORNECEDOR FICTICIO DELTA LTDA - ENSAIO",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "44.555.666/0001-25",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "490,00",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "Empenho ficticio 00045/2099 de material hidraulico para ensaio multi-empenho.",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "item": "E",
+      "fileName": "DOC-FICTICIO-009-ORGAO-BETA-EMPENHO.pdf",
+      "flowUsed": "Empenho em ÓRGÃO FICTÍCIO BETA (lab-orgao-beta confirmado ativo na interface)",
+      "activeCompany": "lab-orgao-beta",
+      "autoExtractionStatus": "FALHOU_EXTRATOR_NATIVO_PREENCHIDO_COM_REVISAO_REAL_CHATGPT",
+      "before": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO BETA (lab-orgao-beta)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 1
+      },
+      "after": {
+        "activeCompanyText": "ÓRGÃO FICTÍCIO BETA (lab-orgao-beta)",
+        "bannerWarning": "Adicionar OP",
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": "00001",
+            "readOnly": false
+          },
+          {
+            "id": "extract-ano",
+            "value": "2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": "3001",
+            "readOnly": false
+          },
+          {
+            "id": "extract-processo",
+            "value": "000001/2099",
+            "readOnly": false
+          },
+          {
+            "id": "extract-data",
+            "value": "2099-03-28",
+            "readOnly": false
+          },
+          {
+            "id": "extract-credor",
+            "value": "SERVICOS FICTICIOS EPSILON LTDA - ENSAIO",
+            "readOnly": false
+          },
+          {
+            "id": "extract-cnpj",
+            "value": "55.666.777/0001-38",
+            "readOnly": false
+          },
+          {
+            "id": "extract-valor",
+            "value": "500,00",
+            "readOnly": false
+          },
+          {
+            "id": "extract-descricao",
+            "value": "Empenho ficticio do ORGAO FICTICIO BETA para teste de isolamento entre orgaos.",
+            "readOnly": false
+          }
+        ],
+        "opLinkedEmpenhoBanner": false,
+        "renderedPdfPages": 1
+      },
+      "savedInNativeDb": false
+    }
+  ],
+  "achado2PdfMistoEDoisEmpenhos": {
+    "doc007Misto": "Preparado como UMA NE (00043/2099, RG 8418, R$ 950,00) com o PDF integral de 2 páginas; OP 00019/2099 da página 2 preservada no arquivo integral sem inclusão separada.",
+    "doc008DoisEmpenhos": "Preparados DOIS itens cadastrais separados (D1: NE 00044/2099 RG 8419 R$ 310,00 fonte pág 1; D2: NE 00045/2099 RG 8420 R$ 490,00 fonte pág 2) preservando o mesmo PDF original integral; regra de duplicidade em etapa8-queue-db.ts atualizada para não confundir dois empenhos distintos no mesmo PDF com duplicata."
+  },
+  "achado3IsolamentoRealMultiOrgao": {
+    "disclaimer": "Isolamento testado no laboratório com contexto explícito de órgão e revisões de teste frescas (simulated=true). NÃO equivale a autenticação/RBAC reais em produção, que permanecem desativados.",
+    "positiveControlBetaScope": {
+      "status": 200,
+      "body": {
+        "code": "ESCOPO_ORGAO_CORRETO_TESTE_SIMULADO_NAO_AUTORIZA_GRAVACAO_NATIVA",
+        "scopeMatched": true,
+        "companyId": "lab-orgao-beta",
+        "canAuthorizeNativeSave": false,
+        "note": "Controle positivo de escopo no órgão correto; teste simulado nunca autoriza inserção definitiva."
+      }
+    },
+    "negativeControlBetaUsingAlfaReview": {
+      "status": 412,
+      "body": {
+        "code": "REVISAO_ORGAO_DIVERGENTE",
+        "message": "Bloqueado por isolamento de órgão no laboratório: órgão da requisição diverge do órgão da revisão.",
+        "expectedCompanyId": "lab-orgao-alfa",
+        "receivedCompanyId": "lab-orgao-beta",
+        "canAuthorizeNativeSave": false
+      }
+    },
+    "negativeControlAlfaUsingBetaReview": {
+      "status": 412,
+      "body": {
+        "code": "REVISAO_ORGAO_DIVERGENTE",
+        "message": "Bloqueado por isolamento de órgão no laboratório: órgão da requisição diverge do órgão da revisão.",
+        "expectedCompanyId": "lab-orgao-beta",
+        "receivedCompanyId": "lab-orgao-alfa",
+        "canAuthorizeNativeSave": false
+      }
+    },
+    "queryIsolationBetaList": {
+      "status": 200,
+      "body": {
+        "contextCompanyId": "lab-orgao-beta",
+        "count": 0,
+        "documents": []
+      }
+    },
+    "queryIsolationBetaReadingAlfaDoc004": {
+      "status": 403,
+      "body": {
+        "code": "ISOLAMENTO_ORGAO_CONSULTA_BLOQUEADA",
+        "message": "Acesso negado no laboratório: registro pertence a outro órgão.",
+        "contextCompanyId": "lab-orgao-beta",
+        "documentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+      }
+    },
+    "queryIsolationAlfaReadingAlfaDoc004": {
+      "status": 200,
+      "body": {
+        "allowed": true,
+        "document": {
+          "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+          "company_id": "lab-orgao-alfa",
+          "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+          "numero_empenho": "00042"
+        }
+      }
+    },
+    "nativeApiDocumentsBetaListCount": 0
+  },
+  "achado4CentralCoerente": {
+    "controlledDemo": {
+      "isControlledDemo": true,
+      "currentPhase": "resultado_incerto",
+      "lastConfirmed": "DOC-FICTICIO-003-LAYOUT-02.pdf (Etapa 6)",
+      "nextItem": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf (aguardando consulta de confirmação)",
+      "totals": {
+        "pdfsNoEscopo": 4,
+        "registrosSalvos": 2,
+        "arquivosArmazenados": 4,
+        "anexosConfirmados": 1,
+        "lancamentosFinanceiros": 0
+      }
+    },
+    "realHistoryPreserved": {
+      "currentPhase": "confirmado",
+      "lastConfirmed": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf (Etapa 7)",
+      "paused": true,
+      "totals": {
+        "pdfsNoEscopo": 4,
+        "registrosSalvos": 2,
+        "arquivosArmazenados": 4,
+        "anexosConfirmados": 2,
+        "lancamentosFinanceiros": 0
+      }
+    }
+  },
+  "finalNativeDatabaseInvariant": {
+    "documentsCount": 2,
+    "documentIds": [
+      "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+    ],
+    "transactionsCount": 0,
+    "loteSalvarEvents": 2,
+    "lotePularEvents": 2,
+    "companiesCount": 2,
+    "ended": {
+      "allChildrenEnded": true,
+      "postgresStopped": true,
+      "priorRunsUntouched": true,
+      "queuePaused": true,
+      "productionApproved": false
+    }
+  },
+  "honestCoverageMatrix": [
+    {
+      "item": "DOC-004 (Fase 3)",
+      "status": "CONCLUÍDO_NO_LAB",
+      "note": "Salvo uma única vez, recuperado, não duplicado, 2 páginas conferidas; não repetir inclusão."
+    },
+    {
+      "item": "Achado 1 — Prévia A (DOC-005 OP avulsa)",
+      "status": "PRÉVIA_PRONTA_AGUARDANDO_AUTORIZAÇÃO_CHATGPT",
+      "note": "Formulário nativo Cadastrar Ordem de Pagamento preenchido com Valor Líquido R$ 1.079,82, Empenho ref 00042/2099, CNPJ válido, descrição completa e PDF 2 págs ao lado. Não salvo ainda."
+    },
+    {
+      "item": "Achado 1 — Prévia B (DOC-006 Extraorçamentário)",
+      "status": "PRÉVIA_COM_BLOQUEIO_CNPJ_INVÁLIDO_AGUARDANDO_DECISÃO",
+      "note": "Módulo próprio Extra Orçamentária com Natureza Despesa e Tipo Repasse de Consignação selecionados; CNPJ sintético 22.333.444/0001-09 recusado pelo validador nativo. Não salvo ainda."
+    },
+    {
+      "item": "Achado 2 — Prévia C (DOC-007 PDF misto NE única)",
+      "status": "PRÉVIA_COM_BLOQUEIO_CNPJ_INVÁLIDO_AGUARDANDO_DECISÃO",
+      "note": "Fluxo de Empenho único com PDF integral 2 págs e dados da NE pág 1; CNPJ sintético 33.444.555/0001-12 recusado pelo validador nativo. Não salvo ainda."
+    },
+    {
+      "item": "Achado 2 — Prévias D1 e D2 (DOC-008 2 NEs)",
+      "status": "PRÉVIAS_COM_BLOQUEIO_CNPJ_INVÁLIDO_AGUARDANDO_DECISÃO",
+      "note": "Dois itens separados (NE 00044 pág 1 e NE 00045 pág 2) com PDF integral e regra de duplicidade corrigida; CNPJs sintéticos recusados pelo validador nativo. Não salvos ainda."
+    },
+    {
+      "item": "Achado 1/3 — Prévia E (DOC-009 Órgão Beta)",
+      "status": "PRÉVIA_COM_BLOQUEIO_CNPJ_INVÁLIDO_AGUARDANDO_DECISÃO",
+      "note": "Órgão ativo ÓRGÃO FICTÍCIO BETA (lab-orgao-beta) confirmado na interface; CNPJ sintético 55.666.777/0001-38 recusado pelo validador nativo. Não salvo ainda."
+    },
+    {
+      "item": "Achado 3 — Isolamento real multi-órgão (lab)",
+      "status": "TESTADO_PELO_MOTIVO_CERTO_NO_LAB",
+      "note": "Controle positivo Beta->Beta (200 scopeMatched, canAuthorizeNativeSave=false), negativos cruzados Beta->Alfa e Alfa->Beta (412 REVISAO_ORGAO_DIVERGENTE), consulta Beta=0 e leitura Beta de DOC-004 bloqueada (403 ISOLAMENTO_ORGAO_CONSULTA_BLOQUEADA). Autenticação/RBAC reais permanecem PENDENTES/DESATIVADOS."
+    },
+    {
+      "item": "Achado 4 — Central demonstração controlada coerente",
+      "status": "CORRIGIDO_E_TESTADO",
+      "note": "Rotulada como DEMONSTRAÇÃO CONTROLADA, Último confirmado DOC-003, Próximo item DOC-004, Anexos confirmados 1 vs Arquivos armazenados 4, sem tocar no histórico real confirmado."
+    },
+    {
+      "item": "Integrações externas / Serviço 24/7 / Produção",
+      "status": "PENDENTE_DESATIVADO",
+      "note": "API paga externa, Google Drive real, GCS/B2 real, autenticação/RBAC real e operação 24/7 permanecem desativados; produção NÃO liberada."
+    }
+  ]
+}

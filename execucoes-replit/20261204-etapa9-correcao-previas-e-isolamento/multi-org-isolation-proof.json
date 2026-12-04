@@ -1,0 +1,63 @@
+{
+  "disclaimer": "Isolamento testado no laborat\u00f3rio com contexto expl\u00edcito de \u00f3rg\u00e3o e revis\u00f5es de teste frescas (simulated=true). N\u00c3O equivale a autentica\u00e7\u00e3o/RBAC reais em produ\u00e7\u00e3o, que permanecem desativados.",
+  "positiveControlBetaScope": {
+    "status": 200,
+    "body": {
+      "code": "ESCOPO_ORGAO_CORRETO_TESTE_SIMULADO_NAO_AUTORIZA_GRAVACAO_NATIVA",
+      "scopeMatched": true,
+      "companyId": "lab-orgao-beta",
+      "canAuthorizeNativeSave": false,
+      "note": "Controle positivo de escopo no \u00f3rg\u00e3o correto; teste simulado nunca autoriza inser\u00e7\u00e3o definitiva."
+    }
+  },
+  "negativeControlBetaUsingAlfaReview": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_ORGAO_DIVERGENTE",
+      "message": "Bloqueado por isolamento de \u00f3rg\u00e3o no laborat\u00f3rio: \u00f3rg\u00e3o da requisi\u00e7\u00e3o diverge do \u00f3rg\u00e3o da revis\u00e3o.",
+      "expectedCompanyId": "lab-orgao-alfa",
+      "receivedCompanyId": "lab-orgao-beta",
+      "canAuthorizeNativeSave": false
+    }
+  },
+  "negativeControlAlfaUsingBetaReview": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_ORGAO_DIVERGENTE",
+      "message": "Bloqueado por isolamento de \u00f3rg\u00e3o no laborat\u00f3rio: \u00f3rg\u00e3o da requisi\u00e7\u00e3o diverge do \u00f3rg\u00e3o da revis\u00e3o.",
+      "expectedCompanyId": "lab-orgao-beta",
+      "receivedCompanyId": "lab-orgao-alfa",
+      "canAuthorizeNativeSave": false
+    }
+  },
+  "queryIsolationBetaList": {
+    "status": 200,
+    "body": {
+      "contextCompanyId": "lab-orgao-beta",
+      "count": 0,
+      "documents": []
+    }
+  },
+  "queryIsolationBetaReadingAlfaDoc004": {
+    "status": 403,
+    "body": {
+      "code": "ISOLAMENTO_ORGAO_CONSULTA_BLOQUEADA",
+      "message": "Acesso negado no laborat\u00f3rio: registro pertence a outro \u00f3rg\u00e3o.",
+      "contextCompanyId": "lab-orgao-beta",
+      "documentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+    }
+  },
+  "queryIsolationAlfaReadingAlfaDoc004": {
+    "status": 200,
+    "body": {
+      "allowed": true,
+      "document": {
+        "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+        "company_id": "lab-orgao-alfa",
+        "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+        "numero_empenho": "00042"
+      }
+    }
+  },
+  "nativeApiDocumentsBetaListCount": 0
+}
