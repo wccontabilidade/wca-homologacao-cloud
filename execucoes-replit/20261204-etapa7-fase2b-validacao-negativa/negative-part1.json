@@ -1,0 +1,16 @@
+{
+  "n1_semRevisao": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_CHATGPT_OBRIGATORIA",
+      "message": "Salvamento bloqueado: é obrigatória a segunda leitura independente e aprovação real do ChatGPT antes de salvar."
+    }
+  },
+  "n2_autoaprovacaoFalsificada": {
+    "status": 403,
+    "body": {
+      "code": "AUTOAPROVACAO_CLIENTE_BLOQUEADA",
+      "message": "Bloqueado: o cliente/interface não pode se autoaprovar nem enviar sinalizadores de aprovação falsificados."
+    }
+  }
+}

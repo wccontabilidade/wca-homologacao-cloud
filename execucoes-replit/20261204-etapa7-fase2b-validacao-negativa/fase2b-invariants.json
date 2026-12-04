@@ -1,0 +1,11 @@
+{
+  "newDocumentsSavedInEtapa7": 0,
+  "totalDocumentsInClonedDb": 1,
+  "preservedDoc003Id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+  "financialTransactions": 0,
+  "originalAuditEventsPreserved": true,
+  "previousReviewPermanentlyInvalidated": true,
+  "restorationDidNotReactivateOldReview": true,
+  "queuePaused": true,
+  "phase": "revisao_invalidada_aguardando_nova_leitura"
+}

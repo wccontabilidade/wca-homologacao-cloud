@@ -1,0 +1,108 @@
+{
+  "baselineDocumentalMatchWithoutInsertPermission": {
+    "status": 412,
+    "body": {
+      "code": "PERMISSAO_INSERCAO_NAO_CONCEDIDA",
+      "documentalReviewValid": true,
+      "insertAuthorized": false,
+      "message": "A revisão documental confere com os campos, mas esta fase autorizou apenas testes negativos — inserção no GED ainda não autorizada."
+    }
+  },
+  "n2b_autoaprovacaoFalsificadaComRevisao": {
+    "status": 403,
+    "body": {
+      "code": "AUTOAPROVACAO_CLIENTE_BLOQUEADA",
+      "message": "Bloqueado: o cliente/interface não pode se autoaprovar nem enviar sinalizadores de aprovação falsificados."
+    }
+  },
+  "n3_orgaoDiferente": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_ORGAO_DIVERGENTE",
+      "message": "Bloqueado: o órgão enviado diverge do órgão aprovado na revisão documental.",
+      "expectedCompanyId": "lab-orgao-alfa",
+      "receivedCompanyId": "lab-orgao-beta"
+    }
+  },
+  "n4_outroPdfIdentidadeDiferente": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_DOCUMENTO_DIVERGENTE",
+      "message": "Bloqueado: o PDF ou a identidade documental diverge do documento aprovado na revisão.",
+      "expectedFile": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+      "expectedSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+      "receivedFile": "DOC-FICTICIO-999-OUTRO.pdf",
+      "receivedSha256": "0000000000000000000000000000000000000000000000000000000000000999"
+    }
+  },
+  "n5_alteracaoCampoPosRevisao": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_VENCIDA_APOS_ALTERACAO",
+      "message": "Revisão vencida: houve alteração de campo após a revisão aprovada pelo ChatGPT. A revisão anterior foi permanentemente invalidada.",
+      "expectedDigest": "ee73296da76296210385632cfc5d02609ed53c4e22c61c245a9909d7bcbebbef",
+      "incomingDigest": "7bfc39547ab70c2bf5fd6da0b1814a9673eb2be21462e57bcdcf347474eb3305",
+      "permanentlyInvalidated": true
+    }
+  },
+  "n6_restauracaoNaoReativaRevisaoAntiga_postDocuments": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_INVALIDADA_PERMANENTEMENTE",
+      "message": "A revisão anterior foi invalidada após alteração de campo. Restaurar os valores não reativa a revisão antiga; é obrigatória nova leitura e autorização do ChatGPT.",
+      "invalidatedAt": "2026-12-04T17:37:31.395Z",
+      "invalidatedReason": "Campo alterado após a revisão documental do ChatGPT; aprovação anterior permanentemente invalidada."
+    }
+  },
+  "n6_restauracaoNaoReativaRevisaoAntiga_eligibility": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_INVALIDADA_PERMANENTEMENTE",
+      "message": "A revisão anterior foi invalidada após alteração de campo. Restaurar os valores não reativa a revisão antiga; é obrigatória nova leitura e autorização do ChatGPT.",
+      "invalidatedAt": "2026-12-04T17:37:31.395Z",
+      "invalidatedReason": "Campo alterado após a revisão documental do ChatGPT; aprovação anterior permanentemente invalidada."
+    }
+  },
+  "restoredFormReread": {
+    "fields": [
+      {
+        "id": "extract-numero",
+        "value": "00042"
+      },
+      {
+        "id": "extract-ano",
+        "value": "2099"
+      },
+      {
+        "id": "extract-rg-empenho",
+        "value": "8417"
+      },
+      {
+        "id": "extract-processo",
+        "value": "000042/2099"
+      },
+      {
+        "id": "extract-data",
+        "value": "2099-03-18"
+      },
+      {
+        "id": "extract-credor",
+        "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+      },
+      {
+        "id": "extract-cnpj",
+        "value": "11.222.333/0001-81"
+      },
+      {
+        "id": "extract-valor",
+        "value": "1.285,50"
+      },
+      {
+        "id": "extract-descricao",
+        "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+      }
+    ],
+    "bannerRgInputValue": "8417",
+    "renderedPdfPages": 2
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "etapa7-fase2b-validacao-negativa-sem-salvar",
+  "status": "REVISÃO ANTERIOR INVALIDADA — VALORES RESTAURADOS SEM SALVAR — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-doc004-alteracao-pos-revisao-invalidada.png",
+      "bytes": 230355,
+      "sha256": "dd5cd11e4334dd12f256136e77864b0010f638f4f451670f3dcf131ff79e2355"
+    },
+    {
+      "path": "02-doc004-restaurado-revisao-antiga-invalida.png",
+      "bytes": 230079,
+      "sha256": "e7ffb0d5e51bc495bbc0e23251cdab904582cc755fbca3757bece50f493eeccc"
+    },
+    {
+      "path": "03-central-revisao-antiga-invalida-pausada.png",
+      "bytes": 295536,
+      "sha256": "b4aecc12fd3b4f3ffcb3edf26712124aefc67eecd6f9776155cdc60419865567"
+    },
+    {
+      "path": "negative-part1.json",
+      "bytes": 504,
+      "sha256": "5c1fd0cd15f453c56df0e65f4901da33bb703eaf705466c87595369390ebf706"
+    },
+    {
+      "path": "negative-part2.json",
+      "bytes": 4064,
+      "sha256": "4b3749280d650e8f1e442320218fbd7e5c47593699180199780534667d0b4f5d"
+    },
+    {
+      "path": "approval-state-after-negative-tests.json",
+      "bytes": 779,
+      "sha256": "eb7368fcfad8c7456b32f9cd30a2298ffd208817b90a90fc11841d5d8695fe26"
+    },
+    {
+      "path": "fase2b-invariants.json",
+      "bytes": 378,
+      "sha256": "71b4401e00b017faa293ccf3052b63a082425722d7689798f360009446b10773"
+    },
+    {
+      "path": "relatorio-etapa7-fase2b.json",
+      "bytes": 14152,
+      "sha256": "aba323a48cc2333c3582c0f994bd71b899c14d1708f0d74c7a481b8ed321c682"
+    }
+  ]
+}

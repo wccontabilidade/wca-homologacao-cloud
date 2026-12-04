@@ -1,0 +1,248 @@
+{
+  "version": "etapa7-fase2b-validacao-negativa-sem-salvar",
+  "status": "VALIDAÇÃO NEGATIVA CONCLUÍDA — VALORES RESTAURADOS NA INTERFACE — REVISÃO ANTERIOR PERMANENTEMENTE INVALIDADA — AGUARDANDO NOVA LEITURA E AUTORIZAÇÃO FINAL DO CHATGPT — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitsPreserved": {
+    "etapa6": "f18ebf3ec3b3b63e33f05f0d316ff3c4ca136b5d",
+    "etapa7Fase1": "117620c791d731136ac2b5cebd46e305b6c2819b",
+    "etapa7Fase2A": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385"
+  },
+  "scopeTested": {
+    "runId": "20261204-etapa7-fase2b",
+    "orgao": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+    "modulo": "Processos de Despesas (processo_despesas)",
+    "tipoDocumento": "Empenho",
+    "exercicio": "2099",
+    "pasta": "LOTE-FICTICIO-ETAPA7/PASTA-D",
+    "file": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+    "pdfPages": 2
+  },
+  "negativeTestsSummary": {
+    "n1_semRevisao": {
+      "status": 412,
+      "code": "REVISAO_CHATGPT_OBRIGATORIA"
+    },
+    "n2_autoaprovacaoSemRevisao": {
+      "status": 403,
+      "code": "AUTOAPROVACAO_CLIENTE_BLOQUEADA"
+    },
+    "baseline_revisaoDocumentalConfereMasSemPermissaoInsercao": {
+      "status": 412,
+      "code": "PERMISSAO_INSERCAO_NAO_CONCEDIDA",
+      "documentalReviewValid": true,
+      "insertAuthorized": false
+    },
+    "n2b_autoaprovacaoComRevisao": {
+      "status": 403,
+      "code": "AUTOAPROVACAO_CLIENTE_BLOQUEADA"
+    },
+    "n3_orgaoDiferente": {
+      "status": 412,
+      "code": "REVISAO_ORGAO_DIVERGENTE"
+    },
+    "n4_outroPdfIdentidadeDiferente": {
+      "status": 412,
+      "code": "REVISAO_DOCUMENTO_DIVERGENTE"
+    },
+    "n5_alteracaoCampoPosRevisaoInvalidaPermanentemente": {
+      "status": 412,
+      "code": "REVISAO_VENCIDA_APOS_ALTERACAO",
+      "permanentlyInvalidated": true
+    },
+    "n6_restauracaoNaoReativaRevisaoAntiga": {
+      "postDocumentsStatus": 412,
+      "postDocumentsCode": "REVISAO_INVALIDADA_PERMANENTEMENTE",
+      "eligibilityStatus": 412,
+      "eligibilityCode": "REVISAO_INVALIDADA_PERMANENTEMENTE"
+    }
+  },
+  "approvalStateAfterNegativeTests": {
+    "approvedBy": "ChatGPT",
+    "reviewedCommit": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385",
+    "documentalReviewApproved": true,
+    "insertAuthorized": false,
+    "hasEssentialPending": false,
+    "invalidated": true,
+    "approvedScope": {
+      "companyId": "lab-orgao-alfa",
+      "fileName": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+      "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9"
+    },
+    "approvedFieldsDigest": "ee73296da76296210385632cfc5d02609ed53c4e22c61c245a9909d7bcbebbef",
+    "invalidatedAt": "2026-12-04T17:37:31.395Z",
+    "invalidatedReason": "Campo alterado após a revisão documental do ChatGPT; aprovação anterior permanentemente invalidada.",
+    "divergentIncomingDigest": "7bfc39547ab70c2bf5fd6da0b1814a9673eb2be21462e57bcdcf347474eb3305"
+  },
+  "restoredFormReread": {
+    "fields": [
+      {
+        "id": "extract-numero",
+        "value": "00042"
+      },
+      {
+        "id": "extract-ano",
+        "value": "2099"
+      },
+      {
+        "id": "extract-rg-empenho",
+        "value": "8417"
+      },
+      {
+        "id": "extract-processo",
+        "value": "000042/2099"
+      },
+      {
+        "id": "extract-data",
+        "value": "2099-03-18"
+      },
+      {
+        "id": "extract-credor",
+        "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+      },
+      {
+        "id": "extract-cnpj",
+        "value": "11.222.333/0001-81"
+      },
+      {
+        "id": "extract-valor",
+        "value": "1.285,50"
+      },
+      {
+        "id": "extract-descricao",
+        "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+      }
+    ],
+    "bannerRgInputValue": "8417",
+    "renderedPdfPages": 2
+  },
+  "databaseInvariantsFase2B": {
+    "newDocumentsSavedInEtapa7": 0,
+    "totalDocumentsInClonedDb": 1,
+    "preservedDoc003Id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "financialTransactions": 0,
+    "originalAuditEventsPreserved": true,
+    "previousReviewPermanentlyInvalidated": true,
+    "restorationDidNotReactivateOldReview": true,
+    "queuePaused": true,
+    "phase": "revisao_invalidada_aguardando_nova_leitura"
+  },
+  "architectureComparisonManualVsAutonomousCloud": {
+    "disclaimer": "A barreira de revisão em labs/wca-ged/etapa7-controls.ts NÃO é uma integração autônoma com serviço ChatGPT em nuvem. A skill/procedimento define a regra operacional, não prova serviço externo conectado.",
+    "currentCoordinatedReviewInConversation": {
+      "howItWorks": "O executor local captura páginas do PDF no visualizador e campos do formulário, publica evidências sanitizadas, pausa a fila e aguarda o parecer manual/independente do ChatGPT nesta conversa. A aprovação documental e a permissão de inserção são registradas fora do navegador como arquivo local vinculado ao SHA-256 do PDF e digest canônico dos campos.",
+      "limitations": "Exige intervenção explícita por documento nesta conversa, roda em laboratório efêmero local (sem serviço 24/7) e não há assinatura criptográfica emitida por um backend externo do ChatGPT."
+    },
+    "autonomousContinuousCloudReview": {
+      "whatAlreadyExistsInLab": [
+        "Cálculo de digest canônico dos campos + hash SHA-256 do PDF e trava de invalidação irreversível após alteração de campo",
+        "Bloqueio server-side em POST /api/documents que rejeita autoaprovação do cliente (HTTP 403) e divergências de órgão/documento/campos (HTTP 412)",
+        "Trava de executor único em memória (HTTP 409) e modelo de estados da Central em português com pausa/retomada e totais separados"
+      ],
+      "whatIsMissingForAutonomousCloud": [
+        "Orquestrador/serviço contínuo em nuvem com fila durável (banco/broker) e trava distribuída entre instâncias (lock em memória não vale para múltiplos workers)",
+        "Cliente autenticado de revisão externa (API/serviço de revisão independente com credenciais gerenciadas, orçamento/custos aprovados e política de privacidade de documentos reais)",
+        "Assinatura criptográfica verificável (ex.: HMAC/JWS com chave gerenciada fora do executor) para provar origem real do parecer em vez de arquivo JSON local gravado pelo supervisor",
+        "Integração real com Google Drive (leitura/movimentação de pastas sem perda), armazenamento real (GCS/B2) e autenticação/RBAC reais de usuários",
+        "Observabilidade, retry/dead-letter queue, alertas operacionais e testes reais de recuperação/DR fora do laboratório efêmero"
+      ]
+    }
+  },
+  "requirementsTraceabilityMatrixImplementedVsTested": [
+    {
+      "req": 1,
+      "title": "Escopo órgão/tipo/exercício/pasta/executor único",
+      "implemented": "Parcial (escopo travado por run + trava de executor único em memória HTTP 409 + validação de companyId no gate)",
+      "tested": "Testado parcialmente (bloqueio de órgão divergente HTTP 412 provado em N3; concorrência multiusuário real e troca entre múltiplos órgãos reais NÃO testados)",
+      "nextConcreteTest": "Executar ensaio controlado com dois órgãos fictícios distintos na mesma base e duas requisições POST simultâneas reais",
+      "impedimentIfNotImplemented": "Trava distribuída entre múltiplos processos/instâncias não implementada (escopo de arquitetura contínua em nuvem)"
+    },
+    {
+      "req": 2,
+      "title": "Conservar PDFs originais e leitura no visualizador do WCA",
+      "implemented": "Implementado na cópia privada (PdfPreviewPanel + validação SHA-256)",
+      "tested": "Testado para DOC-003 e DOC-004 (2 páginas capturadas e lidas visualmente pelo ChatGPT)",
+      "nextConcreteTest": "Confirmar download binário nativo e renderização de 2 páginas pós-salvamento de DOC-004 na próxima fase autorizada",
+      "impedimentIfNotImplemented": null
+    },
+    {
+      "req": 3,
+      "title": "Conferência de campos essenciais e zeros iniciais",
+      "implemented": "Implementado na cópia privada (formulário + preservação literal 00042 + faixa RG corrigida e sincronizada)",
+      "tested": "Testado em pré-salvamento (Fase 2A e restauração na Fase 2B); persistência no banco pendente da próxima fase",
+      "nextConcreteTest": "Salvar DOC-004 após nova autorização e verificar 00042, RG 8417 e demais campos no PostgreSQL, acervo e Conferência",
+      "impedimentIfNotImplemented": null
+    },
+    {
+      "req": 4,
+      "title": "Fonte documental própria, total/líquido, histórico em 2 páginas sem rodapés",
+      "implemented": "Parcial (fluxo de Empenho em 2 páginas implementado; sem lógica específica de OP/retenções exercitada)",
+      "tested": "Testado em pré-salvamento para Empenho em 2 páginas (DOC-004); OP avulsa e distinção valor bruto/líquido NÃO testados",
+      "nextConcreteTest": "Criar ensaio fictício dedicado de Ordem de Pagamento (OP) com retenção/valor bruto vs. líquido",
+      "impedimentIfNotImplemented": "Lote de homologação atual contém apenas Empenho; OP não foi incluída neste escopo"
+    },
+    {
+      "req": 5,
+      "title": "Distinção Empenho, OP e extraorçamentário",
+      "implemented": "Existente no código-base do WCA (não alterado para OP/extra/múltiplos empenhos nesta rodada)",
+      "tested": "NÃO TESTADO para OP avulsa, extraorçamentário e PDFs mistos / múltiplos empenhos em um PDF",
+      "nextConcreteTest": "Montar 3 PDFs fictícios dedicados (1 OP avulsa, 1 extraorçamentário e 1 PDF misto com 2 empenhos) em lote futuro específico",
+      "impedimentIfNotImplemented": "Fora do escopo autorizado da Etapa 7 (focada em 1 Empenho inédito + barreira de revisão)"
+    },
+    {
+      "req": 6,
+      "title": "Duplicidade por identidade documental e preservação sem excluir/reindexar",
+      "implemented": "Parcial (preservação de DOC-003 ativa; regra de deduplicação no novo ciclo ainda não exercitada)",
+      "tested": "NÃO TESTADO para repetição do DOC-004 (DOC-003 permanece preservado sem exclusão/reindexação)",
+      "nextConcreteTest": "Na fase seguinte autorizada, salvar DOC-004 uma vez e repetir tentativa/recuperação provando que não duplica registro",
+      "impedimentIfNotImplemented": null
+    },
+    {
+      "req": 7,
+      "title": "Bloquear salvamento sem revisão, revisão vencida, órgão/PDF divergente, autoaprovação; 0 lançamentos",
+      "implemented": "Implementado na cópia privada (etapa7-controls.ts com invalidação irreversível e 0 transações)",
+      "tested": "TESTADO (N1 sem revisão, N2/N2b autoaprovação HTTP 403, N3 órgão divergente, N4 outro PDF, N5 alteração de campo invalidando permanentemente, N6 restauração sem reativação, 0 lançamentos)",
+      "nextConcreteTest": "Confirmar 0 transações também após o salvamento autorizado real de DOC-004",
+      "impedimentIfNotImplemented": "Assinatura criptográfica externa de serviço autônomo em nuvem não implementada (barreira é local de homologação)"
+    },
+    {
+      "req": 8,
+      "title": "Confirmação observável pós-salvamento e falha/retomada",
+      "implemented": "Implementado no harness/Central para o ciclo da Etapa 7",
+      "tested": "NÃO TESTADO ainda para DOC-004 (0 novos documentos salvos na Etapa 7 até aqui)",
+      "nextConcreteTest": "Após autorização única de inserção, salvar DOC-004, simular falha pós-salvamento e validar recuperação sem duplicidade",
+      "impedimentIfNotImplemented": null
+    },
+    {
+      "req": 9,
+      "title": "Controle por documento/pasta com totais separados e pasta não concluída com pendência",
+      "implemented": "Implementado na Central (/central) com 4 totais separados",
+      "tested": "Testado nas Fases 1, 2A e 2B (4 PDFs, 1 salvo, 1 anexo, 0 lançamentos; PASTA-A/B pendentes)",
+      "nextConcreteTest": "Confirmar transição dos totais para 2 salvos / 2 anexos / 0 lançamentos somente após salvamento autorizado de DOC-004",
+      "impedimentIfNotImplemented": "Integração/movimentação de pastas no Google Drive real não implementada por restrição de isolamento"
+    },
+    {
+      "req": 10,
+      "title": "Central integrada com fases em português, pausa/retomada e pendências",
+      "implemented": "Implementado em final-lab.tsx + etapa7-controls.ts",
+      "tested": "Testado em pausa/invalidação (03-central-revisao-antiga-invalida-pausada.png); retomada até Salvo e confirmado pendente",
+      "nextConcreteTest": "Executar retomada autorizada e confirmar transição até Salvo e confirmado na próxima fase",
+      "impedimentIfNotImplemented": null
+    },
+    {
+      "req": 11,
+      "title": "Resolver 3 defeitos diagnosticados + 3 achados adicionais + sem receita indevida",
+      "implemented": "Implementado nos 3 arquivos da cópia privada (42/45 arquivos baseline intactos)",
+      "tested": "Testado para Conferência, SHA-256 64 chars, Histórico de Lotes retificado (Etapa 6), faixa RG e Central; prevenção de receita em DOC-004 persistido pendente do salvamento",
+      "nextConcreteTest": "Verificar classificacaoAuto=null e lancamentoSugerido=null no DOC-004 salvo no PostgreSQL na próxima fase",
+      "impedimentIfNotImplemented": null
+    },
+    {
+      "req": 12,
+      "title": "Preservar baseline, histórico anterior e declarar limites reais",
+      "implemented": "Implementado (diretórios/commits exclusivos, inventário atualizado, 0 sobrescritas)",
+      "tested": "Testado (Etapa 6, Fase 1 e Fase 2A intactas; DOC-001/002/003 preservados)",
+      "nextConcreteTest": "Manter integridade de todos os commits anteriores ao publicar a fase final de salvamento",
+      "impedimentIfNotImplemented": "Drive real, auth real, GCS/B2 real, IA externa, operação contínua 24/7 e DR real permanecem NÃO implementados e NÃO demonstrados por proibição expressa do laboratório"
+    }
+  ]
+}
