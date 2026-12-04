@@ -1,0 +1,404 @@
+{
+  "item1SqlReadFixed": {
+    "realCausePreserved": "Na Fase 3, a consulta auxiliar do supervisor usava ORDER BY created_at, id quando a coluna real na tabela documents é data_upload. Isso foi um defeito real do supervisor, agora corrigido e testado por leitura sem repetir inclusão.",
+    "snapshot": {
+      "documentsCount": 2,
+      "documentIds": [
+        "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+        "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+      ],
+      "transactionsCount": 0,
+      "loteSalvarEvents": 2,
+      "lotePularEvents": 2
+    }
+  },
+  "item3PersistentQueueDb": {
+    "migratedFromEtapa7": {
+      "runs": 1,
+      "items": 4,
+      "reviews": 2,
+      "events": 5
+    },
+    "mainQueuePausedByDefault": true,
+    "externalActivationEnabled": false,
+    "pausedAcquisitionAttempt": {
+      "acquired": false,
+      "reason": "FILA_PAUSADA"
+    },
+    "simultaneousWorkersTest": {
+      "workerA": {
+        "acquired": true,
+        "reason": null
+      },
+      "workerB": {
+        "acquired": false,
+        "reason": "NENHUM_ITEM_DISPONIVEL_OU_BLOQUEADO_POR_OUTRO_EXECUTOR"
+      },
+      "exactlyOneWinner": true,
+      "winner": "worker-A"
+    },
+    "crashAndRecoveryTest": {
+      "simulatedCrashOf": "worker-A",
+      "recoveredBy": "worker-B",
+      "attemptCountAfterRecovery": 2,
+      "zeroOverlapAndZeroDuplication": true
+    }
+  },
+  "item4DocumentIdentityDuplicateGuard": {
+    "sqlCheckSameHashAndIds": {
+      "duplicate": true,
+      "matchedBy": "IDENTIDADE_COMPOSTA_E_HASH",
+      "existingDocument": {
+        "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+        "company_id": "lab-orgao-alfa",
+        "tipo_documento": "Empenho",
+        "ano_processo": "2099",
+        "numero_empenho": "00042",
+        "reg_numero": "8417",
+        "numero_processo": "000042",
+        "hash_arquivo": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+        "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf"
+      }
+    },
+    "sqlCheckIdsOnly": {
+      "duplicate": true,
+      "matchedBy": "IDENTIDADE_DOCUMENTAL_COMPOSTA",
+      "existingDocument": {
+        "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+        "company_id": "lab-orgao-alfa",
+        "tipo_documento": "Empenho",
+        "ano_processo": "2099",
+        "numero_empenho": "00042",
+        "reg_numero": "8417",
+        "numero_processo": "000042",
+        "hash_arquivo": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+        "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf"
+      }
+    },
+    "nonFalsePositiveDifferentIdsSameCredorValue": {
+      "duplicate": false,
+      "matchedBy": null,
+      "existingDocument": null
+    },
+    "nonFalsePositiveOtherCompany": {
+      "duplicate": false,
+      "matchedBy": null,
+      "existingDocument": null
+    },
+    "httpServerGuardWithFreshTestAuth": {
+      "status": 409,
+      "body": {
+        "code": "DUPLICIDADE_DOCUMENTAL_BLOQUEADA",
+        "existingDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+        "message": "Documento já existente para esta identidade documental; repetição bloqueada."
+      }
+    },
+    "httpServerGuardWithSimulatedReview": {
+      "status": 403,
+      "body": {
+        "code": "REVISAO_SIMULADA_NAO_AUTORIZA_SALVAMENTO_NATIVO",
+        "message": "Bloqueado: teste de protocolo simulado nunca autoriza inclusão definitiva no acervo nativo."
+      }
+    },
+    "doc004UntouchedAndNotDuplicated": true
+  },
+  "item5CloudReviewProtocolDisabledExternal": {
+    "externalCallsEnabled": false,
+    "externalCallAttemptResult": "EXTERNAL_REVIEW_DISABLED: chamadas externas pagas estão desativadas nesta homologação privada.",
+    "simulatedProtocolTestsOnly": true,
+    "note": "Todos os testes abaixo usam respostas SIMULADAS com segredo efêmero em memória (nunca publicado) e NUNCA autorizam salvamento nativo.",
+    "results": {
+      "validSimulatedResponseBlockedFromNativeSave": {
+        "accepted": true,
+        "code": "PROTOCOLO_SIMULADO_VALIDADO_SALVAMENTO_NATIVO_BLOQUEADO",
+        "canAuthorizeNativeSave": false,
+        "nativeSaveBlockReason": "SIMULATED_REVIEW_CANNOT_AUTHORIZE_NATIVE_SAVE"
+      },
+      "replayRejected": {
+        "accepted": false,
+        "code": "REPETICAO_TOKEN_REJEITADA",
+        "canAuthorizeNativeSave": false
+      },
+      "invalidSignatureRejected": {
+        "accepted": false,
+        "code": "ASSINATURA_INVALIDA",
+        "canAuthorizeNativeSave": false
+      },
+      "missingPageRejected": {
+        "accepted": false,
+        "code": "PAGINAS_INCOMPLETAS_NA_REVISAO",
+        "canAuthorizeNativeSave": false
+      },
+      "postReviewFieldChangeInvalidated": {
+        "accepted": false,
+        "code": "REVISAO_INVALIDADA_POR_ALTERACAO_POSTERIOR",
+        "canAuthorizeNativeSave": false
+      },
+      "timeoutHandledWithoutRepeatSave": {
+        "scenario": "SIMULATED_TIMEOUT",
+        "handledBy": "PAUSAR_E_CONSULTAR_SEM_REPETIR_GRAVACAO",
+        "nativeSaveTriggered": false
+      },
+      "unavailable503HandledWithPause": {
+        "scenario": "SIMULATED_HTTP_503_UNAVAILABLE",
+        "handledBy": "PAUSAR_FILA_AGUARDAR_DISPONIBILIDADE",
+        "nativeSaveTriggered": false
+      }
+    }
+  },
+  "item6FutureIoAdaptersAndFolderCompletion": {
+    "externalAdaptersDisabled": {
+      "googleDriveReal": {
+        "blocked": true,
+        "adapter": "googleDriveReal",
+        "code": "INTEGRACAO_EXTERNA_DESATIVADA",
+        "reason": "Desativado na homologação privada; exige OAuth/Service Account e autorização formal."
+      },
+      "objectStorageRealGcsB2": {
+        "blocked": true,
+        "adapter": "objectStorageRealGcsB2",
+        "code": "INTEGRACAO_EXTERNA_DESATIVADA",
+        "reason": "Desativado na homologação privada; usando adaptador local SIMULADO."
+      },
+      "authenticationRealWca": {
+        "blocked": true,
+        "adapter": "authenticationRealWca",
+        "code": "INTEGRACAO_EXTERNA_DESATIVADA",
+        "reason": "Desativado na homologação privada; usando sessão local isolada de laboratório."
+      }
+    },
+    "originalPreservationCheck": {
+      "file": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+      "bytes": 3095,
+      "expectedSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+      "actualSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+      "preserved": true
+    },
+    "folderCompletionTests": {
+      "pastaAPendingBlocked": {
+        "folder": "LOTE-FICTICIO/PASTA-A",
+        "eligibleForLocalCompletion": false,
+        "externalDriveMoveExecuted": false,
+        "externalDriveEnabled": false,
+        "blockingReasons": [
+          "PENDENCIA_ABERTA:DOC-FICTICIO-001.pdf(pendente_impedimento_documental)"
+        ],
+        "totals": {
+          "total": 1,
+          "confirmed": 0,
+          "pending": 1,
+          "uncertain": 0,
+          "missingLink": 0,
+          "corruptedOriginal": 0
+        }
+      },
+      "pastaUncertainBlocked": {
+        "folder": "LOTE-TESTE/PASTA-INCERTA",
+        "eligibleForLocalCompletion": false,
+        "externalDriveMoveExecuted": false,
+        "externalDriveEnabled": false,
+        "blockingReasons": [
+          "RESULTADO_INCERTO:DOC-TESTE.pdf"
+        ],
+        "totals": {
+          "total": 1,
+          "confirmed": 0,
+          "pending": 0,
+          "uncertain": 1,
+          "missingLink": 0,
+          "corruptedOriginal": 0
+        }
+      },
+      "pastaDConfirmedEligibleLocalOnly": {
+        "folder": "LOTE-FICTICIO-ETAPA7/PASTA-D",
+        "eligibleForLocalCompletion": true,
+        "externalDriveMoveExecuted": false,
+        "externalDriveEnabled": false,
+        "blockingReasons": [],
+        "totals": {
+          "total": 1,
+          "confirmed": 1,
+          "pending": 0,
+          "uncertain": 0,
+          "missingLink": 0,
+          "corruptedOriginal": 0
+        }
+      }
+    }
+  },
+  "item7ConsolidatedRulesAndMultiOrgIsolation": {
+    "fixturesAnalysis": [
+      {
+        "folder": "LOTE-ETAPA8/PASTA-E-OP",
+        "fileName": "DOC-FICTICIO-005-OP-AVULSA.pdf",
+        "bytes": 3256,
+        "sha256": "261ad8f6d4f08d875c8c683351516119a1e6fbf54552149830b6d9ed1fc65704",
+        "pageCount": 2,
+        "pageMap": [
+          {
+            "pageNumber": 1,
+            "detectedKind": "OP",
+            "empenhoRef": "00042/2099",
+            "opRef": "00018/2099",
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO ALFA"
+          },
+          {
+            "pageNumber": 2,
+            "detectedKind": "OP",
+            "empenhoRef": null,
+            "opRef": null,
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO ALFA - Exercicio: 2099"
+          }
+        ],
+        "controlledRuleDecision": {
+          "rule": "OP_AVULSA_VALOR_LIQUIDO_E_VINCULO_EMPENHO",
+          "valorBruto": "1.285,50",
+          "retencoes": "205,68",
+          "valorLiquidoEsperado": "1.079,82",
+          "empenhoRef": "00042/2099",
+          "empenhoExistsInDb": true
+        }
+      },
+      {
+        "folder": "LOTE-ETAPA8/PASTA-F-EXTRA",
+        "fileName": "DOC-FICTICIO-006-EXTRAORCAMENTARIO.pdf",
+        "bytes": 1870,
+        "sha256": "a0475539474b367b900b1a2c852287e9679fa1cc69cb35f2b1d40c9668456de2",
+        "pageCount": 1,
+        "pageMap": [
+          {
+            "pageNumber": 1,
+            "detectedKind": "EXTRAORCAMENTARIO",
+            "empenhoRef": null,
+            "opRef": null,
+            "extraRef": "00015/2099",
+            "orgaoDetected": "ORGAO FICTICIO ALFA"
+          }
+        ],
+        "controlledRuleDecision": {
+          "rule": "EXTRAORCAMENTARIO_MODULO_PROPRIO_SEM_TRANSACAO_FINANCEIRA",
+          "expectedTransactionsDelta": 0
+        }
+      },
+      {
+        "folder": "LOTE-ETAPA8/PASTA-G-MISTO",
+        "fileName": "DOC-FICTICIO-007-MISTO-NE-OP.pdf",
+        "bytes": 3080,
+        "sha256": "6785926c5667733823630766031a461725e03401e18e4a01fee9e3b8386c1148",
+        "pageCount": 2,
+        "pageMap": [
+          {
+            "pageNumber": 1,
+            "detectedKind": "EMPENHO",
+            "empenhoRef": "00043/2099",
+            "opRef": null,
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO ALFA"
+          },
+          {
+            "pageNumber": 2,
+            "detectedKind": "OP",
+            "empenhoRef": "00043/2099",
+            "opRef": "00019/2099",
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO ALFA"
+          }
+        ],
+        "controlledRuleDecision": {
+          "blockedSingleRecordSave": true,
+          "code": "PDF_MISTO_NE_E_OP_EXIGE_SEPARACAO_OU_TRATAMENTO_ESPECIFICO",
+          "integrityPreserved": true
+        }
+      },
+      {
+        "folder": "LOTE-ETAPA8/PASTA-H-DOIS-EMPENHOS",
+        "fileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+        "bytes": 2902,
+        "sha256": "0eb57690bf32ccc0159fc64b24c42c761ead0ed0251f4b95f87d0dd74a0b5fc9",
+        "pageCount": 2,
+        "pageMap": [
+          {
+            "pageNumber": 1,
+            "detectedKind": "EMPENHO",
+            "empenhoRef": "00044/2099",
+            "opRef": null,
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO ALFA"
+          },
+          {
+            "pageNumber": 2,
+            "detectedKind": "EMPENHO",
+            "empenhoRef": "00045/2099",
+            "opRef": null,
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO ALFA"
+          }
+        ],
+        "controlledRuleDecision": {
+          "blockedSingleRecordSave": true,
+          "code": "PDF_MULTIPLOS_EMPENHOS_EXIGE_MAPEAMENTO_SEPARADO",
+          "distinctEmpenhos": [
+            "00044/2099",
+            "00045/2099"
+          ],
+          "integrityPreserved": true
+        }
+      },
+      {
+        "folder": "LOTE-ETAPA8/PASTA-I-ORGAO-BETA",
+        "fileName": "DOC-FICTICIO-009-ORGAO-BETA-EMPENHO.pdf",
+        "bytes": 1743,
+        "sha256": "44b912b5424eac5e96e33f29a19d71d968e0d9666fe85d0d337155ecd71d5c88",
+        "pageCount": 1,
+        "pageMap": [
+          {
+            "pageNumber": 1,
+            "detectedKind": "EMPENHO",
+            "empenhoRef": "00001/2099",
+            "opRef": null,
+            "extraRef": null,
+            "orgaoDetected": "ORGAO FICTICIO BETA"
+          }
+        ],
+        "controlledRuleDecision": {
+          "rule": "SEGUNDO_ORGAO_FICTICIO_ISOLADO",
+          "expectedCompanyId": "lab-orgao-beta"
+        }
+      }
+    ],
+    "crossOrgConcurrentTests": [
+      {
+        "worker": "cross-org-1",
+        "status": 409,
+        "body": {
+          "code": "AUTORIZACAO_JA_CONSUMIDA",
+          "message": "Autorização única já consumida para este documento; consulte o registro existente e nunca repita a gravação.",
+          "consumedAt": "2026-12-04T18:39:21.089Z",
+          "consumedDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+        }
+      },
+      {
+        "worker": "cross-org-2-concurrent",
+        "status": 409,
+        "body": {
+          "code": "AUTORIZACAO_JA_CONSUMIDA",
+          "message": "Autorização única já consumida para este documento; consulte o registro existente e nunca repita a gravação.",
+          "consumedAt": "2026-12-04T18:39:21.089Z",
+          "consumedDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+        }
+      }
+    ]
+  },
+  "nativeTablesUntouchedInvariant": {
+    "documentsCount": 2,
+    "documentIds": [
+      "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+    ],
+    "transactionsCount": 0,
+    "loteSalvarEvents": 2,
+    "lotePularEvents": 2
+  }
+}

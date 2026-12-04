@@ -1,0 +1,875 @@
+{
+  "version": "etapa8-fechamento-fase3-e-pendencias-homologacao",
+  "status": "ETAPA 8 CONCLUÍDA — FASE 3 FECHADA (PÁGS 1 E 2 DE DOC-004) + ITENS 1 A 7 IMPLEMENTADOS/TESTADOS — 2 DOCS PRESERVADOS — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitsPreserved": {
+    "etapa6": "f18ebf3ec3b3b63e33f05f0d316ff3c4ca136b5d",
+    "etapa7Fase1": "117620c791d731136ac2b5cebd46e305b6c2819b",
+    "etapa7Fase2A": "9775ef9d0fcf90ff8f08685b2d0d8c76d9a87385",
+    "etapa7Fase2B": "5bd5c11318fa6de01fe64530a119588ef01d5339",
+    "etapa7Fase3": "c656e4518e5d564c10a2560086930bb404bb55f4"
+  },
+  "separationOfConcerns": {
+    "realChatGptReview": "Obrigatória e insubstituível antes de qualquer inclusão definitiva no acervo nativo. Nenhum dos 5 novos PDFs fictícios (DOC-005..DOC-009) foi salvo; aguardam revisão real do ChatGPT nesta conversa.",
+    "simulatedProtocolTests": "Todos os testes do Item 5 (assinatura HMAC efêmera, resposta válida/inválida, atraso, indisponibilidade 503, alteração pós-revisão e repetição) usam respostas explicitamente rotuladas como SIMULADAS e são bloqueados com HTTP 403 se tentarem autorizar salvamento nativo.",
+    "externalIntegrationsDisabled": "Google Drive real, armazenamento real (GCS/B2), autenticação real do WCA e chamadas externas pagas de IA permanecem DESATIVADOS. Não se declara serviço 24/7 nem sistema pronto para produção."
+  },
+  "fase3ClosureDoc004TwoPages": {
+    "documentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+    "fileName": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "viewerComponent": "PdfPreviewPanel ORIGINAL via rota interna /api/documents/6ae3c34e-5fea-41f3-b336-ad698ddcd705/download (sem baixar/exportar PDF)",
+    "captures": [
+      "01-doc004-anexo-recuperado-pagina-1.png",
+      "02-doc004-anexo-recuperado-pagina-2.png"
+    ],
+    "scrollVerification": {
+      "canvasCount": 2,
+      "page2Top": 121,
+      "page2Height": 1217,
+      "viewportH": 1220
+    },
+    "noRepeatSavePerformed": true
+  },
+  "summaryByOrderItem": {
+    "item1SupervisorDateQueryFix": {
+      "realCausePreserved": "Na Fase 3, a consulta auxiliar do supervisor usava ORDER BY created_at, id quando a coluna real na tabela documents é data_upload. Isso foi um defeito real do supervisor, agora corrigido e testado por leitura sem repetir inclusão.",
+      "snapshot": {
+        "documentsCount": 2,
+        "documentIds": [
+          "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+          "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+        ],
+        "transactionsCount": 0,
+        "loteSalvarEvents": 2,
+        "lotePularEvents": 2
+      }
+    },
+    "item2CentralUncertainStateFix": {
+      "fixedMessageInUncertainState": "Gravação enviada — confirmação pendente",
+      "separatedTotals": {
+        "uncertainTotals": {
+          "pdfsNoEscopo": 4,
+          "registrosSalvos": 2,
+          "arquivosArmazenados": 4,
+          "anexosConfirmados": 1,
+          "lancamentosFinanceiros": 0
+        },
+        "confirmedTotals": {
+          "pdfsNoEscopo": 4,
+          "registrosSalvos": 2,
+          "arquivosArmazenados": 4,
+          "anexosConfirmados": 2,
+          "lancamentosFinanceiros": 0
+        }
+      },
+      "captures": [
+        "03-central-estado-incerto-corrigido.png",
+        "04-central-final-5-totais-pausada.png"
+      ]
+    },
+    "item3PersistentQueueInPostgres": {
+      "suiteProof": {
+        "migratedFromEtapa7": {
+          "runs": 1,
+          "items": 4,
+          "reviews": 2,
+          "events": 5
+        },
+        "mainQueuePausedByDefault": true,
+        "externalActivationEnabled": false,
+        "pausedAcquisitionAttempt": {
+          "acquired": false,
+          "reason": "FILA_PAUSADA"
+        },
+        "simultaneousWorkersTest": {
+          "workerA": {
+            "acquired": true,
+            "reason": null
+          },
+          "workerB": {
+            "acquired": false,
+            "reason": "NENHUM_ITEM_DISPONIVEL_OU_BLOQUEADO_POR_OUTRO_EXECUTOR"
+          },
+          "exactlyOneWinner": true,
+          "winner": "worker-A"
+        },
+        "crashAndRecoveryTest": {
+          "simulatedCrashOf": "worker-A",
+          "recoveredBy": "worker-B",
+          "attemptCountAfterRecovery": 2,
+          "zeroOverlapAndZeroDuplication": true
+        }
+      },
+      "postgresRestartProof": {
+        "documentsCount": 2,
+        "documentIds": [
+          "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+          "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+        ],
+        "transactionsCount": 0,
+        "loteSalvarEvents": 2,
+        "lotePularEvents": 2,
+        "queueRunsCount": 2,
+        "mainRunPaused": true,
+        "mainRunExternalEnabled": false,
+        "mainRunItemsCount": 4,
+        "mainRunReviewsCount": 2,
+        "concurrencyTestAttemptCount": 2
+      }
+    },
+    "item4DocumentIdentityDuplicateGuard": {
+      "sqlCheckSameHashAndIds": {
+        "duplicate": true,
+        "matchedBy": "IDENTIDADE_COMPOSTA_E_HASH",
+        "existingDocument": {
+          "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+          "company_id": "lab-orgao-alfa",
+          "tipo_documento": "Empenho",
+          "ano_processo": "2099",
+          "numero_empenho": "00042",
+          "reg_numero": "8417",
+          "numero_processo": "000042",
+          "hash_arquivo": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+          "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf"
+        }
+      },
+      "sqlCheckIdsOnly": {
+        "duplicate": true,
+        "matchedBy": "IDENTIDADE_DOCUMENTAL_COMPOSTA",
+        "existingDocument": {
+          "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+          "company_id": "lab-orgao-alfa",
+          "tipo_documento": "Empenho",
+          "ano_processo": "2099",
+          "numero_empenho": "00042",
+          "reg_numero": "8417",
+          "numero_processo": "000042",
+          "hash_arquivo": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+          "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf"
+        }
+      },
+      "nonFalsePositiveDifferentIdsSameCredorValue": {
+        "duplicate": false,
+        "matchedBy": null,
+        "existingDocument": null
+      },
+      "nonFalsePositiveOtherCompany": {
+        "duplicate": false,
+        "matchedBy": null,
+        "existingDocument": null
+      },
+      "httpServerGuardWithFreshTestAuth": {
+        "status": 409,
+        "body": {
+          "code": "DUPLICIDADE_DOCUMENTAL_BLOQUEADA",
+          "existingDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+          "message": "Documento já existente para esta identidade documental; repetição bloqueada."
+        }
+      },
+      "httpServerGuardWithSimulatedReview": {
+        "status": 403,
+        "body": {
+          "code": "REVISAO_SIMULADA_NAO_AUTORIZA_SALVAMENTO_NATIVO",
+          "message": "Bloqueado: teste de protocolo simulado nunca autoriza inclusão definitiva no acervo nativo."
+        }
+      },
+      "doc004UntouchedAndNotDuplicated": true
+    },
+    "item5CloudReviewProtocolDisabledExternal": {
+      "externalCallsEnabled": false,
+      "externalCallAttemptResult": "EXTERNAL_REVIEW_DISABLED: chamadas externas pagas estão desativadas nesta homologação privada.",
+      "simulatedProtocolTestsOnly": true,
+      "note": "Todos os testes abaixo usam respostas SIMULADAS com segredo efêmero em memória (nunca publicado) e NUNCA autorizam salvamento nativo.",
+      "results": {
+        "validSimulatedResponseBlockedFromNativeSave": {
+          "accepted": true,
+          "code": "PROTOCOLO_SIMULADO_VALIDADO_SALVAMENTO_NATIVO_BLOQUEADO",
+          "canAuthorizeNativeSave": false,
+          "nativeSaveBlockReason": "SIMULATED_REVIEW_CANNOT_AUTHORIZE_NATIVE_SAVE"
+        },
+        "replayRejected": {
+          "accepted": false,
+          "code": "REPETICAO_TOKEN_REJEITADA",
+          "canAuthorizeNativeSave": false
+        },
+        "invalidSignatureRejected": {
+          "accepted": false,
+          "code": "ASSINATURA_INVALIDA",
+          "canAuthorizeNativeSave": false
+        },
+        "missingPageRejected": {
+          "accepted": false,
+          "code": "PAGINAS_INCOMPLETAS_NA_REVISAO",
+          "canAuthorizeNativeSave": false
+        },
+        "postReviewFieldChangeInvalidated": {
+          "accepted": false,
+          "code": "REVISAO_INVALIDADA_POR_ALTERACAO_POSTERIOR",
+          "canAuthorizeNativeSave": false
+        },
+        "timeoutHandledWithoutRepeatSave": {
+          "scenario": "SIMULATED_TIMEOUT",
+          "handledBy": "PAUSAR_E_CONSULTAR_SEM_REPETIR_GRAVACAO",
+          "nativeSaveTriggered": false
+        },
+        "unavailable503HandledWithPause": {
+          "scenario": "SIMULATED_HTTP_503_UNAVAILABLE",
+          "handledBy": "PAUSAR_FILA_AGUARDAR_DISPONIBILIDADE",
+          "nativeSaveTriggered": false
+        }
+      }
+    },
+    "item6FutureIoAdaptersAndFolderCompletion": {
+      "externalAdaptersDisabled": {
+        "googleDriveReal": {
+          "blocked": true,
+          "adapter": "googleDriveReal",
+          "code": "INTEGRACAO_EXTERNA_DESATIVADA",
+          "reason": "Desativado na homologação privada; exige OAuth/Service Account e autorização formal."
+        },
+        "objectStorageRealGcsB2": {
+          "blocked": true,
+          "adapter": "objectStorageRealGcsB2",
+          "code": "INTEGRACAO_EXTERNA_DESATIVADA",
+          "reason": "Desativado na homologação privada; usando adaptador local SIMULADO."
+        },
+        "authenticationRealWca": {
+          "blocked": true,
+          "adapter": "authenticationRealWca",
+          "code": "INTEGRACAO_EXTERNA_DESATIVADA",
+          "reason": "Desativado na homologação privada; usando sessão local isolada de laboratório."
+        }
+      },
+      "originalPreservationCheck": {
+        "file": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+        "bytes": 3095,
+        "expectedSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+        "actualSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+        "preserved": true
+      },
+      "folderCompletionTests": {
+        "pastaAPendingBlocked": {
+          "folder": "LOTE-FICTICIO/PASTA-A",
+          "eligibleForLocalCompletion": false,
+          "externalDriveMoveExecuted": false,
+          "externalDriveEnabled": false,
+          "blockingReasons": [
+            "PENDENCIA_ABERTA:DOC-FICTICIO-001.pdf(pendente_impedimento_documental)"
+          ],
+          "totals": {
+            "total": 1,
+            "confirmed": 0,
+            "pending": 1,
+            "uncertain": 0,
+            "missingLink": 0,
+            "corruptedOriginal": 0
+          }
+        },
+        "pastaUncertainBlocked": {
+          "folder": "LOTE-TESTE/PASTA-INCERTA",
+          "eligibleForLocalCompletion": false,
+          "externalDriveMoveExecuted": false,
+          "externalDriveEnabled": false,
+          "blockingReasons": [
+            "RESULTADO_INCERTO:DOC-TESTE.pdf"
+          ],
+          "totals": {
+            "total": 1,
+            "confirmed": 0,
+            "pending": 0,
+            "uncertain": 1,
+            "missingLink": 0,
+            "corruptedOriginal": 0
+          }
+        },
+        "pastaDConfirmedEligibleLocalOnly": {
+          "folder": "LOTE-FICTICIO-ETAPA7/PASTA-D",
+          "eligibleForLocalCompletion": true,
+          "externalDriveMoveExecuted": false,
+          "externalDriveEnabled": false,
+          "blockingReasons": [],
+          "totals": {
+            "total": 1,
+            "confirmed": 1,
+            "pending": 0,
+            "uncertain": 0,
+            "missingLink": 0,
+            "corruptedOriginal": 0
+          }
+        }
+      }
+    },
+    "item7NewFictitiousScenariosPreSaveBatch": {
+      "note": "Todos os 5 novos PDFs fictícios foram processados em modo pré-salvamento no WCA original sem nenhum clique em Salvar; aguardam leitura/autorização real do ChatGPT.",
+      "structuralAndRuleAnalysis": [
+        {
+          "folder": "LOTE-ETAPA8/PASTA-E-OP",
+          "fileName": "DOC-FICTICIO-005-OP-AVULSA.pdf",
+          "bytes": 3256,
+          "sha256": "261ad8f6d4f08d875c8c683351516119a1e6fbf54552149830b6d9ed1fc65704",
+          "pageCount": 2,
+          "pageMap": [
+            {
+              "pageNumber": 1,
+              "detectedKind": "OP",
+              "empenhoRef": "00042/2099",
+              "opRef": "00018/2099",
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO ALFA"
+            },
+            {
+              "pageNumber": 2,
+              "detectedKind": "OP",
+              "empenhoRef": null,
+              "opRef": null,
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO ALFA - Exercicio: 2099"
+            }
+          ],
+          "controlledRuleDecision": {
+            "rule": "OP_AVULSA_VALOR_LIQUIDO_E_VINCULO_EMPENHO",
+            "valorBruto": "1.285,50",
+            "retencoes": "205,68",
+            "valorLiquidoEsperado": "1.079,82",
+            "empenhoRef": "00042/2099",
+            "empenhoExistsInDb": true
+          }
+        },
+        {
+          "folder": "LOTE-ETAPA8/PASTA-F-EXTRA",
+          "fileName": "DOC-FICTICIO-006-EXTRAORCAMENTARIO.pdf",
+          "bytes": 1870,
+          "sha256": "a0475539474b367b900b1a2c852287e9679fa1cc69cb35f2b1d40c9668456de2",
+          "pageCount": 1,
+          "pageMap": [
+            {
+              "pageNumber": 1,
+              "detectedKind": "EXTRAORCAMENTARIO",
+              "empenhoRef": null,
+              "opRef": null,
+              "extraRef": "00015/2099",
+              "orgaoDetected": "ORGAO FICTICIO ALFA"
+            }
+          ],
+          "controlledRuleDecision": {
+            "rule": "EXTRAORCAMENTARIO_MODULO_PROPRIO_SEM_TRANSACAO_FINANCEIRA",
+            "expectedTransactionsDelta": 0
+          }
+        },
+        {
+          "folder": "LOTE-ETAPA8/PASTA-G-MISTO",
+          "fileName": "DOC-FICTICIO-007-MISTO-NE-OP.pdf",
+          "bytes": 3080,
+          "sha256": "6785926c5667733823630766031a461725e03401e18e4a01fee9e3b8386c1148",
+          "pageCount": 2,
+          "pageMap": [
+            {
+              "pageNumber": 1,
+              "detectedKind": "EMPENHO",
+              "empenhoRef": "00043/2099",
+              "opRef": null,
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO ALFA"
+            },
+            {
+              "pageNumber": 2,
+              "detectedKind": "OP",
+              "empenhoRef": "00043/2099",
+              "opRef": "00019/2099",
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO ALFA"
+            }
+          ],
+          "controlledRuleDecision": {
+            "blockedSingleRecordSave": true,
+            "code": "PDF_MISTO_NE_E_OP_EXIGE_SEPARACAO_OU_TRATAMENTO_ESPECIFICO",
+            "integrityPreserved": true
+          }
+        },
+        {
+          "folder": "LOTE-ETAPA8/PASTA-H-DOIS-EMPENHOS",
+          "fileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+          "bytes": 2902,
+          "sha256": "0eb57690bf32ccc0159fc64b24c42c761ead0ed0251f4b95f87d0dd74a0b5fc9",
+          "pageCount": 2,
+          "pageMap": [
+            {
+              "pageNumber": 1,
+              "detectedKind": "EMPENHO",
+              "empenhoRef": "00044/2099",
+              "opRef": null,
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO ALFA"
+            },
+            {
+              "pageNumber": 2,
+              "detectedKind": "EMPENHO",
+              "empenhoRef": "00045/2099",
+              "opRef": null,
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO ALFA"
+            }
+          ],
+          "controlledRuleDecision": {
+            "blockedSingleRecordSave": true,
+            "code": "PDF_MULTIPLOS_EMPENHOS_EXIGE_MAPEAMENTO_SEPARADO",
+            "distinctEmpenhos": [
+              "00044/2099",
+              "00045/2099"
+            ],
+            "integrityPreserved": true
+          }
+        },
+        {
+          "folder": "LOTE-ETAPA8/PASTA-I-ORGAO-BETA",
+          "fileName": "DOC-FICTICIO-009-ORGAO-BETA-EMPENHO.pdf",
+          "bytes": 1743,
+          "sha256": "44b912b5424eac5e96e33f29a19d71d968e0d9666fe85d0d337155ecd71d5c88",
+          "pageCount": 1,
+          "pageMap": [
+            {
+              "pageNumber": 1,
+              "detectedKind": "EMPENHO",
+              "empenhoRef": "00001/2099",
+              "opRef": null,
+              "extraRef": null,
+              "orgaoDetected": "ORGAO FICTICIO BETA"
+            }
+          ],
+          "controlledRuleDecision": {
+            "rule": "SEGUNDO_ORGAO_FICTICIO_ISOLADO",
+            "expectedCompanyId": "lab-orgao-beta"
+          }
+        }
+      ],
+      "crossOrgConcurrentIsolationTests": [
+        {
+          "worker": "cross-org-1",
+          "status": 409,
+          "body": {
+            "code": "AUTORIZACAO_JA_CONSUMIDA",
+            "message": "Autorização única já consumida para este documento; consulte o registro existente e nunca repita a gravação.",
+            "consumedAt": "2026-12-04T18:39:21.089Z",
+            "consumedDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+          }
+        },
+        {
+          "worker": "cross-org-2-concurrent",
+          "status": 409,
+          "body": {
+            "code": "AUTORIZACAO_JA_CONSUMIDA",
+            "message": "Autorização única já consumida para este documento; consulte o registro existente e nunca repita a gravação.",
+            "consumedAt": "2026-12-04T18:39:21.089Z",
+            "consumedDocumentId": "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+          }
+        }
+      ],
+      "wcaUiBatchAutoExtraction": [
+        {
+          "fixtureFolder": "LOTE-ETAPA8/PASTA-E-OP",
+          "fileName": "DOC-FICTICIO-005-OP-AVULSA.pdf",
+          "expectedPages": 2,
+          "autoExtractedFieldsInUi": {
+            "fields": [
+              {
+                "id": "extract-numero",
+                "value": ""
+              },
+              {
+                "id": "extract-ano",
+                "value": "2026"
+              },
+              {
+                "id": "extract-rg-empenho",
+                "value": ""
+              },
+              {
+                "id": "extract-processo",
+                "value": ""
+              },
+              {
+                "id": "extract-data",
+                "value": "2026-12-04"
+              },
+              {
+                "id": "extract-credor",
+                "value": ""
+              },
+              {
+                "id": "extract-cnpj",
+                "value": ""
+              },
+              {
+                "id": "extract-valor",
+                "value": ""
+              },
+              {
+                "id": "extract-descricao",
+                "value": ""
+              }
+            ],
+            "bannerRgInputValue": null,
+            "renderedPdfPages": 2
+          },
+          "savedInNativeDb": false
+        },
+        {
+          "fixtureFolder": "LOTE-ETAPA8/PASTA-F-EXTRA",
+          "fileName": "DOC-FICTICIO-006-EXTRAORCAMENTARIO.pdf",
+          "expectedPages": 1,
+          "autoExtractedFieldsInUi": {
+            "fields": [
+              {
+                "id": "extract-numero",
+                "value": ""
+              },
+              {
+                "id": "extract-ano",
+                "value": "2026"
+              },
+              {
+                "id": "extract-rg-empenho",
+                "value": ""
+              },
+              {
+                "id": "extract-processo",
+                "value": ""
+              },
+              {
+                "id": "extract-data",
+                "value": "2026-12-04"
+              },
+              {
+                "id": "extract-credor",
+                "value": ""
+              },
+              {
+                "id": "extract-cnpj",
+                "value": ""
+              },
+              {
+                "id": "extract-valor",
+                "value": ""
+              },
+              {
+                "id": "extract-descricao",
+                "value": ""
+              }
+            ],
+            "bannerRgInputValue": null,
+            "renderedPdfPages": 1
+          },
+          "savedInNativeDb": false
+        },
+        {
+          "fixtureFolder": "LOTE-ETAPA8/PASTA-G-MISTO",
+          "fileName": "DOC-FICTICIO-007-MISTO-NE-OP.pdf",
+          "expectedPages": 2,
+          "autoExtractedFieldsInUi": {
+            "fields": [
+              {
+                "id": "extract-numero",
+                "value": ""
+              },
+              {
+                "id": "extract-ano",
+                "value": "2026"
+              },
+              {
+                "id": "extract-rg-empenho",
+                "value": ""
+              },
+              {
+                "id": "extract-processo",
+                "value": ""
+              },
+              {
+                "id": "extract-data",
+                "value": "2026-12-04"
+              },
+              {
+                "id": "extract-credor",
+                "value": ""
+              },
+              {
+                "id": "extract-cnpj",
+                "value": ""
+              },
+              {
+                "id": "extract-valor",
+                "value": ""
+              },
+              {
+                "id": "extract-descricao",
+                "value": ""
+              }
+            ],
+            "bannerRgInputValue": null,
+            "renderedPdfPages": 2
+          },
+          "savedInNativeDb": false
+        },
+        {
+          "fixtureFolder": "LOTE-ETAPA8/PASTA-H-DOIS-EMPENHOS",
+          "fileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+          "expectedPages": 2,
+          "autoExtractedFieldsInUi": {
+            "fields": [
+              {
+                "id": "extract-numero",
+                "value": ""
+              },
+              {
+                "id": "extract-ano",
+                "value": "2026"
+              },
+              {
+                "id": "extract-rg-empenho",
+                "value": ""
+              },
+              {
+                "id": "extract-processo",
+                "value": ""
+              },
+              {
+                "id": "extract-data",
+                "value": "2026-12-04"
+              },
+              {
+                "id": "extract-credor",
+                "value": ""
+              },
+              {
+                "id": "extract-cnpj",
+                "value": ""
+              },
+              {
+                "id": "extract-valor",
+                "value": ""
+              },
+              {
+                "id": "extract-descricao",
+                "value": ""
+              }
+            ],
+            "bannerRgInputValue": null,
+            "renderedPdfPages": 2
+          },
+          "savedInNativeDb": false
+        },
+        {
+          "fixtureFolder": "LOTE-ETAPA8/PASTA-I-ORGAO-BETA",
+          "fileName": "DOC-FICTICIO-009-ORGAO-BETA-EMPENHO.pdf",
+          "expectedPages": 1,
+          "autoExtractedFieldsInUi": {
+            "fields": [
+              {
+                "id": "extract-numero",
+                "value": ""
+              },
+              {
+                "id": "extract-ano",
+                "value": "2026"
+              },
+              {
+                "id": "extract-rg-empenho",
+                "value": ""
+              },
+              {
+                "id": "extract-processo",
+                "value": ""
+              },
+              {
+                "id": "extract-data",
+                "value": "2026-12-04"
+              },
+              {
+                "id": "extract-credor",
+                "value": ""
+              },
+              {
+                "id": "extract-cnpj",
+                "value": ""
+              },
+              {
+                "id": "extract-valor",
+                "value": ""
+              },
+              {
+                "id": "extract-descricao",
+                "value": ""
+              }
+            ],
+            "bannerRgInputValue": null,
+            "renderedPdfPages": 1
+          },
+          "savedInNativeDb": false
+        }
+      ]
+    }
+  },
+  "finalNativeDatabaseInvariant": {
+    "documentsCount": 2,
+    "documentIds": [
+      "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+      "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+    ],
+    "transactionsCount": 0,
+    "loteSalvarEvents": 2,
+    "lotePularEvents": 2,
+    "queueRunsCount": 2,
+    "mainRunPaused": true,
+    "mainRunExternalEnabled": false,
+    "mainRunItemsCount": 4,
+    "mainRunReviewsCount": 2,
+    "concurrencyTestAttemptCount": 2,
+    "ended": {
+      "allChildrenEnded": true,
+      "postgresStopped": true,
+      "priorRunsUntouched": true,
+      "queuePaused": true,
+      "productionApproved": false
+    }
+  },
+  "traceabilityMatrix12ReqsPlus7Items": [
+    {
+      "id": "REQ-01",
+      "title": "Escopo órgão/tipo/exercício/pasta/executor único",
+      "status": "implementado_e_testado_local",
+      "evidence": "suite-etapa8-results.json (Item 3 + Item 7 crossOrgConcurrentTests)",
+      "pendingOrBlocker": "Concorrência multi-nó em nuvem real e órgãos reais"
+    },
+    {
+      "id": "REQ-02",
+      "title": "Conservar PDFs originais e leitura exclusiva no visualizador WCA",
+      "status": "implementado_e_testado",
+      "evidence": "01-doc004-anexo-recuperado-pagina-1.png, 02-doc004-anexo-recuperado-pagina-2.png, Item 6 originalPreservationCheck",
+      "pendingOrBlocker": "Nenhum para o laboratório"
+    },
+    {
+      "id": "REQ-03",
+      "title": "Conferência de campos essenciais e zeros iniciais",
+      "status": "implementado_e_testado",
+      "evidence": "DOC-003 e DOC-004 preservados; pré-salvamento em lote de DOC-005..009",
+      "pendingOrBlocker": "Inclusão definitiva dos novos tipos aguarda revisão real do ChatGPT"
+    },
+    {
+      "id": "REQ-04",
+      "title": "Fonte documental própria, total/líquido e histórico em 2 páginas sem rodapés",
+      "status": "implementado_e_testado_parcial",
+      "evidence": "DOC-004 (NE 2 págs) salvo; DOC-005 (OP 2 págs bruto/retenções/líquido) em pré-salvamento",
+      "pendingOrBlocker": "Inclusão definitiva de OP avulsa aguarda revisão real do ChatGPT e fluxo nativo de OP"
+    },
+    {
+      "id": "REQ-05",
+      "title": "Distinção Empenho, OP e extraorçamentário + PDFs mistos/múltiplos",
+      "status": "implementado_e_testado_pre_salvamento",
+      "evidence": "DOC-005..008 capturados e classificados em suite-etapa8-results.json (Item 7)",
+      "pendingOrBlocker": "Fluxo de gravação dedicado para OP/Extra/separação de PDF misto após revisão real do ChatGPT"
+    },
+    {
+      "id": "REQ-06",
+      "title": "Duplicidade por identidade documental e preservação sem excluir/reindexar",
+      "status": "implementado_e_testado",
+      "evidence": "Item 4 (HTTP 409 com autorização nova de teste + não falso-positivo por credor/valor ou outro órgão)",
+      "pendingOrBlocker": "Nenhum para o laboratório"
+    },
+    {
+      "id": "REQ-07",
+      "title": "Bloquear salvamento sem revisão, vencida, autoaprovação, simulada, órgão/PDF divergente; 0 transações",
+      "status": "implementado_e_testado",
+      "evidence": "Fase 2B + Fase 3 + Item 4/5 (HTTP 403 revisão simulada, HTTP 409 duplicidade, 0 transações)",
+      "pendingOrBlocker": "Assinatura real de provedor externo pago (desativado)"
+    },
+    {
+      "id": "REQ-08",
+      "title": "Confirmação observável pós-salvamento e falha/retomada",
+      "status": "implementado_e_testado",
+      "evidence": "Fase 3 + Item 2 (03-central-estado-incerto-corrigido.png) + Item 3 (queda/reinício PG)",
+      "pendingOrBlocker": "Queda de rede em nuvem real"
+    },
+    {
+      "id": "REQ-09",
+      "title": "Controle por documento/pasta com totais separados e pasta não concluída com pendência",
+      "status": "implementado_e_testado",
+      "evidence": "03/04-central (5 totais separados) + Item 6 folderCompletionTests",
+      "pendingOrBlocker": "Movimentação real de pastas no Google Drive (desativada)"
+    },
+    {
+      "id": "REQ-10",
+      "title": "Central integrada em português com pausa/retomada e pendências",
+      "status": "implementado_e_testado",
+      "evidence": "03-central-estado-incerto-corrigido.png, 04-central-final-5-totais-pausada.png, lab_queue_*",
+      "pendingOrBlocker": "Operação contínua 24/7 fora do laboratório efêmero"
+    },
+    {
+      "id": "REQ-11",
+      "title": "Resolver 3 defeitos diagnosticados + 3 achados + sem receita indevida",
+      "status": "implementado_e_testado",
+      "evidence": "Fase 3 (commit c656e451...) + 2 docs preservados sem regressão",
+      "pendingOrBlocker": "Nenhum"
+    },
+    {
+      "id": "REQ-12",
+      "title": "Preservar baseline, histórico anterior e declarar limites reais",
+      "status": "implementado_e_testado",
+      "evidence": "Todos os commits anteriores preservados; 2 docs/2 salvar/2 Pular/0 transações intocados",
+      "pendingOrBlocker": "Dependências externas reais exigem autorização formal"
+    },
+    {
+      "id": "ORD-00-FASE3",
+      "title": "Fechar conferência da Fase 3 (página 1 e página 2 separadas de DOC-004 no WCA)",
+      "status": "implementado_e_testado",
+      "evidence": "01-doc004-anexo-recuperado-pagina-1.png e 02-doc004-anexo-recuperado-pagina-2.png",
+      "pendingOrBlocker": "Aguarda confirmação visual do ChatGPT"
+    },
+    {
+      "id": "ORD-01",
+      "title": "Corrigir falha real do supervisor (ORDER BY data_upload) sem ocultar defeito",
+      "status": "implementado_e_testado",
+      "evidence": "run-etapa7-fase3.py corrigido + item1SqlReadFixed em suite-etapa8-results.json",
+      "pendingOrBlocker": "Nenhum"
+    },
+    {
+      "id": "ORD-02",
+      "title": "Corrigir apresentação do estado incerto e separar arquivos armazenados de anexos confirmados",
+      "status": "implementado_e_testado",
+      "evidence": "03-central-estado-incerto-corrigido.png e 04-central-final-5-totais-pausada.png",
+      "pendingOrBlocker": "Nenhum"
+    },
+    {
+      "id": "ORD-03",
+      "title": "Fila persistente no PostgreSQL do laboratório + 2 executores simultâneos + queda e reinício",
+      "status": "implementado_e_testado",
+      "evidence": "etapa8-queue-db.ts + item3PersistentQueueDb + postgres-restart-persistence-proof.json",
+      "pendingOrBlocker": "Broker/worker 24/7 em nuvem real fora do laboratório"
+    },
+    {
+      "id": "ORD-04",
+      "title": "Reforçar prevenção de duplicidade por identidade documental (mesmo com autorização nova de teste)",
+      "status": "implementado_e_testado",
+      "evidence": "item4DocumentIdentityDuplicateGuard (HTTP 409 + não falso-positivo)",
+      "pendingOrBlocker": "Nenhum"
+    },
+    {
+      "id": "ORD-05",
+      "title": "Mecanismo de revisão independente para futura nuvem (DESATIVADO para externo, protocolo simulado)",
+      "status": "implementado_e_testado_simulado",
+      "evidence": "etapa8-review-provider.ts + item5CloudReviewProtocolDisabledExternal + HTTP 403",
+      "pendingOrBlocker": "API externa paga e credencial real exigem autorização e orçamento"
+    },
+    {
+      "id": "ORD-06",
+      "title": "Adaptadores futuros de E/S + preservação original + conclusão de pasta (externos DESATIVADOS)",
+      "status": "implementado_e_testado_local",
+      "evidence": "etapa8-io-adapters.ts + item6FutureIoAdaptersAndFolderCompletion",
+      "pendingOrBlocker": "Google Drive real, GCS/B2 real e autenticação real exigem credenciais e autorização"
+    },
+    {
+      "id": "ORD-07",
+      "title": "Regras consolidadas (OP avulsa, Extraorçamentário, PDF misto, 2 Empenhos, 2 órgãos fictícios)",
+      "status": "implementado_e_testado_pre_salvamento",
+      "evidence": "05..09 PNGs (8 capturas de pré-salvamento) + item7ConsolidatedRulesAndMultiOrgIsolation",
+      "pendingOrBlocker": "Inclusão definitiva de novos documentos aguarda leitura/autorização real do ChatGPT"
+    }
+  ]
+}

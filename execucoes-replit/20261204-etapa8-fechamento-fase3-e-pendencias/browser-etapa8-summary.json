@@ -1,0 +1,266 @@
+{
+  "doc004PagesCheck": {
+    "canvasCount": 2,
+    "page2Top": 121,
+    "page2Height": 1217,
+    "viewportH": 1220
+  },
+  "centralChecks": {
+    "uncertainTotals": {
+      "pdfsNoEscopo": 4,
+      "registrosSalvos": 2,
+      "arquivosArmazenados": 4,
+      "anexosConfirmados": 1,
+      "lancamentosFinanceiros": 0
+    },
+    "confirmedTotals": {
+      "pdfsNoEscopo": 4,
+      "registrosSalvos": 2,
+      "arquivosArmazenados": 4,
+      "anexosConfirmados": 2,
+      "lancamentosFinanceiros": 0
+    }
+  },
+  "batchResults": [
+    {
+      "fixtureFolder": "LOTE-ETAPA8/PASTA-E-OP",
+      "fileName": "DOC-FICTICIO-005-OP-AVULSA.pdf",
+      "expectedPages": 2,
+      "autoExtractedFieldsInUi": {
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": ""
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026"
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": ""
+          },
+          {
+            "id": "extract-processo",
+            "value": ""
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04"
+          },
+          {
+            "id": "extract-credor",
+            "value": ""
+          },
+          {
+            "id": "extract-cnpj",
+            "value": ""
+          },
+          {
+            "id": "extract-valor",
+            "value": ""
+          },
+          {
+            "id": "extract-descricao",
+            "value": ""
+          }
+        ],
+        "bannerRgInputValue": null,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "fixtureFolder": "LOTE-ETAPA8/PASTA-F-EXTRA",
+      "fileName": "DOC-FICTICIO-006-EXTRAORCAMENTARIO.pdf",
+      "expectedPages": 1,
+      "autoExtractedFieldsInUi": {
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": ""
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026"
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": ""
+          },
+          {
+            "id": "extract-processo",
+            "value": ""
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04"
+          },
+          {
+            "id": "extract-credor",
+            "value": ""
+          },
+          {
+            "id": "extract-cnpj",
+            "value": ""
+          },
+          {
+            "id": "extract-valor",
+            "value": ""
+          },
+          {
+            "id": "extract-descricao",
+            "value": ""
+          }
+        ],
+        "bannerRgInputValue": null,
+        "renderedPdfPages": 1
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "fixtureFolder": "LOTE-ETAPA8/PASTA-G-MISTO",
+      "fileName": "DOC-FICTICIO-007-MISTO-NE-OP.pdf",
+      "expectedPages": 2,
+      "autoExtractedFieldsInUi": {
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": ""
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026"
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": ""
+          },
+          {
+            "id": "extract-processo",
+            "value": ""
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04"
+          },
+          {
+            "id": "extract-credor",
+            "value": ""
+          },
+          {
+            "id": "extract-cnpj",
+            "value": ""
+          },
+          {
+            "id": "extract-valor",
+            "value": ""
+          },
+          {
+            "id": "extract-descricao",
+            "value": ""
+          }
+        ],
+        "bannerRgInputValue": null,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "fixtureFolder": "LOTE-ETAPA8/PASTA-H-DOIS-EMPENHOS",
+      "fileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+      "expectedPages": 2,
+      "autoExtractedFieldsInUi": {
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": ""
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026"
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": ""
+          },
+          {
+            "id": "extract-processo",
+            "value": ""
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04"
+          },
+          {
+            "id": "extract-credor",
+            "value": ""
+          },
+          {
+            "id": "extract-cnpj",
+            "value": ""
+          },
+          {
+            "id": "extract-valor",
+            "value": ""
+          },
+          {
+            "id": "extract-descricao",
+            "value": ""
+          }
+        ],
+        "bannerRgInputValue": null,
+        "renderedPdfPages": 2
+      },
+      "savedInNativeDb": false
+    },
+    {
+      "fixtureFolder": "LOTE-ETAPA8/PASTA-I-ORGAO-BETA",
+      "fileName": "DOC-FICTICIO-009-ORGAO-BETA-EMPENHO.pdf",
+      "expectedPages": 1,
+      "autoExtractedFieldsInUi": {
+        "fields": [
+          {
+            "id": "extract-numero",
+            "value": ""
+          },
+          {
+            "id": "extract-ano",
+            "value": "2026"
+          },
+          {
+            "id": "extract-rg-empenho",
+            "value": ""
+          },
+          {
+            "id": "extract-processo",
+            "value": ""
+          },
+          {
+            "id": "extract-data",
+            "value": "2026-12-04"
+          },
+          {
+            "id": "extract-credor",
+            "value": ""
+          },
+          {
+            "id": "extract-cnpj",
+            "value": ""
+          },
+          {
+            "id": "extract-valor",
+            "value": ""
+          },
+          {
+            "id": "extract-descricao",
+            "value": ""
+          }
+        ],
+        "bannerRgInputValue": null,
+        "renderedPdfPages": 1
+      },
+      "savedInNativeDb": false
+    }
+  ]
+}

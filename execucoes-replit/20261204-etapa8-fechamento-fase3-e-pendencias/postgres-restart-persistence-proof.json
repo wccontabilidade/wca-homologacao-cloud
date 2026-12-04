@@ -1,0 +1,16 @@
+{
+  "documentsCount": 2,
+  "documentIds": [
+    "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "6ae3c34e-5fea-41f3-b336-ad698ddcd705"
+  ],
+  "transactionsCount": 0,
+  "loteSalvarEvents": 2,
+  "lotePularEvents": 2,
+  "queueRunsCount": 2,
+  "mainRunPaused": true,
+  "mainRunExternalEnabled": false,
+  "mainRunItemsCount": 4,
+  "mainRunReviewsCount": 2,
+  "concurrencyTestAttemptCount": 2
+}

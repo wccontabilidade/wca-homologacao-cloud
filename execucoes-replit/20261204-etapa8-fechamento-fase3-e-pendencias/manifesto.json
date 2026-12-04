@@ -1,0 +1,93 @@
+{
+  "version": "etapa8-fechamento-fase3-e-pendencias-homologacao",
+  "status": "ETAPA 8 CONCLUÍDA — 2 DOCS PRESERVADOS — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "c656e4518e5d564c10a2560086930bb404bb55f4",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-doc004-anexo-recuperado-pagina-1.png",
+      "bytes": 111868,
+      "sha256": "dd7718162ed9b961a6ee3c9dfd529ebdcbe23bd0f9714f2a2b2ab34f64394c5b"
+    },
+    {
+      "path": "02-doc004-anexo-recuperado-pagina-2.png",
+      "bytes": 106068,
+      "sha256": "97dc3833917c8a678f8967c22cc726984579f241cdda8d925587b027a5fdf471"
+    },
+    {
+      "path": "03-central-estado-incerto-corrigido.png",
+      "bytes": 306583,
+      "sha256": "ab29b8cad93fd52d32fe300903f63453d742cae16fae36b0a232bae281a26444"
+    },
+    {
+      "path": "04-central-final-5-totais-pausada.png",
+      "bytes": 307966,
+      "sha256": "38515eb9da1ba68da5931ab68fbbc1ebd754e5a68582553e7156877190aff6fb"
+    },
+    {
+      "path": "05-doc005-op-avulsa-pag1.png",
+      "bytes": 177846,
+      "sha256": "db1af972f629567c29b7f7073261f6cb1af71ca25c8d5bb6303fdb2398d8dad6"
+    },
+    {
+      "path": "05-doc005-op-avulsa-pag2.png",
+      "bytes": 159756,
+      "sha256": "c0fbfa0dec17e43056d27bbceccc4d3241312486bb2a0a09d28e6f075986c375"
+    },
+    {
+      "path": "06-doc006-extraorcamentario-pag1.png",
+      "bytes": 162296,
+      "sha256": "bf9b26c0557a3b9fe3c3086e6e52bc2e804d70a7d960fce5885b1b44f52c96a0"
+    },
+    {
+      "path": "07-doc007-misto-ne-op-pag1.png",
+      "bytes": 169729,
+      "sha256": "4a259e93e6c6cb913bbb73522c122319a63b57841839dcfe9c612b8fd960c361"
+    },
+    {
+      "path": "07-doc007-misto-ne-op-pag2.png",
+      "bytes": 164077,
+      "sha256": "d3a526321904c93e7b54904daaf46a44b46a18100a2ce6dec59598e2498a0755"
+    },
+    {
+      "path": "08-doc008-dois-empenhos-pag1.png",
+      "bytes": 167564,
+      "sha256": "2a81971d706915a28ca45659357461c7fc78ccfd3ba98dc6ae2ea965baaa3178"
+    },
+    {
+      "path": "08-doc008-dois-empenhos-pag2.png",
+      "bytes": 160392,
+      "sha256": "efbb4183b464f7c2df046a7624b4b3caefdaea606bf5afabf342cbd33d52fe1d"
+    },
+    {
+      "path": "09-doc009-orgao-beta-pag1.png",
+      "bytes": 159977,
+      "sha256": "7174d4721b9a5ef681183b332925bcb86045cb746274d98da7d7cb082cae5143"
+    },
+    {
+      "path": "suite-etapa8-results.json",
+      "bytes": 13618,
+      "sha256": "f300171cb55928292b08b8b4cff988d35e2f6d134d427311f6a5024a5d5e31a3"
+    },
+    {
+      "path": "browser-etapa8-summary.json",
+      "bytes": 6035,
+      "sha256": "63c8af325c987e7d7d826f9ec17d433d06a54a5e6430ba0424dede6fd292e0ec"
+    },
+    {
+      "path": "postgres-restart-persistence-proof.json",
+      "bytes": 384,
+      "sha256": "b0d5b5904b02b9531725894108d3cc7b01de16e3ec8f1705389a6cdb95eb85b4"
+    },
+    {
+      "path": "ended.json",
+      "bytes": 141,
+      "sha256": "45f00e69e19888b0083986d4eb45b4b91ad7bbcd022e9a2d3a9007e802cbd36e"
+    },
+    {
+      "path": "relatorio-etapa8-validacao-continua.json",
+      "bytes": 32069,
+      "sha256": "acdc7151771d93024c622308e4bd673e6c80aa692fdcf49b0a95a08e81520e9e"
+    }
+  ]
+}
