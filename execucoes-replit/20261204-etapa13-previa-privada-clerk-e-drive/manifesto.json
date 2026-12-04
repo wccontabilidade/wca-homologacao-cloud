@@ -1,0 +1,22 @@
+{
+  "version": "etapa13-previa-privada-clerk-e-verificacao-drive-sanitizado",
+  "status": "PRÉVIA PRIVADA ATIVA COM LOGIN REAL CLERK + RBAC POR ÓRGÃO + DRIVE CONECTADO (SOMENTE LEITURA) — IMPORTAÇÃO DO 1º PDF REAL BLOQUEADA ATÉ APROVAÇÃO DE CUSTO DO APP STORAGE — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "7649f5b562d5b06d68d40b8a184f6df4053de5b6",
+  "files": [
+    {
+      "path": "01-previa-privada-clerk-login.jpg",
+      "bytes": 54261,
+      "sha256": "e81be93849d27dff6605b262ccb7254ad70c136634fe001882e22957c3aeee8e"
+    },
+    {
+      "path": "preview-auth-checks.json",
+      "bytes": 1394,
+      "sha256": "21e83d20ba951489aabb9e9e7d93276039c40f49dd01c6e8802cd1a9ae991bc9"
+    },
+    {
+      "path": "relatorio-etapa13-sanitizado.json",
+      "bytes": 2441,
+      "sha256": "0151bb2e6caac8c88934d7912bfe03c9ab3cca4f20b89cb239b2b7936dada9c8"
+    }
+  ]
+}

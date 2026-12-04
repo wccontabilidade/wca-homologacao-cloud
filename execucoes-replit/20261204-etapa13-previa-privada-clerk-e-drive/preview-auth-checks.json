@@ -1,0 +1,43 @@
+{
+  "previewUrl": "https://d1f8fa28-3d7b-4de4-93d6-33d6fd16671a-00-1uvfo0i1cucju.picard.replit.dev/api/central",
+  "verifiedAt": "2026-12-04T20:39:26.397Z",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/api/healthz",
+      "status": 200,
+      "bodyPreview": "{\"status\":\"ok\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central",
+      "status": 200,
+      "hasClerkJs": true,
+      "bodyPreview": "(HTML Central + Clerk)"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/state",
+      "status": 401,
+      "bodyPreview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/stream",
+      "status": 401,
+      "bodyPreview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pause",
+      "status": 401,
+      "bodyPreview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/access/bootstrap",
+      "status": 401,
+      "bodyPreview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    }
+  ]
+}

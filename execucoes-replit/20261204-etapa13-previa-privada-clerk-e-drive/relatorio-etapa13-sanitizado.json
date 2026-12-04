@@ -1,0 +1,43 @@
+{
+  "version": "etapa13-previa-privada-clerk-e-verificacao-drive-sanitizado",
+  "status": "PRÉVIA PRIVADA ATIVA COM LOGIN REAL CLERK + RBAC POR ÓRGÃO + DRIVE CONECTADO (SOMENTE LEITURA) — IMPORTAÇÃO DO 1º PDF REAL BLOQUEADA ATÉ APROVAÇÃO DE CUSTO DO APP STORAGE — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitPreserved": "7649f5b562d5b06d68d40b8a184f6df4053de5b6",
+  "sanitizationNotice": "Este relatório público contém apenas capacidades, contagens agregadas e provas de controle. Nenhum ID real do Drive, nome de arquivo real, hash real, PDF, dado pessoal ou segredo foi incluído.",
+  "privatePreviewAccess": {
+    "urlObserved": "https://d1f8fa28-3d7b-4de4-93d6-33d6fd16671a-00-1uvfo0i1cucju.picard.replit.dev/api/central",
+    "serviceRunning": true,
+    "workflowName": "artifacts/api-server: API Server",
+    "authProvider": "Replit-managed Clerk (sem conta/sessão sintética)",
+    "unauthenticatedEndpointsVerifiedHttp401": [
+      "GET /api/central/state",
+      "GET /api/central/stream",
+      "POST /api/central/pause",
+      "POST /api/central/access/bootstrap"
+    ],
+    "rbacTable": "pilot_org_permissions (PostgreSQL, isolamento entre órgãos fictícios e escopo piloto real)",
+    "queuePaused": true,
+    "previewLimitation": "Prévia privada de desenvolvimento não garante operação contínua 24h."
+  },
+  "driveReadOnlyVerificationSanitized": {
+    "connectorAttached": "google_drive_30729360_api (já autorizado na conta, sem custo novo)",
+    "readOnlyInventoryExecuted": true,
+    "pdfCountObserved": 19,
+    "totalBytesObserved": 24791951,
+    "distinctSha256Observed": 19,
+    "firstPdfDownloadedToEphemeralDisk": false,
+    "privateInventoryStoredOnlyLocallyOutsideGit": true
+  },
+  "durablePrivateStorageBlocker": {
+    "provider": "Replit App Storage (GCS gerenciado)",
+    "status": "NAO_PROVISIONADO_POR_CUSTO_ADICIONAL",
+    "pricingFromReplitDocs": "$0.015/GiB/mês + $0.05/GiB transferência + $0.0004–$0.005 por mil operações (cobrança por uso fora da franquia do plano).",
+    "actionRequiredFromUser": "Autorizar explicitamente o provisionamento do App Storage privado (com ciência desse custo por uso) ou indicar bucket privado já contratado antes de importar o 1º PDF real."
+  },
+  "fictionalHomologationPreserved": {
+    "documentsTotal": 8,
+    "transactionsTotal": 0,
+    "duplicatesTotal": 0,
+    "pendingItems": 2,
+    "productionApproved": false
+  }
+}
