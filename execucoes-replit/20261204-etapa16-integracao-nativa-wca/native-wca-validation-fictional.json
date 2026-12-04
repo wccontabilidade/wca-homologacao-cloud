@@ -1,0 +1,116 @@
+{
+  "fictionalInputUsed": "c2a2c6d2-12cc-422c-aded-bee7cd2736b2.pdf",
+  "motor": "wca-native-pdf-parse",
+  "modoExecutado": "extract-empenho",
+  "tipoDetectado": "empenho",
+  "textoSelecionavel": true,
+  "camposPreenchidosCount": 8,
+  "camposTotalCount": 12,
+  "camposConfigurados": {
+    "tipoDocumento": {
+      "label": "Tipo de Documento",
+      "valor": "Nota de Empenho",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "numeroEmpenho": {
+      "label": "Número Literal (NE / OP)",
+      "valor": "00009",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "regNumero": {
+      "label": "RG / Registro",
+      "valor": "Não identificado — conferir no PDF",
+      "identificado": false,
+      "origem": "nao_identificado"
+    },
+    "anoProcesso": {
+      "label": "Ano / Exercício",
+      "valor": "2099",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "numeroProcesso": {
+      "label": "Processo",
+      "valor": "000009/2099",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "dataDocumento": {
+      "label": "Data de Emissão",
+      "valor": "2099-01-12",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "credor": {
+      "label": "Credor / Favorecido",
+      "valor": "Não identificado — conferir no PDF",
+      "identificado": false,
+      "origem": "nao_identificado"
+    },
+    "cnpjCpf": {
+      "label": "CPF / CNPJ",
+      "valor": "99.000.000/0001-59",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "valorEmpenho": {
+      "label": "Valor",
+      "valor": "Não identificado — conferir no PDF",
+      "identificado": false,
+      "origem": "nao_identificado"
+    },
+    "descricao": {
+      "label": "Histórico / Descrição Integral",
+      "valor": "Aquisição fictícia de materiais para ensaio isolado do GED. Continuação do histórico na página 2. CNPJ sintético com validação matemática; nenhum cadastro consultado. Não se afirma inexistência ou disponibilidade do CNPJ na Receita. HOMOLOGAÇÃO / DADOS FICTÍCIOS / SEM VALIDADE DOC-FICTICIO-003 — LAYOUT 02 — LOTE-FICTICIO/PASTA-C Página 2 de 2 — insumo sintético, sem operação real CONTINUAÇÃO DO HISTÓRICO Órgão: ÓRGÃO FICTÍCIO ALFA — Exercício: 2099 Empenho literal: 00009 — Processo: 000009/2099",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    },
+    "vinculoEmpenhoRg": {
+      "label": "Vínculo NE (para OP)",
+      "valor": "Não identificado — conferir no PDF",
+      "identificado": false,
+      "origem": "nao_identificado"
+    },
+    "numeroPaginas": {
+      "label": "Total de Páginas",
+      "valor": "2",
+      "identificado": true,
+      "origem": "extracao_automatica_wca"
+    }
+  },
+  "fingerprintInvalidatesOnChange": true,
+  "httpChecks": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pilot/items/test/extract-wca",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pilot/items/test/save",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pilot/items/test/check-ged",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/pilot/ged/test-id",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/access/bootstrap",
+      "status": 410
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": "etapa16-integracao-nativa-wca-e-tabela-documents-sanitizado",
+  "status": "MOTOR DE EXTRAÇÃO NATIVO WCA (NE/OP/EXTRA) E TABELA NATIVA documents INTEGRADOS NO SERVIDOR DE PUBLICAÇÃO — VALIDADO COM INSUMO FICTÍCIO DOC-003 — 1º PDF REAL INTACTO AGUARDANDO LEITURA NA WEB PUBLICADA — PUBLICAÇÃO NÃO ACIONADA — PRODUÇÃO DE NEGÓCIO NÃO LIBERADA",
+  "previousCommit": "ecb795cebf9025eec472c782f5f455145787b77d",
+  "files": [
+    {
+      "path": "native-wca-validation-fictional.json",
+      "bytes": 3537,
+      "sha256": "022378f0bed1b181f77419654ceb37942372168e5fc8369d587dbaa57874e573"
+    },
+    {
+      "path": "relatorio-etapa16-sanitizado.json",
+      "bytes": 6406,
+      "sha256": "262b27adbff11a1238cd75f0490a48f3eec4df456076e2b9d6d4aa5a91d815fe"
+    }
+  ]
+}
