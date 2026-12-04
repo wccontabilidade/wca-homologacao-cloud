@@ -1,0 +1,68 @@
+{
+  "previewRootUrl": "https://d1f8fa28-3d7b-4de4-93d6-33d6fd16671a-00-1uvfo0i1cucju.picard.replit.dev/",
+  "verifiedAt": "2026-12-04T20:48:08.836Z",
+  "realHttpChecks": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "preview": "(HTML SPA wca-central)"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/public-config",
+      "status": 200,
+      "preview": "{\"clerkPublishableKey\":\"pk_test_ZW5hYmxpbmctb3lzdGVyLTc1OTQuY2xlcmsuYWNjb3VudHMuZGV2JA\",\"productionApproved\":false,\"reviewMode\":\"MODO_SUPERV"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/state",
+      "status": 401,
+      "preview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/stream",
+      "status": 401,
+      "preview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pause",
+      "status": 401,
+      "preview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/pilot/files/teste-id/bytes",
+      "status": 401,
+      "preview": "{\"code\":\"NAO_AUTENTICADO\",\"message\":\"Login real via Clerk obrigatório para acessar a Central privada.\"}"
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/access/bootstrap",
+      "status": 410,
+      "preview": "{\"code\":\"BOOTSTRAP_ABERTO_REMOVIDO\",\"message\":\"Auto-bootstrap aberto foi removido por segurança. Apenas o e-mail administrador verificado pe"
+    }
+  ],
+  "unitPolicyChecks": {
+    "anonymous": {
+      "allowed": false,
+      "status": 401,
+      "code": "NAO_AUTENTICADO"
+    },
+    "authenticatedOtherEmailNoPerms": {
+      "allowed": false,
+      "status": 403,
+      "code": "ACESSO_NAO_AUTORIZADO"
+    },
+    "authenticatedWrongOrg": {
+      "allowed": false,
+      "status": 403,
+      "code": "ORGAO_NAO_AUTORIZADO"
+    },
+    "authorizedAdminVerified": {
+      "allowed": true
+    }
+  }
+}

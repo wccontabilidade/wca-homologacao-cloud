@@ -1,0 +1,22 @@
+{
+  "version": "etapa14-preview-rbac-e-primeiro-pdf-sanitizado",
+  "status": "ABA PREVIEW ATIVA NA RAIZ (/) COM LOGIN CLERK + BOOTSTRAP ABERTO REMOVIDO + 1º PDF REAL PREPARADO EM ARMAZENAMENTO PRIVADO DURÁVEL (POSTGRESQL DEV) AGUARDANDO CONFERÊNCIA DO CHATGPT — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "53b422c58961150c53625eba53ebb357c86be28a",
+  "files": [
+    {
+      "path": "01-preview-raiz-clerk-login.jpg",
+      "bytes": 52908,
+      "sha256": "beec53f6e99701247dec9fd771d506b3e5498a37627e359d425762c54400cc20"
+    },
+    {
+      "path": "security-checks-etapa14.json",
+      "bytes": 2203,
+      "sha256": "1920bc6fb093cc93d244cf6d5255b23660b191fcc08340f4673860edcbf835fd"
+    },
+    {
+      "path": "relatorio-etapa14-sanitizado.json",
+      "bytes": 2634,
+      "sha256": "787f059c5cfc811209c61545275d931d626cc0b7d30210ca26b368bac816154d"
+    }
+  ]
+}

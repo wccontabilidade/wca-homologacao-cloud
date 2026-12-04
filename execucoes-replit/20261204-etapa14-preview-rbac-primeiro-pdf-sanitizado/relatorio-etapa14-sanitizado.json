@@ -1,0 +1,53 @@
+{
+  "version": "etapa14-preview-rbac-e-primeiro-pdf-sanitizado",
+  "status": "ABA PREVIEW ATIVA NA RAIZ (/) COM LOGIN CLERK + BOOTSTRAP ABERTO REMOVIDO + 1º PDF REAL PREPARADO EM ARMAZENAMENTO PRIVADO DURÁVEL (POSTGRESQL DEV) AGUARDANDO CONFERÊNCIA DO CHATGPT — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitPreserved": "53b422c58961150c53625eba53ebb357c86be28a",
+  "sanitizationNotice": "Este relatório público contém apenas capacidades, contagens agregadas e provas de controle. Nenhum PDF real, imagem de documento real, ID real do Drive, nome de arquivo real, hash real, dado pessoal ou segredo foi incluído.",
+  "previewWebArtifact": {
+    "artifactId": "artifacts/wca-central",
+    "kind": "web",
+    "previewPath": "/",
+    "rootUrlObserved": "https://d1f8fa28-3d7b-4de4-93d6-33d6fd16671a-00-1uvfo0i1cucju.picard.replit.dev/",
+    "workflowsRunning": [
+      "artifacts/api-server: API Server",
+      "artifacts/wca-central: web"
+    ],
+    "queuePaused": true,
+    "productionApproved": false
+  },
+  "accessControlsVerified": {
+    "openBootstrapRemovedHttp410": true,
+    "adminIdentitySource": "Sessão Clerk validada no servidor com e-mail verificado pelo provedor (nunca enviado livremente pelo navegador)",
+    "realHttpAnonymous401Endpoints": [
+      "GET /api/central/state",
+      "GET /api/central/stream",
+      "POST /api/central/pause",
+      "GET /api/central/pilot/files/teste-id/bytes"
+    ],
+    "unitPolicyChecks": {
+      "anonymous401": true,
+      "authenticatedWithoutPermission403": true,
+      "authenticatedWrongOrg403": true,
+      "authorizedAdminAllowed": true
+    },
+    "distinctionNote": "Provas 401 e 410 executadas via HTTP real contra o servidor ativo; provas 403 executadas via teste unitário da função de política evaluateAccessPolicy sem criar usuários externos falsos."
+  },
+  "privateDurableStorageIncludedInDev": {
+    "provider": "PostgreSQL de desenvolvimento já incluído no projeto (sem App Storage pago, sem custos novos)",
+    "table": "pilot_private_files (BYTEA protegido por Clerk + RBAC por órgão)",
+    "scopeLimitation": "Adequado exclusivamente a este piloto pequeno de homologação (~25 MiB); não é decisão de produção em escala.",
+    "stagedRealFilesCount": 1,
+    "stagedByteSize": 703145,
+    "stagedPagesDetected": 7,
+    "sha256ReadBackVerifiedInPostgres": true,
+    "definitiveSavesCount": 0,
+    "reviewStatus": "aguardando_revisao_chatgpt",
+    "driveOriginalsUntouched": true
+  },
+  "fictionalHomologationPreserved": {
+    "documentsTotal": 8,
+    "transactionsTotal": 0,
+    "duplicatesTotal": 0,
+    "pendingItems": 2
+  }
+}
