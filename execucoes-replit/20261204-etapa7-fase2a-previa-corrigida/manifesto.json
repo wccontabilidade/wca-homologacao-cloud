@@ -1,0 +1,58 @@
+{
+  "version": "etapa7-fase2a-previa-corrigida-sem-salvar",
+  "status": "AGUARDANDO AUTORIZAÇÃO FINAL PARA SALVAR — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "117620c791d731136ac2b5cebd46e305b6c2819b",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-historico-lotes-pular-retificado.png",
+      "bytes": 171783,
+      "sha256": "c4d5e6f2bb3ed8af04e15ad35b7d780a6ef798fa54cdbb2bffafe539c12ca99d"
+    },
+    {
+      "path": "02-doc004-faixa-rg-corrigida-antes-preencher.png",
+      "bytes": 230187,
+      "sha256": "1726791292fb6a6fdfe97801aa427a4057b08adeadc89bb41850f50a856eaf09"
+    },
+    {
+      "path": "03-doc004-formulario-final-corrigido.png",
+      "bytes": 230091,
+      "sha256": "de2d1448823963891ebea35e16bcde86656ec9a756ba8ff8992536d73b0f05f1"
+    },
+    {
+      "path": "04-central-aguardando-autorizacao-salvar.png",
+      "bytes": 224113,
+      "sha256": "c2af09eae73c0b649db16a80adb38e2dab49ae59c9e6a3dd49637c1771ea7c84"
+    },
+    {
+      "path": "corrections-before-after.json",
+      "bytes": 2750,
+      "sha256": "ed42473f924f796b81a21dff65d1dc08bad65bbe1bc9480563da8034f8e76f78"
+    },
+    {
+      "path": "skip-notes-rectification-audit.json",
+      "bytes": 1037,
+      "sha256": "c43c76189a4c190ca1e053378d0cbe2f046c5e030c1db077e50322f799da9be1"
+    },
+    {
+      "path": "historico-lotes-retificado-check.json",
+      "bytes": 924,
+      "sha256": "d56c50efc3ecf6f4dcd68b9b35e5be608e98e0bcb90acf26895da32d7baa93bc"
+    },
+    {
+      "path": "save-still-blocked-after-correction.json",
+      "bytes": 220,
+      "sha256": "c20ec96ced0d84419f595d70776f03e5ee9c66fde872e826b2dfb123a3dba405"
+    },
+    {
+      "path": "fase2a-invariants.json",
+      "bytes": 389,
+      "sha256": "1ea91807f8b291a0fbc7cec8dad81fac20bcd7af233aaeeb6f8cbf68c9aa7a70"
+    },
+    {
+      "path": "relatorio-etapa7-fase2a.json",
+      "bytes": 14553,
+      "sha256": "35806edcd952029a4f79de6dddeee7c948e80813361510d68f50213a2f86f903"
+    }
+  ]
+}

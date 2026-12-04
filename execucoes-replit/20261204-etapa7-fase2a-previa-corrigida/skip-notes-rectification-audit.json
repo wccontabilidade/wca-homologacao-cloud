@@ -1,0 +1,14 @@
+{
+  "DOC-FICTICIO-001.pdf": {
+    "previousWrongTextInFase1": "Impedimento documental leg\u00edtimo: PDF fict\u00edcio sem n\u00famero de empenho, processo, credor e valor no pr\u00f3prio documento.",
+    "rectifiedTextFromEtapa6": "Faltam emiss\u00e3o, credor e identifica\u00e7\u00e3o fiscal no PDF; defaults de formul\u00e1rio n\u00e3o s\u00e3o dados documentais; RG alfanum\u00e9rico incompat\u00edvel com campo num\u00e9rico.",
+    "origin": "revisao_documental_anterior_etapa6",
+    "nativeAuditLogPreservedUntouched": true
+  },
+  "DOC-FICTICIO-002.pdf": {
+    "previousWrongTextInFase1": "Impedimento documental leg\u00edtimo: PDF fict\u00edcio incompleto, sem campos obrigat\u00f3rios de identifica\u00e7\u00e3o para indexa\u00e7\u00e3o segura.",
+    "rectifiedTextFromEtapa6": "Faltam emiss\u00e3o, credor e identifica\u00e7\u00e3o fiscal no PDF; defaults de formul\u00e1rio n\u00e3o s\u00e3o dados documentais; RG ausente.",
+    "origin": "revisao_documental_anterior_etapa6",
+    "nativeAuditLogPreservedUntouched": true
+  }
+}

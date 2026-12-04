@@ -1,0 +1,288 @@
+{
+  "version": "etapa7-fase2a-previa-corrigida-sem-salvar",
+  "status": "REVISÃO DOCUMENTAL REALIZADA — 4 CORREÇÕES APLICADAS E RELIDAS — AGUARDANDO AUTORIZAÇÃO FINAL PARA SALVAR — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommitsPreserved": {
+    "etapa6": "f18ebf3ec3b3b63e33f05f0d316ff3c4ca136b5d",
+    "etapa7Fase1": "117620c791d731136ac2b5cebd46e305b6c2819b"
+  },
+  "documentUnderReview": {
+    "runId": "20261204-etapa7-fase2a",
+    "loteId": "lote-etapa7-fase2a",
+    "pasta": "LOTE-FICTICIO-ETAPA7/PASTA-D",
+    "orgao": "ÓRGÃO FICTÍCIO ALFA (lab-orgao-alfa)",
+    "modulo": "Processos de Despesas (processo_despesas)",
+    "tipoDocumento": "Empenho",
+    "exercicio": "2099",
+    "file": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "pdfBytes": 3095,
+    "pdfPages": 2,
+    "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+    "pdfPreservedOriginal": true,
+    "extractorModifiedInThisRound": false
+  },
+  "reviewBarrierScopeAndSecurity": {
+    "scope": "GERAL da rotina de gravação na cópia privada de homologação: intercepta qualquer requisição POST /api/documents enquanto o modo Etapa 7 estiver ativo, não é específica de um único documento de teste.",
+    "uiCheckboxCannotBypass": true,
+    "enforcementMechanism": "Middleware no servidor (labs/wca-ged/etapa7-controls.ts) exige artefato externo de aprovação explícita para salvar (chatgpt-review-approval.json) vinculado ao digest exato do payload final e sem pendências essenciais abertas. Nenhum campo, checkbox ou parâmetro de interface pode substituir a revisão real nem liberar salvamento.",
+    "correctionAuthVsSaveAuth": "Autorização para corrigir campos pela interface NÃO autoriza salvar. Tentativa controlada POST /api/documents após as 4 correções continuou retornando HTTP 412 (REVISAO_CHATGPT_OBRIGATORIA)."
+  },
+  "extractorDefectsVsControlledDivergencesPreserved": {
+    "extractorNotAltered": true,
+    "observedRealExtractorDefects": [
+      "RG não extraído (retornou null / regIlegivel=true apesar de RG: 8417 legível nas páginas 1 e 2)",
+      "Valor não extraído (retornou null apesar de R$ 1.285,50 legível nas páginas 1 e 2)",
+      "Histórico concatenou rodapés de aviso de CNPJ e cabeçalho da página 2 e truncou aos 500 caracteres"
+    ],
+    "controlledHomologationDivergences": [
+      "Número literal alterado de 00042 para 42 após a extração",
+      "Valor preenchido como 1.285,00 em vez de 1.285,50 após a extração",
+      "Histórico reduzido à frase da página 1 omitindo a continuação da página 2 após a extração"
+    ],
+    "resolvedTogetherByChatGptReviewWithoutHidingExtractorBug": true
+  },
+  "threeAdditionalFindingsResolved": {
+    "finding1_skipNotesRectifiedFromEtapa6": {
+      "DOC-FICTICIO-001.pdf": {
+        "previousWrongTextInFase1": "Impedimento documental legítimo: PDF fictício sem número de empenho, processo, credor e valor no próprio documento.",
+        "rectifiedTextFromEtapa6": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG alfanumérico incompatível com campo numérico.",
+        "origin": "revisao_documental_anterior_etapa6",
+        "nativeAuditLogPreservedUntouched": true
+      },
+      "DOC-FICTICIO-002.pdf": {
+        "previousWrongTextInFase1": "Impedimento documental legítimo: PDF fictício incompleto, sem campos obrigatórios de identificação para indexação segura.",
+        "rectifiedTextFromEtapa6": "Faltam emissão, credor e identificação fiscal no PDF; defaults de formulário não são dados documentais; RG ausente.",
+        "origin": "revisao_documental_anterior_etapa6",
+        "nativeAuditLogPreservedUntouched": true
+      }
+    },
+    "finding2_rgOrangeBannerGuidanceFixed": {
+      "oldMisleadingTextRemoved": "deixe em branco para salvar sem RG e corrigir depois",
+      "newGuidance": "A leitura automática do RG falhou. Confira o RG diretamente no PDF ao lado e corrija o campo antes de salvar. Deixe pendente (sem salvar) apenas se o RG estiver realmente ausente ou ilegível no documento.",
+      "synchronizedAfterManualFill": true,
+      "bannerInputValueAfterCorrection": "8417",
+      "contradictoryResidualValue": false
+    },
+    "finding3_centralLabelsInClearPortuguese": {
+      "moduleLabel": "Processos de Despesas",
+      "phasesPtBr": [
+        "Preenchimento automático",
+        "Aguardando conferência do ChatGPT",
+        "Correção dos campos",
+        "Aguardando autorização para salvar",
+        "Salvo e confirmado"
+      ],
+      "currentPhaseDisplayed": "Aguardando autorização para salvar"
+    }
+  },
+  "correctionsBeforeAfterAndReread": {
+    "document": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+    "pdfPagesRenderedInViewer": 2,
+    "reviewedBy": "ChatGPT (parecer independente sobre commit 117620c791d731136ac2b5cebd46e305b6c2819b)",
+    "saveButtonClicked": false,
+    "rgBannerInputSynchronized": true,
+    "rgBannerInputValue": "8417",
+    "corrections": [
+      {
+        "field": "extract-numero",
+        "label": "Número literal do Empenho",
+        "before": "42",
+        "after": "00042",
+        "source": "PDF DOC-FICTICIO-004 páginas 1 e 2",
+        "originOfError": "Divergência controlada de homologação (extrator original leu 00042)"
+      },
+      {
+        "field": "extract-rg-empenho",
+        "label": "RG documental",
+        "before": "",
+        "after": "8417",
+        "source": "PDF DOC-FICTICIO-004 páginas 1 e 2",
+        "originOfError": "Defeito real observado do extrator original (retornou null / regIlegivel=true)"
+      },
+      {
+        "field": "extract-valor",
+        "label": "Valor do Empenho",
+        "before": "1.285,00",
+        "after": "1.285,50",
+        "source": "PDF DOC-FICTICIO-004 páginas 1 e 2",
+        "originOfError": "Defeito real do extrator (null) seguido de divergência controlada de centavos (1.285,00)"
+      },
+      {
+        "field": "extract-descricao",
+        "label": "Histórico completo",
+        "before": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado.",
+        "after": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real.",
+        "source": "PDF DOC-FICTICIO-004 páginas 1 e 2 (sem avisos, rodapés ou navegação)",
+        "originOfError": "Defeito real do extrator (concatenação de rodapés + truncamento) seguido de divergência controlada"
+      }
+    ],
+    "allFieldsRereadAfterCorrection": [
+      {
+        "id": "extract-numero",
+        "value": "00042"
+      },
+      {
+        "id": "extract-ano",
+        "value": "2099"
+      },
+      {
+        "id": "extract-rg-empenho",
+        "value": "8417"
+      },
+      {
+        "id": "extract-processo",
+        "value": "000042/2099"
+      },
+      {
+        "id": "extract-data",
+        "value": "2099-03-18"
+      },
+      {
+        "id": "extract-credor",
+        "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+      },
+      {
+        "id": "extract-cnpj",
+        "value": "11.222.333/0001-81"
+      },
+      {
+        "id": "extract-valor",
+        "value": "1.285,50"
+      },
+      {
+        "id": "extract-descricao",
+        "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+      }
+    ]
+  },
+  "saveStillBlockedProof": {
+    "status": 412,
+    "body": {
+      "code": "REVISAO_CHATGPT_OBRIGATORIA",
+      "message": "Salvamento bloqueado: é obrigatória a segunda leitura independente e autorização explícita do ChatGPT antes de salvar."
+    }
+  },
+  "databaseInvariantsFase2A": {
+    "newDocumentsSavedInEtapa7": 0,
+    "totalDocumentsInClonedDb": 1,
+    "preservedDoc003Id": "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "financialTransactions": 0,
+    "originalAuditEventsPreserved": true,
+    "saveStillBlockedWithoutSaveAuthorization": true,
+    "queuePaused": true,
+    "phase": "aguardando_autorizacao_salvar",
+    "phaseLabelPtBr": "Aguardando autorização para salvar"
+  },
+  "homologationInventorySummary": {
+    "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+    "totalBaselineCount": 45,
+    "unchangedCount": 42,
+    "modifiedCount": 3,
+    "modifiedFiles": [
+      {
+        "path": "client/src/pages/GedModulo.tsx",
+        "baselineSha256": null,
+        "homologationSha256": "64313b4ca537108e4dad5a099839e1f365199f978b791d170b37eb3026e2276b",
+        "classification": "correcao_de_homologacao_etapa6_etapa7"
+      },
+      {
+        "path": "client/src/pages/GedRelatoriosDespesasPage.tsx",
+        "baselineSha256": null,
+        "homologationSha256": "5eac033b18f76da4e235643e43d1740b61e4b76fbb3b885164831cdd8f4c0eab",
+        "classification": "correcao_de_homologacao_etapa6_etapa7"
+      },
+      {
+        "path": "server/routes.ts",
+        "baselineSha256": null,
+        "homologationSha256": "16fe9b3a0c3aeb32556918af2d20bcdb7ff3da1215f306d6a71b9f45a8ba3f73",
+        "classification": "correcao_de_homologacao_etapa6_etapa7"
+      }
+    ]
+  },
+  "requirementsTraceabilityMatrix": [
+    {
+      "req": 1,
+      "title": "Escopo órgão/tipo/exercício/pasta/executor único",
+      "status": "demonstrado_parcial",
+      "evidence": "Escopo travado em lab-orgao-alfa/Processos de Despesas/2099/PASTA-D e trava de executor único (HTTP 409) no servidor",
+      "limit": "Múltiplos órgãos reais e concorrência multiusuário real NÃO demonstrados"
+    },
+    {
+      "req": 2,
+      "title": "Conservar PDFs originais e leitura no visualizador do WCA",
+      "status": "demonstrado",
+      "evidence": "PDF DOC-FICTICIO-004 preservado (SHA-256 f3b8d977...); 2 páginas lidas visualmente pelo ChatGPT e reconfirmadas no PdfPreviewPanel ao lado do formulário corrigido",
+      "limit": "PDF mantido privado, fora do repositório público"
+    },
+    {
+      "req": 3,
+      "title": "Conferência de todos os campos essenciais e zeros iniciais",
+      "status": "demonstrado_pre_salvamento",
+      "evidence": "03-doc004-formulario-final-corrigido.png + corrections-before-after.json: 00042, RG 8417 (sincronizado na faixa verde e no campo), 000042/2099, 18/03/2099, credor, CNPJ, R$ 1.285,50; todos os campos relidos após edição",
+      "limit": "Confirmação no banco após salvamento definitivo depende de autorização específica da próxima fase"
+    },
+    {
+      "req": 4,
+      "title": "Fonte documental própria, total/líquido, histórico em 2 páginas sem rodapés",
+      "status": "demonstrado_pre_salvamento",
+      "evidence": "Histórico completo das 2 páginas sem navegação, cabeçalhos, rodapés, avisos de CNPJ ou FIM DO HISTORICO; defeito do extrator preservado sem maquiagem",
+      "limit": "OP avulsa e retenções/líquido vs. bruto não foram exercitadas neste lote de Empenho"
+    },
+    {
+      "req": 5,
+      "title": "Distinção Empenho, OP e extraorçamentário",
+      "status": "nao_aplicavel_neste_lote",
+      "evidence": "Ensaio restrito a um Empenho em Processos de Despesas sem exceções municipais externas",
+      "limit": "OP avulsa, múltiplos empenhos em um PDF e extraorçamentário NÃO validados por este ensaio"
+    },
+    {
+      "req": 6,
+      "title": "Duplicidade por identidade documental e preservação sem excluir/reindexar",
+      "status": "pendente_proxima_fase",
+      "evidence": "DOC-003 preservado intacto sem exclusão ou reindexação",
+      "limit": "Teste de repetição sem duplicação do DOC-004 será demonstrado após autorização de salvamento"
+    },
+    {
+      "req": 7,
+      "title": "Bloquear salvamento sem revisão real, revisão vencida ou pendência; 0 lançamentos",
+      "status": "demonstrado_parcial",
+      "evidence": "Barreira geral no servidor bloqueou POST /api/documents na Fase 1 e novamente na Fase 2A (HTTP 412); 0 lançamentos financeiros; autorização de corrigir separada da autorização de salvar",
+      "limit": "Bloqueio por revisão vencida após alteração pós-aprovação ainda NÃO foi demonstrado"
+    },
+    {
+      "req": 8,
+      "title": "Confirmação observável pós-salvamento e falha/retomada",
+      "status": "pendente_proxima_fase",
+      "evidence": "Nenhum novo salvamento executado ainda (0 novos documentos salvos)",
+      "limit": "Confirmação persistida, repetição e falha/retomada no novo ciclo pertencem à próxima fase autorizada"
+    },
+    {
+      "req": 9,
+      "title": "Controle por documento/pasta com totais separados e pasta não concluída com pendência",
+      "status": "demonstrado",
+      "evidence": "04-central-aguardando-autorizacao-salvar.png: 4 PDFs, 1 registro salvo, 1 anexo confirmado, 0 lançamentos; PASTA-A/B pendentes e PASTA-D aguardando autorização para salvar",
+      "limit": "Drive real não aplicável no laboratório isolado"
+    },
+    {
+      "req": 10,
+      "title": "Central de acompanhamento integrada com fases em português, pausa/retomada e pendências",
+      "status": "demonstrado",
+      "evidence": "04-central-aguardando-autorizacao-salvar.png com rótulos em português claro e fila PAUSADA",
+      "limit": "Retomada após autorização e transição para Salvo e confirmado na próxima fase"
+    },
+    {
+      "req": 11,
+      "title": "Resolver 3 defeitos diagnosticados + 3 achados adicionais + sem receita indevida",
+      "status": "demonstrado_parcial",
+      "evidence": "Conferência (Fase 1), SHA-256 64 chars (Fase 1), Histórico de Lotes retificado com diagnóstico da Etapa 6 (01-historico-lotes-pular-retificado.png), faixa RG corrigida e sincronizada (02/03), Central em português (04)",
+      "limit": "Prevenção de não-classificação de receita no novo registro persistido será confirmada após o salvamento autorizado"
+    },
+    {
+      "req": 12,
+      "title": "Preservar baseline, Etapa 6, Fase 1, DOC-001/002/003 e declarar limites reais",
+      "status": "demonstrado",
+      "evidence": "Etapa 6 e Fase 1 intocadas; 42/45 arquivos baseline byte-idênticos; extrator não alterado; Drive real, auth real, GCS/B2 real, IA externa, múltiplos órgãos, OP, extraorçamentário, operação contínua e DR real declarados NÃO DEMONSTRADOS",
+      "limit": "Limites estruturais do laboratório isolado permanecem explícitos"
+    }
+  ]
+}

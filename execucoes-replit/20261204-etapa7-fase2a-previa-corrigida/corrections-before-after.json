@@ -1,0 +1,81 @@
+{
+  "document": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+  "pdfSha256": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+  "pdfPagesRenderedInViewer": 2,
+  "reviewedBy": "ChatGPT (parecer independente sobre commit 117620c791d731136ac2b5cebd46e305b6c2819b)",
+  "saveButtonClicked": false,
+  "rgBannerInputSynchronized": true,
+  "rgBannerInputValue": "8417",
+  "corrections": [
+    {
+      "field": "extract-numero",
+      "label": "Número literal do Empenho",
+      "before": "42",
+      "after": "00042",
+      "source": "PDF DOC-FICTICIO-004 páginas 1 e 2",
+      "originOfError": "Divergência controlada de homologação (extrator original leu 00042)"
+    },
+    {
+      "field": "extract-rg-empenho",
+      "label": "RG documental",
+      "before": "",
+      "after": "8417",
+      "source": "PDF DOC-FICTICIO-004 páginas 1 e 2",
+      "originOfError": "Defeito real observado do extrator original (retornou null / regIlegivel=true)"
+    },
+    {
+      "field": "extract-valor",
+      "label": "Valor do Empenho",
+      "before": "1.285,00",
+      "after": "1.285,50",
+      "source": "PDF DOC-FICTICIO-004 páginas 1 e 2",
+      "originOfError": "Defeito real do extrator (null) seguido de divergência controlada de centavos (1.285,00)"
+    },
+    {
+      "field": "extract-descricao",
+      "label": "Histórico completo",
+      "before": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado.",
+      "after": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real.",
+      "source": "PDF DOC-FICTICIO-004 páginas 1 e 2 (sem avisos, rodapés ou navegação)",
+      "originOfError": "Defeito real do extrator (concatenação de rodapés + truncamento) seguido de divergência controlada"
+    }
+  ],
+  "allFieldsRereadAfterCorrection": [
+    {
+      "id": "extract-numero",
+      "value": "00042"
+    },
+    {
+      "id": "extract-ano",
+      "value": "2099"
+    },
+    {
+      "id": "extract-rg-empenho",
+      "value": "8417"
+    },
+    {
+      "id": "extract-processo",
+      "value": "000042/2099"
+    },
+    {
+      "id": "extract-data",
+      "value": "2099-03-18"
+    },
+    {
+      "id": "extract-credor",
+      "value": "SERVICOS FICTICIOS BETA LTDA — ENSAIO SEM OPERACAO REAL"
+    },
+    {
+      "id": "extract-cnpj",
+      "value": "11.222.333/0001-81"
+    },
+    {
+      "id": "extract-valor",
+      "value": "1.285,50"
+    },
+    {
+      "id": "extract-descricao",
+      "value": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+    }
+  ]
+}

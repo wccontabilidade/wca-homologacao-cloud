@@ -1,0 +1,7 @@
+{
+  "status": 412,
+  "body": {
+    "code": "REVISAO_CHATGPT_OBRIGATORIA",
+    "message": "Salvamento bloqueado: é obrigatória a segunda leitura independente e autorização explícita do ChatGPT antes de salvar."
+  }
+}
