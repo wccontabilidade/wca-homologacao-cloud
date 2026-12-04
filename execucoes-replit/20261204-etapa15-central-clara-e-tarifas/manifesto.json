@@ -1,0 +1,22 @@
+{
+  "version": "etapa15-central-clara-e-tarifas-verificadas-sanitizado",
+  "status": "CENTRAL REORGANIZADA EM LINGUAGEM CLARA + 19 PDFs LISTADOS (1 AGUARDANDO CONFERÊNCIA, 18 NA FILA, 0 INDEXADOS) + CORS RESTRITO + TARIFA AUTOSCALE CORRIGIDA ($2/MÊS) + BUILD DE PUBLICAÇÃO APROVADO — PUBLICAÇÃO AINDA NÃO ACIONADA — PRODUÇÃO DE NEGÓCIO NÃO LIBERADA",
+  "previousCommit": "bbe37429dd4ecd7099a8a18bd70a79e25ad15b7f",
+  "files": [
+    {
+      "path": "01-central-clara-login.jpg",
+      "bytes": 48984,
+      "sha256": "cf90611a2ac13b6afb3b99563e55fba77483dfdc1464bbc7f635ae483a021b14"
+    },
+    {
+      "path": "security-and-cors-checks.json",
+      "bytes": 1084,
+      "sha256": "b21012f9b2bb582e7db4c737f32899c320560b7ba2406feb71543bdc333fcc22"
+    },
+    {
+      "path": "relatorio-etapa15-sanitizado.json",
+      "bytes": 3703,
+      "sha256": "d13c6a62d4f43d016e2e6b64b8a60a25536585ea7307c5a2586d36a1869ffccc"
+    }
+  ]
+}

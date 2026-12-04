@@ -1,0 +1,69 @@
+{
+  "version": "etapa15-central-clara-e-tarifas-verificadas-sanitizado",
+  "status": "CENTRAL REORGANIZADA EM LINGUAGEM CLARA + 19 PDFs LISTADOS (1 AGUARDANDO CONFERÊNCIA, 18 NA FILA, 0 INDEXADOS) + CORS RESTRITO + TARIFA AUTOSCALE CORRIGIDA ($2/MÊS) + BUILD DE PUBLICAÇÃO APROVADO — PUBLICAÇÃO AINDA NÃO ACIONADA — PRODUÇÃO DE NEGÓCIO NÃO LIBERADA",
+  "previousCommitPreserved": "bbe37429dd4ecd7099a8a18bd70a79e25ad15b7f",
+  "sanitizationNotice": "Pacote público sanitizado: zero PDFs reais, zero imagens de documentos reais, zero IDs reais do Drive, zero nomes de arquivos reais, zero hashes reais, zero dados pessoais e zero segredos.",
+  "centralUiReorganization": {
+    "header": "Central de Documentos — Homologação",
+    "mainBlock": "O que está acontecendo agora (estado real: Aguardando conferência do ChatGPT; aviso explícito de que nenhum executor automático está trabalhando)",
+    "routineStepsDisplayed": 7,
+    "realBatchTotals": {
+      "totalPdfs": 19,
+      "naFila": 18,
+      "aguardandoConferencia": 1,
+      "indexadosConfirmados": 0,
+      "cadastrosCriadosNoGed": 0,
+      "jaExistentesConferidos": 0,
+      "pendentesOuErro": 0
+    },
+    "fictionalHistorySeparated": {
+      "documentsPreserved": 8,
+      "transactionsTotal": 0,
+      "mixedWithRealBatch": false
+    },
+    "technicalDetailsCollapsed": true,
+    "errorAndIdempotencyStatesSupported": [
+      "pulado (com motivo claro e próximo passo)",
+      "erro (mensagem específica por arquivo e etapa)",
+      "salvamento_nao_confirmado (reconsulta idempotente no GED antes de repetir)",
+      "ja_existente_conferido (sem duplicação)"
+    ]
+  },
+  "securityAndBuildVerified": {
+    "productionBuildApiServerOk": true,
+    "productionBuildWebOk": true,
+    "publicBundleLeakScan": "BUNDLE_PUBLICO_LIMPO_OK",
+    "corsEvilOriginBlocked": true,
+    "openBootstrapHttp410": true,
+    "unauthenticatedProtectedRoutesHttp401": [
+      "GET /api/central/state",
+      "GET /api/central/stream",
+      "POST /api/central/pilot/items/test/save",
+      "POST /api/central/pilot/items/test/skip",
+      "POST /api/central/pilot/items/test/check-ged",
+      "GET /api/central/pilot/ged/test"
+    ]
+  },
+  "divergencesResolved": {
+    "autoscaleBaseFeeOfficialDoc": {
+      "source": "https://docs.replit.com/billing/deployment-pricing",
+      "baseFeePerMonthUsd": 2,
+      "computeUnitsPerMillionUsd": 0.6,
+      "requestsPerMillionUsd": 0.4,
+      "outboundTransferPerGiBUsd": 0.05,
+      "correctionFromPreviousReport": "Corrigido de US$ 1/mês para US$ 2/mês conforme página oficial vigente."
+    },
+    "productionPostgresRates": {
+      "computePerHourUsd": 0.16,
+      "storagePerGiBMonthUsd": 0.35
+    },
+    "publishDatabaseDataOption": {
+      "panelOptionObservedByUser": "Configure seu banco de dados de produção com seus dados atuais de desenvolvimento (MARCADO)",
+      "idempotencyPrepared": "Tabelas possuem UNIQUE (org_key, source_file_id, sha256) e rota de preparação consulta destino antes de copiar; funciona sem duplicar tanto se o Publish copiar dados do dev quanto se iniciar vazio."
+    },
+    "privateEdgeAccess": "Workspace only / Invite only requerem plano pago Core ou Pro (sem necessidade de Enterprise); Password protected também disponível. Conta/saldo de créditos mensais do usuário não é visível via API interna e deve ser conferido no painel Usage.",
+    "webPublishVsAutonomousExecutor": "Publicar a interface web disponibiliza acesso remoto ao sistema e visualizador, mas não cria executor autônomo 24h; a conferência permanece supervisionada nesta conversa com o ChatGPT."
+  },
+  "deploymentTriggered": false,
+  "productionBusinessApproved": false
+}

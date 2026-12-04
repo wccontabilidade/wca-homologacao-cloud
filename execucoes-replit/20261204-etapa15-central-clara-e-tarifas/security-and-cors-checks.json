@@ -1,0 +1,52 @@
+{
+  "previewRootUrl": "https://d1f8fa28-3d7b-4de4-93d6-33d6fd16671a-00-1uvfo0i1cucju.picard.replit.dev/",
+  "verifiedAt": "2026-12-04T21:06:38.853Z",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/healthz",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/state",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/stream",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pilot/items/test/save",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pilot/items/test/skip",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/pilot/items/test/check-ged",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/central/pilot/ged/test",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/central/access/bootstrap",
+      "status": 410
+    }
+  ],
+  "corsEvilOriginBlocked": true
+}
