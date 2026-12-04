@@ -1,0 +1,24 @@
+{
+  "event": "PAUSA_E_REINICIO_CONTROLADO_POS_C_D1_D2",
+  "documentsCountAtRestart": 8,
+  "documentIdsAtRestart": [
+    "e52ed21d-7610-4fb4-9451-1ce29f63c06f",
+    "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+    "70c2b0c6-a8d3-48b0-9a7c-dd54606bb315",
+    "232caeaa-539d-44f3-8494-04c0833f559b",
+    "79d0ab92-069b-4cd1-8356-5cc877d0fa74",
+    "5142a378-3f11-4fd9-8aa0-0f981c75a4cf",
+    "f554a626-229e-4ca1-bb23-537c6dab3a59",
+    "88a070bc-56ae-4bc1-aa95-adfa403cd23c"
+  ],
+  "consumedAuthorizationsAtRestart": [
+    "C",
+    "D1",
+    "D2",
+    "E",
+    "B",
+    "A"
+  ],
+  "remainingAuthorizations": [],
+  "postgresPreserved": true
+}

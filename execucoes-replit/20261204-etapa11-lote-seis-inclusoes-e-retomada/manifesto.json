@@ -1,0 +1,98 @@
+{
+  "version": "etapa11-lote-seis-inclusoes-reais-e-retomada",
+  "status": "ETAPA 11 CONCLUÍDA — 6 INCLUSÕES AUTORIZADAS EXECUTADAS VIA UI WCA (8 DOCS TOTAIS) + RETOMADA APÓS REINÍCIO + 6/6 REUSOS BLOQUEADOS — FILA PAUSADA — 0 TRANSAÇÕES — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "d13ca26a284cef8493b9af3c70b60506a5483a60",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-op-card-corrigido-18-03-2099-antes-salvar.png",
+      "bytes": 237615,
+      "sha256": "8774b0ef6dfb9d7d85493c3630c18b39717a922bcda43c62305486bcedb6614b"
+    },
+    {
+      "path": "02-acervo-despesas-orgao-alfa-final.png",
+      "bytes": 169860,
+      "sha256": "f22c73911693dc291fea078e1c843a905439be1c573669146b9dbf6231cacc95"
+    },
+    {
+      "path": "03-aba-ops-orgao-alfa-final.png",
+      "bytes": 191258,
+      "sha256": "d1ade76ee33b5d6327b887434ddc4d3496a11af2f3b560d9292847a2334d3cbc"
+    },
+    {
+      "path": "04-acervo-extra-orgao-alfa-final.png",
+      "bytes": 123497,
+      "sha256": "cdc4b54b67b39a687f7f13ce199762eccc5879ec38753f219a8f73239354e244"
+    },
+    {
+      "path": "05-acervo-despesas-orgao-beta-isolado.png",
+      "bytes": 119713,
+      "sha256": "7a489f2911e841803aefb3beb44aa2b2799f35a2137f6d99fe6193bf82a1dc01"
+    },
+    {
+      "path": "06-anexo-recuperado-A-op-doc005.png",
+      "bytes": 101201,
+      "sha256": "5a8ed9df148889f9d538ea4ab07e1ea069b3951068504b14028b0482b69142f6"
+    },
+    {
+      "path": "07-anexo-recuperado-B-extra-doc006-v2.png",
+      "bytes": 95668,
+      "sha256": "801853ac54610f0c97feeb52cc725dc97a48d7308dc023388e944f6f49eb984f"
+    },
+    {
+      "path": "08-anexo-recuperado-E-beta-doc009-v2.png",
+      "bytes": 94360,
+      "sha256": "16e4d5cffeabe8e3be07f5f44cc8f49b630f006cf9ac0f83c067d0acef5c8559"
+    },
+    {
+      "path": "09-central-pausada-final.png",
+      "bytes": 313575,
+      "sha256": "f4d31f5cafb0f2789c184e5ce4ea0d1af04fb54f7919f1fc8f915a3dc21876f1"
+    },
+    {
+      "path": "sql-final-etapa11.json",
+      "bytes": 18599,
+      "sha256": "7be1e4622b7bd22acde1fe2f63d3c86cb9ba2c35285896f88715b6b275f40442"
+    },
+    {
+      "path": "doc004-unchanged-proof.json",
+      "bytes": 1328,
+      "sha256": "f567285311e6177363eea58d8fbc13d833c198fe1c28d1258e440bd813a1e474"
+    },
+    {
+      "path": "etapa11-reviews-final-consumed.json",
+      "bytes": 6339,
+      "sha256": "d4070c8a233ef935beb9ef61d3be5edf2f9962a3d737842ab446a7d5f3ee6640"
+    },
+    {
+      "path": "restart-checkpoint.json",
+      "bytes": 633,
+      "sha256": "0c65618445bd44176ae1d5055d59362967954328029cc1142205b8ac2cb649ed"
+    },
+    {
+      "path": "post-save-validation-tests.json",
+      "bytes": 1183,
+      "sha256": "e5ce290929def2ad70f2030b9ac8cd4b5c3e01db519f3b65d4c8be71d0d36cce"
+    },
+    {
+      "path": "etapa11-part1-results.json",
+      "bytes": 5801,
+      "sha256": "c1340e3351242d906698ecc94c74befd45a4f8f1e854aef639fecef4ceb3e4bd"
+    },
+    {
+      "path": "etapa11-part2-results.json",
+      "bytes": 8235,
+      "sha256": "bd7651240ce0e9c1272f51c74677af2dede9fcbee30915529a7a6fe279f3401f"
+    },
+    {
+      "path": "ended.json",
+      "bytes": 163,
+      "sha256": "d643a3adbab844d3c195c7d0557d41401fbe6e8510c44cd7bb4ab42cb92e63aa"
+    },
+    {
+      "path": "relatorio-etapa11-final.json",
+      "bytes": 22995,
+      "sha256": "6857a8cca1a270ef9fab8a511723a867d450d14d4896bd8bf401b8b2e4cbb98e"
+    }
+  ]
+}

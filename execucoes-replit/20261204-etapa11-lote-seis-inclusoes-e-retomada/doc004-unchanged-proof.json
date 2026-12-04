@@ -1,0 +1,31 @@
+{
+  "identical": true,
+  "before": {
+    "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+    "company_id": "lab-orgao-alfa",
+    "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "numero_empenho": "00042",
+    "numero_processo": "000042",
+    "ano_processo": "2099",
+    "reg_numero": "8417",
+    "data_documento": "2099-03-18",
+    "valor_empenho": "1.285,50",
+    "hash_arquivo": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+    "numero_paginas": 2,
+    "descricao": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+  },
+  "after": {
+    "id": "6ae3c34e-5fea-41f3-b336-ad698ddcd705",
+    "company_id": "lab-orgao-alfa",
+    "nome_original": "DOC-FICTICIO-004-EMPENHO-2PAG.pdf",
+    "numero_empenho": "00042",
+    "numero_processo": "000042",
+    "ano_processo": "2099",
+    "reg_numero": "8417",
+    "data_documento": "2099-03-18",
+    "valor_empenho": "1.285,50",
+    "hash_arquivo": "f3b8d977960c56e0f0614147dba3c5d3372e264568d86aefc9e06fb579ec89b9",
+    "numero_paginas": 2,
+    "descricao": "Contratacao ficticia de manutencao preventiva de equipamentos para ensaio isolado. Continuacao: execucao ficticia em etapa unica com relatorio tecnico, sem operacao real."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "etapa11-lote-seis-inclusoes-e-retomada",
+  "processesEnded": true,
+  "postgresStopped": true,
+  "queuePaused": true,
+  "productionLiberated": false
+}

@@ -1,0 +1,47 @@
+{
+  "reuseConsumedAuthorizations": [
+    {
+      "item": "C",
+      "reviewId": "etapa11-chatgpt-real-C-doc007-v2",
+      "httpStatus": 409,
+      "code": "AUTORIZACAO_JA_CONSUMIDA"
+    },
+    {
+      "item": "D1",
+      "reviewId": "etapa11-chatgpt-real-D1-doc008-v2-pag1",
+      "httpStatus": 409,
+      "code": "AUTORIZACAO_JA_CONSUMIDA"
+    },
+    {
+      "item": "D2",
+      "reviewId": "etapa11-chatgpt-real-D2-doc008-v2-pag2",
+      "httpStatus": 409,
+      "code": "AUTORIZACAO_JA_CONSUMIDA"
+    },
+    {
+      "item": "E",
+      "reviewId": "etapa11-chatgpt-real-E-doc009-v2-beta",
+      "httpStatus": 409,
+      "code": "AUTORIZACAO_JA_CONSUMIDA"
+    },
+    {
+      "item": "B",
+      "reviewId": "etapa11-chatgpt-real-B-doc006-v2-extra",
+      "httpStatus": 409,
+      "code": "AUTORIZACAO_JA_CONSUMIDA"
+    },
+    {
+      "item": "A",
+      "reviewId": "etapa11-chatgpt-real-A-doc005-op",
+      "httpStatus": 409,
+      "code": "AUTORIZACAO_JA_CONSUMIDA"
+    }
+  ],
+  "allSixReuseBlocked409": true,
+  "queryIsolationBetaCount": 1,
+  "queryIsolationAlfaCount": 7,
+  "queryBetaReadingAlfaDoc004": {
+    "status": 403,
+    "code": "ISOLAMENTO_ORGAO_CONSULTA_BLOQUEADA"
+  }
+}
