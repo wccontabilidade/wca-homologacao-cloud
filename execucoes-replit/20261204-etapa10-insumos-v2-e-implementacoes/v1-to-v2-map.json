@@ -1,0 +1,46 @@
+[
+  {
+    "v1FileName": "DOC-FICTICIO-006-EXTRAORCAMENTARIO.pdf",
+    "v1Sha256": "a0475539474b367b900b1a2c852287e9679fa1cc69cb35f2b1d40c9668456de2",
+    "v1PreservedUntouched": true,
+    "v2Folder": "LOTE-ETAPA10-V2/PASTA-F-EXTRA-V2",
+    "v2FileName": "DOC-FICTICIO-006-V2-EXTRAORCAMENTARIO.pdf",
+    "v2Pages": 1,
+    "v2Bytes": 1897,
+    "v2Sha256": "fff109a9727cace1dd9e1a620e8d0f3f08de9e68c104d85431ae6ce52b01ad11",
+    "cnpjChangeOnly": "22.333.444/0001-09 -> 22.333.444/0001-81"
+  },
+  {
+    "v1FileName": "DOC-FICTICIO-007-MISTO-NE-OP.pdf",
+    "v1Sha256": "6785926c5667733823630766031a461725e03401e18e4a01fee9e3b8386c1148",
+    "v1PreservedUntouched": true,
+    "v2Folder": "LOTE-ETAPA10-V2/PASTA-G-MISTO-V2",
+    "v2FileName": "DOC-FICTICIO-007-V2-MISTO-NE-OP.pdf",
+    "v2Pages": 2,
+    "v2Bytes": 3350,
+    "v2Sha256": "3a83cc135fc6fd3f3f3c67f88e639b0474cceba1ecb95a7c67c32ec845d95d72",
+    "cnpjChangeOnly": "33.444.555/0001-12 -> 33.444.555/0001-81 (pags 1 e 2)"
+  },
+  {
+    "v1FileName": "DOC-FICTICIO-008-DOIS-EMPENHOS.pdf",
+    "v1Sha256": "0eb57690bf32ccc0159fc64b24c42c761ead0ed0251f4b95f87d0dd74a0b5fc9",
+    "v1PreservedUntouched": true,
+    "v2Folder": "LOTE-ETAPA10-V2/PASTA-H-DOIS-EMPENHOS-V2",
+    "v2FileName": "DOC-FICTICIO-008-V2-DOIS-EMPENHOS.pdf",
+    "v2Pages": 2,
+    "v2Bytes": 3172,
+    "v2Sha256": "90793ca2ecaf99959f7dca61d69021fdf2d0009f0fefe1419f38419a9ab97d7c",
+    "cnpjChangeOnly": "pag1 33.444.555/0001-12 -> 33.444.555/0001-81; pag2 44.555.666/0001-25 -> 44.555.666/0001-81"
+  },
+  {
+    "v1FileName": "DOC-FICTICIO-009-ORGAO-BETA-EMPENHO.pdf",
+    "v1Sha256": "44b912b5424eac5e96e33f29a19d71d968e0d9666fe85d0d337155ecd71d5c88",
+    "v1PreservedUntouched": true,
+    "v2Folder": "LOTE-ETAPA10-V2/PASTA-I-ORGAO-BETA-V2",
+    "v2FileName": "DOC-FICTICIO-009-V2-ORGAO-BETA-EMPENHO.pdf",
+    "v2Pages": 1,
+    "v2Bytes": 1866,
+    "v2Sha256": "8ffcdeb4a1fd8c8a29220e1c31d0f3c82568898f306048c459901a2c78d5ab93",
+    "cnpjChangeOnly": "55.666.777/0001-38 -> 55.666.777/0001-81"
+  }
+]

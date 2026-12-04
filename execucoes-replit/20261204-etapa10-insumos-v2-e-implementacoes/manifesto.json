@@ -1,0 +1,88 @@
+{
+  "version": "etapa10-insumos-v2-e-implementacoes-obrigatorias",
+  "status": "ETAPA 10 CONCLUÍDA — INSUMOS V2 + VÍNCULO OP REAL + EXTRA COMPLETO + 6 PRÉVIAS APROVADAS PELOS VALIDADORES NATIVOS — 2 DOCS PRESERVADOS — FILA PAUSADA — PRODUÇÃO NÃO LIBERADA",
+  "previousCommit": "f4d4ec4683acc15a098ec7a0b58acd2e278738fc",
+  "baselineCommit": "86e57924b8cc9f6e92429cf330c297764363ac13",
+  "files": [
+    {
+      "path": "01-previa-A-doc005-op-vinculo-topo-pag1.png",
+      "bytes": 230302,
+      "sha256": "d76c791e715c3f966cb3fc05c9a57a87324eea551a0c774f8838562c84590fcf"
+    },
+    {
+      "path": "01-previa-A-doc005-op-vinculo-base-pag2.png",
+      "bytes": 206823,
+      "sha256": "6976bec4dc5c40c37ef8ad8b908a82e571803555b773616019a4317baad06748"
+    },
+    {
+      "path": "02-previa-B-doc006-v2-extra-topo.png",
+      "bytes": 208933,
+      "sha256": "aba4b2841cfb3f7ea40abc9b0bb69860c3c12ac94add140304efe3bdeb8f2fae"
+    },
+    {
+      "path": "02-previa-B-doc006-v2-extra-base.png",
+      "bytes": 205364,
+      "sha256": "0c383bacc1c928603a4aa8cf378f74a797039c8de066e07c4034046519aa3e5b"
+    },
+    {
+      "path": "03-previa-C-doc007-v2-misto-ne-unica-pag1.png",
+      "bytes": 205348,
+      "sha256": "1e7b680c3d084c5ab72eda6b30413ebadb6059118aa35d35d559b32fcc58ce8a"
+    },
+    {
+      "path": "03-previa-C-doc007-v2-misto-ne-unica-pag2.png",
+      "bytes": 194053,
+      "sha256": "da005924447248a245042ccda9fb9b9af812d61c8577cfa120ee9f9ff5fe3c79"
+    },
+    {
+      "path": "04-previa-D1-doc008-v2-primeira-ne-pag1.png",
+      "bytes": 202166,
+      "sha256": "4de82270cec95ea93c89604a20da1775df37d78e811371f2e560e889b8337a43"
+    },
+    {
+      "path": "05-previa-D2-doc008-v2-segunda-ne-pag2.png",
+      "bytes": 190652,
+      "sha256": "de0883b6e055738216b3503649e94f477d243cd15273979c417e1faba202fdce"
+    },
+    {
+      "path": "06-previa-E-doc009-v2-orgao-beta.png",
+      "bytes": 179656,
+      "sha256": "b9d586c76949885acd005d85ff018f158393a280402183c51885710885e6fb57"
+    },
+    {
+      "path": "six-previews-v2-before-after.json",
+      "bytes": 19142,
+      "sha256": "db2132cea9e11f1be8488e95fb60424987f2579b614585e95828649480767b94"
+    },
+    {
+      "path": "multi-org-isolation-etapa10.json",
+      "bytes": 1957,
+      "sha256": "30a5ba29f1e2e93c0c968db7b196dacaaa474838ca84089cf4ae2ef85ed37126"
+    },
+    {
+      "path": "sql-final-etapa10.json",
+      "bytes": 234,
+      "sha256": "b333b4668bdba9cb1f41ed4678926339f4d9e50e33c5b8d37f2ccec36b050d7f"
+    },
+    {
+      "path": "ended.json",
+      "bytes": 160,
+      "sha256": "e78e2e502471dd329d5de9a649ef9a538b004d42f59659651232adc2483d27d3"
+    },
+    {
+      "path": "v1-to-v2-map.json",
+      "bytes": 2022,
+      "sha256": "743d1e5ca02c5080c5cab3cca82fcc0e0dca1ebef83f5c0b64825abb752ba2b8"
+    },
+    {
+      "path": "homologation-changes-etapa10.json",
+      "bytes": 2456,
+      "sha256": "911e20e426fd6dbd32c424650371f91cd410b91c43df410dd5d1b4502b971719"
+    },
+    {
+      "path": "relatorio-etapa10-insumos-v2-e-implementacoes.json",
+      "bytes": 28703,
+      "sha256": "cd4cb1206413ae9b13e2ed0a80bd0bb79ffcc1072ce49e336710314adb7e0fc2"
+    }
+  ]
+}

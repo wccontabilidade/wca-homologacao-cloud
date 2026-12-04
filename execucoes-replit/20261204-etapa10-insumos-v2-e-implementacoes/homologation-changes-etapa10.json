@@ -1,0 +1,25 @@
+{
+  "note": "Todas as alterações abaixo são CORREÇÕES DE HOMOLOGAÇÃO aplicadas somente na cópia privada do laboratório; nenhuma é apresentada como comportamento original do WCA.",
+  "changes": [
+    {
+      "file": "labs/wca-ged/source/client/src/pages/GedModulo.tsx",
+      "item": "OP Avulsa — vínculo real no Cadastro Manual de OP",
+      "description": "Exposto o painel de busca e vínculo real (/api/documents/find-empenho) também em opCadastroManual, exibindo ID do registro vinculado (6ae3c34e-5fea-41f3-b336-ad698ddcd705), Processo (000042/2099), RG do vínculo (8417), Fornecedor/CNPJ e Valor Bruto ref. -> Valor Líquido OP, além de campos read-only separados (extract-processo-op e extract-rg-vinculo-op) sem sobrescrever campos já preenchidos da OP nem alterar o cadastro pai."
+    },
+    {
+      "file": "labs/wca-ged/source/client/src/pages/GedModulo.tsx",
+      "item": "Extra Orçamentária — campos documentais separados e persistência estruturada",
+      "description": "Renomeado o rótulo de extract-numero para Número do Documento (literal) (00015), adicionados os campos separados Número do Processo (documental) (extract-processo-extra -> 000015/2099) e RG do Documento (extract-rg-extra -> 9102), e atualizado o payload de envio para persistir numeroProcesso=000015, anoProcesso=2099, regNumero=9102, numeroEmpenho=null e tags=[\"doc_extra_literal:00015\"] sem criar transações financeiras."
+    },
+    {
+      "file": "labs/wca-ged/source/client/src/pages/GedModulo.tsx",
+      "item": "Aviso honesto de extração automática não reconhecida + liberação de Confirmar e Salvar após revisão manual completa",
+      "description": "Substituído o aviso enganoso \"Documento de Empenho não encontrado\" por aviso honesto de layout não reconhecido / revisão manual em andamento, e liberado o botão Confirmar e Salvar somente quando os campos obrigatórios estiverem preenchidos e aprovados pelo validador nativo (mantendo o validador de CNPJ intacto)."
+    },
+    {
+      "file": "labs/wca-ged/etapa7-controls.ts",
+      "item": "Liberação isolada de POST /api/documents/extract-extra-orcamentaria no laboratório",
+      "description": "Adicionada a rota /api/documents/extract-extra-orcamentaria em allowedPreReview exclusivamente no laboratório isolado (sem rede externa); o extrator real executou e retornou honestamente que a integração de IA está desativada neste laboratório."
+    }
+  ]
+}
